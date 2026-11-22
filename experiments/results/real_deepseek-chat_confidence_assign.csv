@@ -1,0 +1,15 @@
+dataset,variant,label,templates,wrong_templates,lines,wrong_lines,queries,inconsistent_queries,auroc,cache_caused_wrong,cache_caused_flagged,cache_strict_wrong,cache_strict_flagged,llm_caused_wrong,llm_caused_flagged,random@5,frequency@5,consistency@5,upper_bound@5,random@10,frequency@10,consistency@10,upper_bound@10,random@20,frequency@20,consistency@20,upper_bound@20
+OpenSSH,deepseek-chat,assign,35,2,638947,237,35,0,0.5,237,0,237,0,0,0,34,0,0,237,68,4,4,237,135,237,237,237
+Hadoop,deepseek-chat,assign,238,8,179993,1856,238,29,0.498,1668,0,1668,0,188,3,39,1668,0,1823,78,1668,0,1856,156,1668,0,1856
+BGL,deepseek-chat,assign,328,20,4631261,15884,328,48,0.558,6626,44,6514,0,9258,1222,242,0,7,13051,484,8,152,15308,969,6514,152,15884
+Linux,deepseek-chat,assign,365,42,23921,131,365,66,0.684,14,0,14,0,117,53,2,0,1,58,4,0,10,85,7,0,10,109
+Mac,deepseek-chat,assign,648,39,100314,3519,648,170,0.667,102,86,1,1,3417,1189,27,0,12,2047,54,0,12,2840,109,0,156,3417
+Apache,deepseek-chat,assign,29,0,51978,0,29,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+HPC,deepseek-chat,assign,76,2,429988,344,76,4,0.723,0,0,0,0,344,316,23,0,316,344,45,0,316,344,91,0,316,344
+HealthApp,deepseek-chat,assign,160,4,212394,4,160,4,0.487,0,0,0,0,4,0,0,0,0,4,0,0,0,4,0,0,0,4
+OpenStack,deepseek-chat,assign,48,0,207632,0,48,1,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Proxifier,deepseek-chat,assign,11,0,21320,0,11,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Zookeeper,deepseek-chat,assign,88,1,74273,8,88,8,0.454,0,0,0,0,8,0,0,0,0,8,1,0,0,8,2,8,0,8
+HDFS,deepseek-chat,assign,47,1,11167740,5,47,2,0.478,0,0,0,0,5,0,1,0,0,5,1,0,0,5,2,0,0,5
+Spark,deepseek-chat,assign,231,21,16075117,2886,231,42,0.713,66,2,64,0,2820,1599,62,0,153,1827,125,0,393,2536,250,0,794,2885
+Thunderbird,deepseek-chat,assign,1341,145,16601745,323203,1341,236,0.581,47402,33429,4399,2699,275801,72706,1205,0,6118,90539,2410,0,6118,135788,4820,0,12423,201457

@@ -1,0 +1,269 @@
+diff --git a/benchmark/logparser/LILAC/LILAC.py b/benchmark/logparser/LILAC/LILAC.py
+index 0f787ca..2ed5bc4 100644
+--- a/benchmark/logparser/LILAC/LILAC.py
++++ b/benchmark/logparser/LILAC/LILAC.py
+@@ -65,7 +65,9 @@ def load_regs():
+ 
+ class LogParser:
+     def __init__(self, log_format, indir='./', outdir='./result/', rex=[],
+-                 data_type='2k', shot=0, example_size=0, model="gpt-3.5-turbo-0613", selection_method="LILAC"):
++                 data_type='2k', shot=0, example_size=0, model="gpt-3.5-turbo-0613", selection_method="LILAC",
++                 refine_cache=False, max_wildcard_tokens=None, guard_merge=False, widen_wildcards=False,
++                 nonempty_wildcards=False):
+         self.path = indir
+         self.df_log = None
+         self.log_format = log_format
+@@ -74,6 +76,11 @@ class LogParser:
+         self.example_size = example_size
+         self.selection_method = selection_method
+         self.model = model
++        self.refine_cache = refine_cache
++        self.max_wildcard_tokens = max_wildcard_tokens
++        self.guard_merge = guard_merge
++        self.widen_wildcards = widen_wildcards
++        self.nonempty_wildcards = nonempty_wildcards
+ 
+     def parse(self, logName):
+         print('Parsing file: ' + os.path.join(self.path, logName))
+@@ -104,7 +111,7 @@ class LogParser:
+         else:
+             log_messages = []
+             log_templates = []
+-            cache = ParsingCache()
++            cache = ParsingCache(self.max_wildcard_tokens, self.guard_merge, self.nonempty_wildcards)
+             idx = 0
+ 
+         prompt_cases = None if self.shot == 0 else read_json_file(f"../../full_dataset/sampled_examples/{dataset_name}/{self.shot}shot.json")
+@@ -151,7 +158,10 @@ class LogParser:
+                 new_template, normal = query_template_from_gpt_with_check(log, regs_common, examples, self.model)
+                 # new_template = post_process_template(new_template)
+                 print("queried_new_template: ", new_template)
+-                template_id = cache.add_templates(new_template, normal, results[2])
++                template_id = cache.widen_wildcards(log, new_template) if self.widen_wildcards else None
++                if template_id is None:
++                    # The published code passes `normal` as `insert`, so refinement never runs.
++                    template_id = cache.add_templates(new_template, not self.refine_cache, results[2])
+                 log_messages.append((log, idx))
+                 log_templates.append((template_id, idx))
+                 # results = cache.match_event(log)
+diff --git a/benchmark/logparser/LILAC/gpt_query.py b/benchmark/logparser/LILAC/gpt_query.py
+index 8d4a521..8016e34 100644
+--- a/benchmark/logparser/LILAC/gpt_query.py
++++ b/benchmark/logparser/LILAC/gpt_query.py
+@@ -16,7 +16,6 @@ def get_openai_key(file_path):
+ 
+ openai.api_base, openai.api_key = get_openai_key('../../openai_key.txt')
+ print(openai.api_base)
+-print(openai.api_key)
+ 
+ def infer_llm(instruction, exemplars, query, log_message, model='gpt-3.5-turbo-0613', temperature=0.0, max_tokens=2048):
+     if "turbo" in model:
+diff --git a/benchmark/logparser/LILAC/parsing_cache.py b/benchmark/logparser/LILAC/parsing_cache.py
+index 3e75087..b986d1f 100644
+--- a/benchmark/logparser/LILAC/parsing_cache.py
++++ b/benchmark/logparser/LILAC/parsing_cache.py
+@@ -30,10 +30,39 @@ def lcs_similarity(X, Y):
+     return 2 * c[m][n] / (m + n)
+ 
+ 
++def only_wildcards_differ(tokens1, tokens2):
++    return all(a == b or "<*>" in a or "<*>" in b for a, b in zip(tokens1, tokens2))
++
++
++class WildcardLimit(object):
++    """How many log tokens one <*> may cover, per template id."""
++
++    def __init__(self, default, nonempty=False):
++        self.default = default
++        self.ceiling = default
++        self.widened = {}
++        self.nonempty = nonempty
++        self.may_be_empty = set()
++
++    def allows(self, template_id, span, empty=False):
++        if empty and self.nonempty and template_id not in self.may_be_empty:
++            return False
++        return span <= self.widened.get(template_id, self.default)
++
++    def widen(self, template_id, span):
++        self.widened[template_id] = max(span, self.widened.get(template_id, self.default))
++        self.ceiling = max(self.ceiling, span)
++
++
+ class ParsingCache(object):
+-    def __init__(self):
++    def __init__(self, max_wildcard_tokens=None, guard_merge=False, nonempty_wildcards=False):
+         self.template_tree = {}
+         self.template_list = []
++        self.wildcard_limit = None
++        if max_wildcard_tokens is not None or nonempty_wildcards:
++            default = float("inf") if max_wildcard_tokens is None else max_wildcard_tokens
++            self.wildcard_limit = WildcardLimit(default, nonempty_wildcards)
++        self.guard_merge = guard_merge
+     
+     def add_templates(self, event_template, insert=True, relevant_templates=[]):
+ 
+@@ -57,6 +86,8 @@ class ParsingCache(object):
+             splited_template1, splited_template2 = rt.split(), event_template.split()
+             if len(splited_template1) != len(splited_template2):
+                 continue 
++            if self.guard_merge and not only_wildcards_differ(splited_template1, splited_template2):
++                continue
+             similarity = lcs_similarity(splited_template1, splited_template2)
+             if similarity > max_similarity:
+                 max_similarity = similarity
+@@ -138,8 +169,36 @@ class ParsingCache(object):
+         return True, old_id
+ 
+ 
++    def find_leaf(self, event_template):
++        template_tokens = message_split(event_template)
++        move_tree = self.template_tree
++        for token in template_tokens:
++            if not isinstance(move_tree, dict) or token not in move_tree:
++                return None
++            move_tree = move_tree[token]
++        leaf = move_tree.get("".join(template_tokens)) if isinstance(move_tree, dict) else None
++        return leaf if isinstance(leaf, tuple) else None
++
++
++    def widen_wildcards(self, log, event_template):
++        """Let a cached template cover `log` once the LLM has said it does.
++
++        Returns the template id, or None if `event_template` is not cached yet.
++        """
++        leaf = self.find_leaf(event_template)
++        if self.wildcard_limit is None or leaf is None:
++            return None
++        span = required_span(event_template, log)
++        if span is None:
++            return None
++        self.wildcard_limit.widen(leaf[3], span)
++        if self.wildcard_limit.nonempty and needs_empty_wildcard(event_template, log):
++            self.wildcard_limit.may_be_empty.add(leaf[3])
++        return leaf[3]
++
++
+     def match_event(self, log):
+-        return tree_match(self.template_tree, log)
++        return tree_match(self.template_tree, log, self.wildcard_limit)
+ 
+ 
+     def _preprocess_template(self, template):
+@@ -199,20 +258,43 @@ def message_split(message):
+ 
+ 
+ 
+-def tree_match(match_tree, log_content):
++def required_span(event_template, log):
++    """Smallest <*> limit under which `log` matches `event_template`, or None."""
++    cache = ParsingCache()
++    cache.add_templates(event_template)
++    if cache.match_event(log)[0] == "NoMatch":
++        return None
++    low, high = 0, len(message_split(log))
++    while low < high:
++        middle = (low + high) // 2
++        cache.wildcard_limit = WildcardLimit(middle)
++        if cache.match_event(log)[0] == "NoMatch":
++            low = middle + 1
++        else:
++            high = middle
++    return low
++
++
++def needs_empty_wildcard(event_template, log):
++    cache = ParsingCache(nonempty_wildcards=True)
++    cache.add_templates(event_template)
++    return cache.match_event(log)[0] == "NoMatch"
++
++
++def tree_match(match_tree, log_content, limit=None):
+ 
+     log_tokens = message_split(log_content)
+         #print("log tokens: ", log_tokens)
+-    template, template_id, parameter_str = match_template(match_tree, log_tokens)
++    template, template_id, parameter_str = match_template(match_tree, log_tokens, limit)
+     if template:
+         return (template, template_id, parameter_str)
+     else:
+         return ("NoMatch", "NoMatch", parameter_str)
+ 
+ 
+-def match_template(match_tree, log_tokens):
++def match_template(match_tree, log_tokens, limit=None):
+     results = []
+-    find_results = find_template(match_tree, log_tokens, results, [], 1)
++    find_results = find_template(match_tree, log_tokens, results, [], 1, limit, 0, set())
+     relevant_templates = find_results[1]
+     if len(results) > 1:
+         new_results = []
+@@ -238,11 +320,11 @@ def get_all_templates(move_tree):
+     return result
+ 
+ 
+-def find_template(move_tree, log_tokens, result, parameter_list, depth):
++def find_template(move_tree, log_tokens, result, parameter_list, depth, limit, span, seen, empty=False):
+     flag = 0 # no futher find
+     if len(log_tokens) == 0:
+         for key, value in move_tree.items():
+-            if isinstance(value, tuple):
++            if isinstance(value, tuple) and (limit is None or limit.allows(value[3], span, empty)):
+                 result.append((key, value, tuple(parameter_list)))
+                 flag = 2 # match
+         if "<*>" in move_tree:
+@@ -253,7 +335,7 @@ def find_template(move_tree, log_tokens, result, parameter_list, depth):
+                 flag = 2 # match
+             else:
+                 for key, value in move_tree.items():
+-                    if isinstance(value, tuple):
++                    if isinstance(value, tuple) and (limit is None or limit.allows(value[3], span, True)):
+                         result.append((key, value, tuple(parameter_list)))
+                         flag = 2 # match
+         # return (True, [])
+@@ -263,7 +345,7 @@ def find_template(move_tree, log_tokens, result, parameter_list, depth):
+         relevant_templates = []
+         
+         if token in move_tree:
+-            find_result = find_template(move_tree[token], log_tokens[1:], result, parameter_list,depth+1)
++            find_result = find_template(move_tree[token], log_tokens[1:], result, parameter_list,depth+1, limit, span, seen, empty)
+             if find_result[0]:
+                 flag = 2 # match
+             elif flag != 2:
+@@ -278,16 +360,20 @@ def find_template(move_tree, log_tokens, result, parameter_list, depth):
+                     if not isinstance(nv, tuple):
+                         next_continue_keys.append(nk)
+                 idx = 0
++                max_span = len(log_tokens) if limit is None else limit.ceiling
+                 # print("len : ", len(log_tokens))
+-                while idx < len(log_tokens):
++                while idx < len(log_tokens) and idx <= max_span:
+                     token = log_tokens[idx]
+                     # print("try", token)
+-                    if token in next_continue_keys:
++                    # Coming back to a node at the same log position can only repeat the same matches.
++                    state = (id(move_tree), len(log_tokens) - idx, None if limit is None else (max(span, idx), empty or idx == 0))
++                    if token in next_continue_keys and state not in seen:
++                        seen.add(state)
+                         # print("add", "".join(log_tokens[0:idx]))
+                         parameter_list.append("".join(log_tokens[0:idx]))
+                         # print("End at", idx, parameter_list)
+                         find_result = find_template(
+-                            move_tree["<*>"], log_tokens[idx:], result, parameter_list,depth+1
++                            move_tree["<*>"], log_tokens[idx:], result, parameter_list,depth+1, limit, max(span, idx), seen, empty or idx == 0
+                         )
+                         if find_result[0]:
+                             flag = 2 # match
+@@ -297,10 +383,10 @@ def find_template(move_tree, log_tokens, result, parameter_list, depth):
+                         if parameter_list:
+                             parameter_list.pop()
+                     idx += 1
+-                if idx == len(log_tokens):
++                if len(log_tokens) <= max_span:
+                     parameter_list.append("".join(log_tokens[0:idx]))
+                     find_result = find_template(
+-                        move_tree["<*>"], log_tokens[idx + 1 :], result, parameter_list,depth+1
++                        move_tree["<*>"], log_tokens[idx + 1 :], result, parameter_list,depth+1, limit, max(span, idx), seen, empty
+                     )
+                     if find_result[0]:
+                         flag = 2 # match

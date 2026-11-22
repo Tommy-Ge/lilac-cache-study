@@ -1,0 +1,15 @@
+https://api.deepseek.com/v1
+Get a too general template. Error.
+Get a too general template. Error.
+==========================================================
+Task 1662 failed because while it was being computed, its executorexited for a reason unrelated to the task. Not counting this failure towards the maximum number of failures for the task.
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Task <*> failed because while it was being computed, its executor exited for a reason unrelated to the task. Not counting this failure towards the maximum number of failures for the task.
+==========================================================
+Spark: 236 queries scored, 50 with agreement < 1
+{
+  "cache_hits": 832,
+  "calls": 348,
+  "prompt_tokens": 151963,
+  "completion_tokens": 10962
+}

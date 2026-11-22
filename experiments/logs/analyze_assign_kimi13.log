@@ -1,0 +1,185 @@
+
+== OpenSSH: templates with the most wrong lines ==
+                                                                                                    lines  wrong_lines  agreement  queries
+parsed                                                                                                                                    
+Received disconnect from <*>: <*>: [preauth]                                                          341          233        1.0        1
+Failed password for invalid user <*> from <*> port <*> ssh2                                         19852            4        1.0        1
+Received disconnect from <*>: <*>: disconnected by user                                                34            0        1.0        1
+error: Received disconnect from <*>: <*>: <*>: User authentication canceled by user [preauth]           2            0        1.0        1
+error: Received disconnect from <*>: <*>: <*>: timeout in waiting for rekeying process. [preauth]       3            0        1.0        1
+error: Received disconnect from <*>: <*>: Authentication cancelled by user. [preauth]                   4            0        1.0        1
+error: Received disconnect from <*>: <*>: No more user authentication methods available. [preauth]    930            0        1.0        1
+error: connect_to <*> port <*>: failed.                                                                 6            0        1.0        1
+
+== Hadoop: templates with the most wrong lines ==
+                                                lines  wrong_lines  agreement  queries
+parsed                                                                                
+bufstart = <*>; bufvoid = <*>                    6173          834        1.0        1
+kvstart = <*>; length = <*>                      6173          834        1.0        1
+ReduceTask metrics system started                  71           71        1.0        1
+MRAppMaster metrics system started                 69           69        1.0        1
+mapred.skip.on is deprecated. Instead, use <*>     56           56        0.4        1
+Stopping ReduceTask metrics system...              15           15        1.0        1
+ReduceTask metrics system shutdown complete.       15           15        1.0        1
+ReduceTask metrics system stopped.                 15           15        1.0        1
+
+== BGL: templates with the most wrong lines ==
+                                                                                                                        lines  wrong_lines  agreement  queries
+parsed                                                                                                                                                        
+instruction address: <*>                                                                                                57733         6506        1.0        1
+rts: kernel terminated for reason <*>: bad message header: invalid cpu, type=<*>, cpu=<*>, index=<*>, total=<*>          3334         3334        1.0        1
+critical input interrupt (unit=<*> bit=<*>): warning for torus z+ wire                                                   2456         2456        0.0        1
+rts: kernel terminated for reason <*>: bad message header: expecting type <*>, type=<*>, cpu=<*>, index=<*>, total=<*>   1139         1139        1.0        1
+ciod: Z coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>                                   1056         1056        1.0        1
+ciod: T coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>                                   1016         1016        1.0        1
+critical input interrupt (unit=<*> bit=<*>): warning for tree C1 wire                                                    1009         1009        0.8        1
+<*> L3 directory error(s) (dcr <*>) detected and corrected                                                                444          444        1.0        1
+
+== Linux: templates with the most wrong lines ==
+                                               lines  wrong_lines  agreement  queries
+parsed                                                                               
+Out of Memory: Killed process <*> (python).     1153         1153        0.2        1
+Out of Memory: Killed process <*> (sendmail).    230          230        0.8        1
+Out of Memory: Killed process <*> (<*>).          91           91        0.2        1
+Out of Memory: Killed process <*> (mysqld).       25           25        0.8        1
+Starting <*>: succeeded                           33           24        0.8        1
+[<*>] __wake_up+<*>                               19            9        1.0        1
+usbcore: registered new driver hiddev              8            8        0.2        1
+Bluetooth: <*> ver <*>                             8            8        1.0        1
+
+== Mac: templates with the most wrong lines ==
+                                                                                                                                  lines  wrong_lines  agreement  queries
+parsed                                                                                                                                                                  
+ARPT: <*>: AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]                                                                        531          531        0.8        1
+ARPT: <*>: wl0: MDNS: IPV4 Addr: <*>                                                                                                445          445        1.0        1
+CCFile::captureLogRun Skipping current file Dir file [<*>]-CCIOReporter-<*>.xml, Current File [<*>]-CCIOReporter-<*>.xml            418          418        1.0        1
+CCFile::captureLogRun Skipping current file Dir file [<*>]-io80211Family-<*>.pcapng, Current File [<*>]-io80211Family-<*>.pcapng    418          418        0.6        1
+-[NETClientConnection effectiveBundleID] using process name <*> as bundle ID (this is expected for daemons without bundle ID        264          264        1.0        1
+ARPT: <*>: IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': <*>,           235          235        0.6        1
+en0: <*>.11d country code set to 'X3'.                                                                                              224          224        0.2        1
+<*> : BTLE scanner Powered Off                                                                                                      205          205        1.0        1
+
+== Apache: templates with the most wrong lines ==
+                                                                                          lines  wrong_lines  agreement  queries
+parsed                                                                                                                          
+Apache/<*> configured -- resuming normal operations                                          45            0        1.0        1
+[client <*>] script not found or unable to stat: <*>                                       3301            0        1.0        1
+uriMap.mapUri() uri must start with /                                                        27            0        1.0        1
+suEXEC mechanism enabled (wrapper: <*>)                                                       8            0        1.0        1
+mod_security/<*> configured                                                                  45            0        1.0        1
+mod_python: Creating <*> session mutexes based on <*> max processes and <*> max threads.     45            0        1.0        1
+mod_jk2 Shutting down                                                                      1336            0        1.0        1
+mod_jk child workerEnv in error state <*>                                                  4349            0        1.0        1
+
+== HPC: templates with the most wrong lines ==
+                                                                  lines  wrong_lines  agreement  queries
+parsed                                                                                                  
+ambient=<*> threshold exceeded                                       28           28        0.2        1
+<*> failed to configure resourcemgmt subsystem err = <*>             50            0        1.0        1
+halt (command <*>) Error: timeout waiting for SRM prompt              9            0        1.0        1
+member_delete (command <*>)                                          15            0        1.0        1
+link errors remain current                                        13645            0        1.0        1
+inconsistent nodesets <*> <ok>                                      797            0        0.0        1
+haltcluster (command <*>) Error: timeout waiting for SRM prompts      8            0        1.0        1
+haltcluster (command <*>) Error: haltcluster: bad spawn id            6            0        1.0        1
+
+== HealthApp: templates with the most wrong lines ==
+                                                                     lines  wrong_lines  agreement  queries
+parsed                                                                                                     
+context=com.huawei.health.manager.DaemonService@191aeab                  1            1        1.0        1
+context=com.huawei.health.manager.DaemonService@3168a42                  1            1        1.0        1
+context=com.huawei.health.manager.DaemonService@464b2d9                  1            1        1.0        1
+context=com.huawei.health.manager.DaemonService@e1926d8                  1            1        1.0        1
+<*> block report                                                       185            0        0.4        1
+readXmlIfSupportEX                                                       9            0        1.0        1
+reStartStepCounter                                                      11            0        1.0        1
+readHiHealthData() checkAppType <*> appID = <*> id = <*> time = <*>     27            0        1.0        1
+
+== OpenStack: templates with the most wrong lines ==
+                                                                                           lines  wrong_lines  agreement  queries
+parsed                                                                                                                           
+<*> "DELETE <*> <*>" status: <*> len: <*> time: <*>                                         2064            0        1.0        1
+<*> "GET <*> <*>" status: <*> len: <*> time: <*>                                           90475            0        1.0        1
+[instance: <*>] Deletion of <*> complete                                                    2064            0        1.0        1
+[instance: <*>] During sync_power_state the instance has a pending task (spawning). Skip.   4049            0        1.0        1
+[instance: <*>] Instance destroyed successfully.                                            2064            0        1.0        1
+[instance: <*>] Instance spawned successfully.                                              2066            0        1.0        1
+[instance: <*>] Terminating instance                                                        2064            0        1.0        1
+[instance: <*>] Took <*> seconds to build instance.                                         2066            0        1.0        1
+
+== Proxifier: templates with the most wrong lines ==
+                                                                                                                               lines  wrong_lines  agreement  queries
+parsed                                                                                                                                                               
+<*> close, <*> bytes (<*>) sent, <*> bytes (<*>) received, lifetime <*>                                                         3294            0        1.0        1
+<*> close, <*> bytes (<*>) sent, <*> bytes received, lifetime <*>                                                               1147            0        1.0        1
+<*> close, <*> bytes sent, <*> bytes (<*>) received, lifetime <*>                                                               1887            0        1.0        1
+<*> close, <*> bytes sent, <*> bytes received, lifetime <*>                                                                     3884            0        1.0        1
+<*> error : A connection request was canceled before the completion.                                                             305            0        1.0        1
+<*> error : Could not connect through proxy <*> - Proxy closed the connection unexpectedly.                                       14            0        1.0        1
+<*> error : Could not connect through proxy <*> - Proxy server cannot establish a connection with the target, status code <*>    233            0        1.0        1
+<*> error : Could not connect to proxy <*> - Could not resolve <*> error <*>                                                     134            0        1.0        1
+
+== Zookeeper: templates with the most wrong lines ==
+                                                                                               lines  wrong_lines  agreement  queries
+parsed                                                                                                                               
+Exception causing close of session <*> due to <*>                                                167            8        0.2        1
+Sending snapshot last zxid of peer is <*> zxid of leader is 0x300000000sent zxid of db as <*>      1            1        0.4        1
+******* GOODBYE <*> ********                                                                     590            0        0.8        1
+Server environment:os.arch=<*>                                                                    36            0        1.0        1
+Shutdown called                                                                                    2            0        1.0        1
+SessionTrackerImpl exited loop!                                                                    2            0        1.0        1
+Server environment:zookeeper.version=<*>, built on <*> GMT                                        36            0        1.0        1
+Server environment:user.name=<*>                                                                  36            0        1.0        1
+
+== HDFS: templates with the most wrong lines ==
+                                                                                                                                                                                                               lines  wrong_lines  agreement  queries
+parsed                                                                                                                                                                                                                                               
+writeBlock <*> received exception java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for write. ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]        5            5        1.0        1
+Unexpected error trying to delete block <*>. BlockInfo not found in volumeMap.                                                                                                                                  5545            0        1.0        1
+PacketResponder <*> <*> Exception java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for read. ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]        22            0        1.0        1
+PacketResponder <*> <*> Exception java.nio.channels.ClosedByInterruptException                                                                                                                                    10            0        1.0        1
+PacketResponder <*> for block <*> terminating                                                                                                                                                                1706679            0        1.0        1
+PendingReplicationMonitor timed out block <*>                                                                                                                                                                     47            0        1.0        1
+Received block <*> of size <*> from <*>                                                                                                                                                                      1706514            0        1.0        1
+Received block <*> src: <*> dest: <*> of size <*>                                                                                                                                                               7097            0        1.0        1
+
+== Spark: templates with the most wrong lines ==
+                                                                                  lines  wrong_lines  agreement  queries
+parsed                                                                                                                  
+mapred.tip.id is deprecated. Instead, use mapreduce.task.id                         400          400        1.0        1
+mapred.task.partition is deprecated. Instead, use mapreduce.task.partition          400          400        0.6        1
+mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap                 400          400        0.8        1
+mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id                400          400        0.8        1
+Registering <*>                                                                    1061          362        0.0        1
+Submitting <*> missing tasks from ResultStage <*> (<*> at <*>)                      142          142        1.0        1
+Container marked as failed: <*> on host: <*>. Exit status: <*>. Diagnostics: <*>    240          113        1.0        1
+Submitting <*> missing tasks from ResultStage <*> (<*> at count at <*>)             102          102        0.4        1
+
+dataset               OpenSSH   Hadoop      BGL    Linux      Mac   Apache      HPC  HealthApp  OpenStack  Proxifier  Zookeeper      HDFS     Spark
+variant               kimi-k3  kimi-k3  kimi-k3  kimi-k3  kimi-k3  kimi-k3  kimi-k3    kimi-k3    kimi-k3    kimi-k3    kimi-k3   kimi-k3   kimi-k3
+label                  assign   assign   assign   assign   assign   assign   assign     assign     assign     assign     assign    assign    assign
+templates                  35      240      333      360      681       29       75        160         48         11         89        47       236
+wrong_templates             2        8       21       32       73        0        1          4          0          0          2         1        16
+lines                  638947   179993  4631261    23921   100314    51978   429988     212394     207632      21320      74273  11167740  16075117
+wrong_lines               237     1909    18059     1613     3696        0       28          4          0          0          9         5      2505
+queries                    35      240      333      360      681       29       75        160         48         11         89        47       236
+inconsistent_queries        1       32       71       84      243        3        8         13          0          0         12         1        50
+auroc                   0.485      0.5    0.615      0.7    0.716      NaN    0.973      0.458        NaN        NaN      0.991     0.489     0.721
+cache_caused_wrong        237     1668     6520       10      110        0        0          0          0          0          0         0        64
+cache_caused_flagged        0        0        6        1      110        0        0          0          0          0          0         0         0
+cache_strict_wrong        237     1668     6514       10        0        0        0          0          0          0          0         0        64
+cache_strict_flagged        0        0        0        1        0        0        0          0          0          0          0         0         0
+llm_caused_wrong            0      241    11539     1603     3586        0       28          4          0          0          9         5      2441
+llm_caused_flagged          0       56     3910     1563     1983        0       28          0          0          0          9         0      1719
+random@5                   34       40      271       22       27        0        2          0          0          0          1         1        53
+frequency@5                 0     1668        0     1153        0        0        0          0          0          0          0         0         0
+consistency@5               0        0     2456        0        0        0       28          0          0          0          9         0       362
+upper_bound@5             237     1864    14491     1523     2076        0       28          4          0          0          9         5      1962
+random@10                  68       80      542       45       54        0        4          0          0          0          1         1       106
+frequency@10                4     1668        8     1153        0        0        0          0          0          0          0         0         0
+consistency@10              4       56     2459        0        0        0       28          0          0          0          9         0       362
+upper_bound@10            237     1909    17425     1564     3002        0       28          4          0          0          9         5      2437
+random@20                 135      159     1085       90      109        0        7          0          0          0          2         2       212
+frequency@20              237     1668     6514     1474        0        0        0          0          0          0          8         0         0
+consistency@20            237       56     2532     1256       15        0       28          0          0          0          9         0       413
+upper_bound@20            237     1909    18056     1600     3508        0       28          4          0          0          9         5      2505

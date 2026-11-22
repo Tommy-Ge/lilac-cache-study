@@ -1,0 +1,1447 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/OpenSSH/OpenSSH_full.log
+===========================================
+Line-0/638947: No match. reverse mapping checking getaddrinfo for ns.marryaldkfaczcz.com [173.234.31.186] failed - POSSIBLE BREAK-IN ATTEMPT!
+queried_new_template:  reverse mapping checking getaddrinfo for <*> [<*>] failed - POSSIBLE BREAK-IN ATTEMPT!
+===========================================
+Query times:  1
+===========================================
+Line-1/638947: No match. Invalid user webmaster from 173.234.31.186
+queried_new_template:  Invalid user <*> from <*>
+===========================================
+Query times:  2
+===========================================
+Line-2/638947: No match. input_userauth_request: invalid user webmaster [preauth]
+queried_new_template:  input_userauth_request: invalid user <*> [preauth]
+===========================================
+Query times:  3
+===========================================
+Line-3/638947: No match. pam_unix(sshd:auth): check pass; user unknown
+queried_new_template:  pam_unix(sshd:auth): check pass; user unknown
+===========================================
+Query times:  4
+===========================================
+Line-4/638947: No match. Failed password for invalid user webmaster from 173.234.31.186 port 38926 ssh2
+queried_new_template:  Failed password for invalid user <*> from <*> port <*> ssh2
+===========================================
+Query times:  5
+===========================================
+Line-5/638947: No match. Connection closed by 173.234.31.186 [preauth]
+queried_new_template:  Connection closed by <*> [preauth]
+===========================================
+Query times:  6
+===========================================
+Line-11/638947: No match. Received disconnect from 52.80.34.196: 11: Bye Bye [preauth]
+queried_new_template:  Received disconnect from <*>: <*>: Bye Bye [preauth]
+===========================================
+Query times:  7
+===========================================
+Line-23/638947: No match. pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=5.36.59.76.dynamic-dsl-ip.omantel.net.om user=root
+queried_new_template:  pam_unix(sshd:auth): authentication failure; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>
+===========================================
+Query times:  8
+===========================================
+Line-24/638947: No match. Failed password for root from 5.36.59.76 port 42393 ssh2
+queried_new_template:  Failed password for <*> from <*> port <*> ssh2
+===========================================
+Query times:  9
+===========================================
+Line-25/638947: No match. message repeated 5 times: [ Failed password for root from 5.36.59.76 port 42393 ssh2]
+queried_new_template:  message repeated <*> times: [ Failed password for <*> from <*> port <*> ssh2]
+===========================================
+Query times:  10
+===========================================
+Line-26/638947: No match. Disconnecting: Too many authentication failures for root [preauth]
+queried_new_template:  Disconnecting: Too many authentication failures for <*> [preauth]
+===========================================
+Query times:  11
+===========================================
+Line-27/638947: No match. PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=5.36.59.76.dynamic-dsl-ip.omantel.net.om user=root
+queried_new_template:  PAM <*> more authentication failures; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>
+===========================================
+Query times:  12
+===========================================
+Line-28/638947: No match. PAM service(sshd) ignoring max retries; 6 > 3
+queried_new_template:  PAM service(sshd) ignoring max retries; <*> > <*>
+===========================================
+Query times:  13
+===========================================
+Line-132/638947: No match. Did not receive identification string from 123.235.32.19
+queried_new_template:  Did not receive identification string from <*>
+===========================================
+Query times:  14
+===========================================
+Line-149/638947: No match. error: Received disconnect from 195.154.37.122: 3: com.jcraft.jsch.JSchException: Auth fail [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: <*>: Auth fail [preauth]
+===========================================
+Query times:  15
+===========================================
+Line-165/638947: No match. Received disconnect from 103.207.39.165: 11: Closed due to user request. [preauth]
+queried_new_template:  Received disconnect from <*>: <*>: Closed due to user request. [preauth]
+===========================================
+Query times:  16
+===========================================
+Line-311/638947: No match. error: Received disconnect from 103.99.0.122: 14: No more user authentication methods available. [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: No more user authentication methods available. [preauth]
+===========================================
+Query times:  17
+===========================================
+Line-862/638947: No match. Accepted password for fztu from 119.137.62.142 port 49116 ssh2
+queried_new_template:  Accepted password for <*> from <*> port <*> ssh2
+===========================================
+Query times:  18
+===========================================
+Line-863/638947: No match. pam_unix(sshd:session): session opened for user fztu by (uid=0)
+queried_new_template:  pam_unix(sshd:session): session opened for user <*> by (uid=<*>)
+===========================================
+Query times:  19
+===========================================
+Line-869/638947: No match. Received disconnect from 119.137.62.142: 11: disconnected by user
+queried_new_template:  Received disconnect from <*>: <*>: disconnected by user
+===========================================
+Query times:  20
+===========================================
+Line-870/638947: No match. pam_unix(sshd:session): session closed for user fztu
+queried_new_template:  pam_unix(sshd:session): session closed for user <*>
+===========================================
+Query times:  21
+===========================================
+Line-1755/638947: No match. fatal: Write failed: Connection reset by peer [preauth]
+queried_new_template:  fatal: Write failed: Connection reset by peer [preauth]
+===========================================
+Query times:  22
+===========================================
+Line-3214/638947: No match. fatal: Read from socket failed: Connection reset by peer [preauth]
+queried_new_template:  fatal: Read from socket failed: Connection reset by peer [preauth]
+===========================================
+Query times:  23
+===========================================
+Line-38862/638947: No match. Bad packet length 1819045217. [preauth]
+queried_new_template:  Bad packet length <*>. [preauth]
+===========================================
+Query times:  24
+===========================================
+Line-38863/638947: No match. Disconnecting: Packet corrupt [preauth]
+queried_new_template:  Disconnecting: Packet corrupt [preauth]
+===========================================
+Query times:  25
+===========================================
+Line-41299/638947: No match. Address 82.209.247.10 maps to mail.trionis.ru, but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!
+queried_new_template:  Address <*> maps to <*>, but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!
+===========================================
+Query times:  26
+===========================================
+Line-41302/638947: No match. Received disconnect from 82.209.247.10: 11: [preauth]
+queried_new_template:  Received disconnect from <*>: <*>: [preauth]
+===========================================
+Query times:  27
+===========================================
+Line-51382/638947: No match. fatal: no hostkey alg [preauth]
+queried_new_template:  fatal: no hostkey alg [preauth]
+===========================================
+Query times:  28
+===========================================
+Line-65081/638947: No match. Bad protocol version identification 'SSH-2.0_CoreLab-1.0' from 193.201.224.232 port 8864
+queried_new_template:  Bad protocol version identification <*> from <*> port <*>
+===========================================
+Query times:  29
+===========================================
+Line-119623/638947: No match. error: Received disconnect from 195.154.45.62: 3: com.jcraft.jsch.JSchException: timeout in waiting for rekeying process. [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: <*>: timeout in waiting for rekeying process. [preauth]
+===========================================
+Query times:  30
+Finished processing line:  127789
+===========================================
+Line-145052/638947: No match. error: connect_to 10.10.34.41 port 22: failed.
+queried_new_template:  error: connect_to <*> port <*>: failed.
+===========================================
+Query times:  31
+===========================================
+Line-163565/638947: No match. Corrupted MAC on input. [preauth]
+queried_new_template:  Corrupted MAC on input. [preauth]
+===========================================
+Query times:  32
+===========================================
+Line-195125/638947: No match. error: Received disconnect from 212.83.176.1: 3: org.vngx.jsch.userauth.AuthCancelException: User authentication canceled by user [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: <*>: User authentication canceled by user [preauth]
+===========================================
+Query times:  33
+===========================================
+Line-236362/638947: No match. error: Received disconnect from 10.10.5.111: 13: Authentication cancelled by user. [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: Authentication cancelled by user. [preauth]
+===========================================
+Query times:  34
+Finished processing line:  255578
+Finished processing line:  383367
+Finished processing line:  511156
+===========================================
+Line-523139/638947: No match. Received disconnect from 111.222.107.90: 11: Disconnect requested by Windows SSH Client.
+queried_new_template:  Received disconnect from <*>: <*>: Disconnect requested by Windows SSH Client.
+===========================================
+Query times:  35
+Finished processing line:  638945
+Total query:  35
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:00:45.107249]
+
+=== Evaluation on OpenSSH ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_deepseek-chat/OpenSSH_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/38 [00:00<?, ?it/s] 24%|██▎       | 9/38 [00:00<00:00, 81.95it/s] 47%|████▋     | 18/38 [00:00<00:00, 75.40it/s] 74%|███████▎  | 28/38 [00:00<00:00, 84.51it/s] 97%|█████████▋| 37/38 [00:00<00:00, 77.74it/s]100%|██████████| 38/38 [00:00<00:00, 79.01it/s]
+Grouping_Accuracy (GA): 0.7481, FGA: 0.8767,
+Grouping Accuracy calculation done. [Time taken: 0.620]
+Parsing_Accuracy (PA): 0.9989
+Parsing Accuracy calculation done. [Time taken: 0.028]
+  0%|          | 0/35 [00:00<?, ?it/s]100%|██████████| 35/35 [00:00<00:00, 1513.71it/s]
+PTA: 0.9143, RTA: 0.8421 FTA: 0.8767
+Identify : 35, Groundtruth : 38
+Template-level accuracy calculation done. [Time taken: 0.115]
+Parsing file: ../../full_dataset/Hadoop/Hadoop_full.log
+===========================================
+Line-0/179993: No match. loaded properties from hadoop-metrics2.properties
+queried_new_template:  loaded properties from <*>
+===========================================
+Query times:  1
+===========================================
+Line-1/179993: No match. Scheduled snapshot period at 10 second(s).
+queried_new_template:  Scheduled snapshot period at <*> second(s).
+===========================================
+Query times:  2
+===========================================
+Line-2/179993: No match. MapTask metrics system started
+queried_new_template:  MapTask metrics system started
+===========================================
+Query times:  3
+===========================================
+Line-3/179993: No match. Executing with tokens:
+queried_new_template:  Executing with tokens:
+===========================================
+Query times:  4
+===========================================
+Line-4/179993: No match. Kind: mapreduce.job, Service: job_1445087491445_0005, Ident: (org.apache.hadoop.mapreduce.security.token.JobTokenIdentifier@7f0eb4b4)
+queried_new_template:  Kind: <*>, Service: <*>, Ident: <*>
+===========================================
+Query times:  5
+===========================================
+Line-5/179993: No match. Sleeping for 0ms before retrying again. Got null now.
+queried_new_template:  Sleeping for <*> before retrying again. Got null now.
+===========================================
+Query times:  6
+===========================================
+Line-6/179993: No match. mapreduce.cluster.local.dir for child: /tmp/hadoop-msrabi/nm-local-dir/usercache/msrabi/appcache/application_1445087491445_0005
+queried_new_template:  mapreduce.cluster.local.dir for child: <*>
+===========================================
+Query times:  7
+===========================================
+Line-7/179993: No match. session.id is deprecated. Instead, use dfs.metrics.session-id
+queried_new_template:  <*> is deprecated. Instead, use <*>
+===========================================
+Query times:  8
+===========================================
+Line-8/179993: No match. ProcfsBasedProcessTree currently is supported only on Linux.
+queried_new_template:  ProcfsBasedProcessTree currently is supported only on Linux.
+===========================================
+Query times:  9
+===========================================
+Line-9/179993: No match. Using ResourceCalculatorProcessTree : org.apache.hadoop.yarn.util.WindowsBasedProcessTree@6ad3381f
+queried_new_template:  Using ResourceCalculatorProcessTree : <*>
+===========================================
+Query times:  10
+===========================================
+Line-10/179993: No match. Processing split: hdfs://msra-sa-41:9000/wordcount2.txt:402653184+134217728
+queried_new_template:  Processing split: <*>
+===========================================
+Query times:  11
+===========================================
+Line-11/179993: No match. (EQUATOR) 0 kvi 26214396(104857584)
+queried_new_template:  (EQUATOR) <*> kvi <*>
+===========================================
+Query times:  12
+===========================================
+Line-12/179993: No match. mapreduce.task.io.sort.mb: 100
+queried_new_template:  mapreduce.task.io.sort.mb: <*>
+===========================================
+Query times:  13
+===========================================
+Line-13/179993: No match. soft limit at 83886080
+queried_new_template:  soft limit at <*>
+===========================================
+Query times:  14
+===========================================
+Line-14/179993: No match. bufstart = 0; bufvoid = 104857600
+queried_new_template:  bufstart = <*>; bufvoid = <*>
+===========================================
+Query times:  15
+===========================================
+Line-15/179993: No match. kvstart = 26214396; length = 6553600
+queried_new_template:  kvstart = <*>; length = <*>
+===========================================
+Query times:  16
+===========================================
+Line-16/179993: No match. Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+queried_new_template:  Map output collector class = <*>
+===========================================
+Query times:  17
+===========================================
+Line-17/179993: No match. Spilling map output
+queried_new_template:  Spilling map output
+===========================================
+Query times:  18
+===========================================
+Line-21/179993: No match. Finished spill 0
+queried_new_template:  Finished spill <*>
+===========================================
+Query times:  19
+===========================================
+Line-22/179993: No match. (RESET) equator 44657541 kv 11164380(44657520) kvi 8542952(34171808)
+queried_new_template:  (RESET) equator <*> kv <*>(<*>) kvi <*>(<*>)
+===========================================
+Query times:  20
+===========================================
+Line-52/179993: No match. I/O error constructing remote block reader.
+queried_new_template:  I/O error constructing remote block reader.
+===========================================
+Query times:  21
+===========================================
+Line-53/179993: No match. Failed to connect to /10.86.169.121:50010 for block, add to deadNodes and continue. java.net.ConnectException: Connection timed out: no further information
+queried_new_template:  Failed to connect to <*> for block, add to deadNodes and continue. java.net.ConnectException: Connection timed out: no further information
+===========================================
+Query times:  22
+===========================================
+Line-54/179993: No match. Successfully connected to /10.190.173.170:50010 for BP-1347369012-10.190.173.170-1444972147527:blk_1073742826_2022
+queried_new_template:  Successfully connected to <*> for <*>
+===========================================
+Query times:  23
+===========================================
+Line-56/179993: No match. Starting flush of map output
+queried_new_template:  Starting flush of map output
+===========================================
+Query times:  24
+===========================================
+Line-61/179993: No match. Merging 7 sorted segments
+queried_new_template:  Merging <*> sorted segments
+===========================================
+Query times:  25
+===========================================
+Line-62/179993: No match. Down to the last merge-pass, with 7 segments left of total size: 228411640 bytes
+queried_new_template:  Down to the last merge-pass, with <*> segments left of total size: <*> bytes
+===========================================
+Query times:  26
+===========================================
+Line-63/179993: No match. Task:attempt_1445087491445_0005_m_000004_0 is done. And is in the process of committing
+queried_new_template:  Task:<*> is done. And is in the process of committing
+===========================================
+Query times:  27
+===========================================
+Line-64/179993: No match. Task 'attempt_1445087491445_0005_m_000004_0' done.
+queried_new_template:  Task <*> done.
+===========================================
+Query times:  28
+===========================================
+Line-83/179993: No match. Failed to connect to /10.86.169.121:50010 for block, add to deadNodes and continue. java.net.ConnectException: Connection refused: no further information
+queried_new_template:  Failed to connect to <*> for block, add to deadNodes and continue. java.net.ConnectException: Connection refused: no further information
+===========================================
+Query times:  29
+===========================================
+Line-366/179993: No match. ReduceTask metrics system started
+queried_new_template:  ReduceTask metrics system started
+===========================================
+Query times:  30
+===========================================
+Line-374/179993: No match. Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@4c185bfb
+queried_new_template:  Using ShuffleConsumerPlugin: <*>
+===========================================
+Query times:  31
+===========================================
+Line-375/179993: No match. MergerManager: memoryLimit=130652568, maxSingleShuffleLimit=32663142, mergeThreshold=86230696, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+queried_new_template:  MergerManager: memoryLimit=<*>, maxSingleShuffleLimit=<*>, mergeThreshold=<*>, ioSortFactor=<*>, memToMemMergeOutputsThreshold=<*>
+===========================================
+Query times:  32
+===========================================
+Line-376/179993: No match. attempt_1445087491445_0005_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+queried_new_template:  <*> Thread started: EventFetcher for fetching Map Completion Events
+===========================================
+Query times:  33
+===========================================
+Line-377/179993: No match. attempt_1445087491445_0005_r_000000_0: Got 3 new map-outputs
+queried_new_template:  <*>: Got <*> new map-outputs
+===========================================
+Query times:  34
+===========================================
+Line-378/179993: No match. Assigning MSRA-SA-39.fareast.corp.microsoft.com:13562 with 1 to fetcher#1
+queried_new_template:  Assigning <*> with <*> to fetcher#<*>
+===========================================
+Query times:  35
+===========================================
+Line-380/179993: No match. assigned 2 of 2 to MSRA-SA-41.fareast.corp.microsoft.com:13562 to fetcher#2
+queried_new_template:  assigned <*> of <*> to <*> to fetcher#<*>
+===========================================
+Query times:  36
+===========================================
+Line-382/179993: No match. for url=13562/mapOutput?job=job_1445087491445_0005&reduce=0&map=attempt_1445087491445_0005_m_000010_0 sent hash and received reply
+queried_new_template:  for url=<*> sent hash and received reply
+===========================================
+Query times:  37
+===========================================
+Line-384/179993: No match. attempt_1445087491445_0005_m_000000_0: Shuffling to disk since 227948846 is greater than maxSingleShuffleLimit (32663142)
+queried_new_template:  <*>: Shuffling to disk since <*> is greater than maxSingleShuffleLimit (<*>)
+===========================================
+Query times:  38
+===========================================
+Line-385/179993: No match. fetcher#2 about to shuffle output of map attempt_1445087491445_0005_m_000000_0 decomp: 227948846 len: 227948850 to DISK
+queried_new_template:  fetcher#<*> about to shuffle output of map <*> decomp: <*> len: <*> to DISK
+===========================================
+Query times:  39
+===========================================
+Line-392/179993: No match. Ignoring obsolete output of KILLED map-task: 'attempt_1445087491445_0005_m_000011_1'
+queried_new_template:  Ignoring obsolete output of KILLED map-task: '<*>'
+===========================================
+Query times:  40
+===========================================
+Line-399/179993: No match. Created MRAppMaster for application appattempt_1445087491445_0005_000001
+queried_new_template:  Created MRAppMaster for application <*>
+===========================================
+Query times:  41
+===========================================
+Line-402/179993: No match. OutputCommitter set in config null
+queried_new_template:  OutputCommitter set in config <*>
+===========================================
+Query times:  42
+===========================================
+Line-403/179993: No match. OutputCommitter is org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter
+LLM call failed (Timeout), retry 1
+queried_new_template:  OutputCommitter is <*>
+===========================================
+Query times:  43
+===========================================
+Line-404/179993: No match. Registering class org.apache.hadoop.mapreduce.jobhistory.EventType for class org.apache.hadoop.mapreduce.jobhistory.JobHistoryEventHandler
+queried_new_template:  Registering class <*> for class <*>
+===========================================
+Query times:  44
+===========================================
+Line-412/179993: No match. Default file system [hdfs://msra-sa-41:9000]
+queried_new_template:  Default file system [<*>]
+===========================================
+Query times:  45
+===========================================
+Line-415/179993: No match. Emitting job history data to the timeline server is not enabled
+queried_new_template:  Emitting job history data to the timeline server is not enabled
+===========================================
+Query times:  46
+===========================================
+Line-419/179993: No match. MRAppMaster metrics system started
+queried_new_template:  MRAppMaster metrics system started
+===========================================
+Query times:  47
+===========================================
+Line-420/179993: No match. Adding job token for job_1445087491445_0005 to jobTokenSecretManager
+queried_new_template:  Adding job token for <*> to jobTokenSecretManager
+===========================================
+Query times:  48
+===========================================
+Line-421/179993: No match. Not uberizing job_1445087491445_0005 because: not enabled; too many maps; too much input;
+queried_new_template:  Not uberizing <*> because: not enabled; too many maps; too much input;
+===========================================
+Query times:  49
+===========================================
+Line-422/179993: No match. Input size for job job_1445087491445_0005 = 1751822336. Number of splits = 13
+queried_new_template:  Input size for job <*> = <*>. Number of splits = <*>
+===========================================
+Query times:  50
+===========================================
+Line-423/179993: No match. Number of reduces for job job_1445087491445_0005 = 1
+queried_new_template:  Number of reduces for job <*> = <*>
+===========================================
+Query times:  51
+===========================================
+Line-424/179993: No match. MRAppMaster launching normal, non-uberized, multi-container job job_1445087491445_0005.
+queried_new_template:  MRAppMaster launching normal, non-uberized, multi-container job <*>.
+===========================================
+Query times:  52
+===========================================
+Line-425/179993: No match. Using callQueue class java.util.concurrent.LinkedBlockingQueue
+queried_new_template:  Using callQueue class <*>
+===========================================
+Query times:  53
+===========================================
+Line-426/179993: No match. Starting Socket Reader #1 for port 32060
+queried_new_template:  Starting Socket Reader <*> for port <*>
+===========================================
+Query times:  54
+===========================================
+Line-427/179993: No match. Adding protocol org.apache.hadoop.mapreduce.v2.api.MRClientProtocolPB to the server
+queried_new_template:  Adding protocol <*> to the server
+===========================================
+Query times:  55
+===========================================
+Line-428/179993: No match. IPC Server Responder: starting
+queried_new_template:  IPC Server Responder: starting
+===========================================
+Query times:  56
+===========================================
+Line-429/179993: No match. IPC Server listener on 32060: starting
+queried_new_template:  IPC Server listener on <*>: starting
+===========================================
+Query times:  57
+===========================================
+Line-430/179993: No match. Instantiated MRClientService at MSRA-SA-41.fareast.corp.microsoft.com/10.190.173.170:32060
+queried_new_template:  Instantiated MRClientService at <*>
+===========================================
+Query times:  58
+===========================================
+Line-431/179993: No match. Logging to org.slf4j.impl.Log4jLoggerAdapter(org.mortbay.log) via org.mortbay.log.Slf4jLog
+queried_new_template:  Logging to <*> via <*>
+===========================================
+Query times:  59
+===========================================
+Line-432/179993: No match. Http request log for http.requests.mapreduce is not defined
+queried_new_template:  Http request log for <*> is not defined
+===========================================
+Query times:  60
+===========================================
+Line-433/179993: No match. Added global filter 'safety' (class=org.apache.hadoop.http.HttpServer2$QuotingInputFilter)
+queried_new_template:  Added global filter <*> (class=<*>)
+===========================================
+Query times:  61
+===========================================
+Line-434/179993: No match. Added filter AM_PROXY_FILTER (class=org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter) to context mapreduce
+queried_new_template:  Added filter <*> (class=<*>) to context <*>
+===========================================
+Query times:  62
+===========================================
+Line-436/179993: No match. adding path spec: /mapreduce/*
+queried_new_template:  adding path spec: <*>
+===========================================
+Query times:  63
+===========================================
+Line-438/179993: No match. Jetty bound to port 32067
+queried_new_template:  Jetty bound to port <*>
+===========================================
+Query times:  64
+===========================================
+Line-439/179993: No match. jetty-6.1.26
+ChatGPT error
+queried_new_template:  jetty-<*>
+===========================================
+Query times:  65
+===========================================
+Line-440/179993: No match. Extract jar:file:/D:/hadoop-2.6.0-localbox/share/hadoop/yarn/hadoop-yarn-common-2.6.0-SNAPSHOT.jar!/webapps/mapreduce to C:\Users\msrabi\AppData\Local\Temp\2\Jetty_0_0_0_0_32067_mapreduce____.dbisl5\webapp
+queried_new_template:  Extract jar:<*> to <*>
+===========================================
+Query times:  66
+===========================================
+Line-441/179993: No match. Started HttpServer2$SelectChannelConnectorWithSafeStartup@0.0.0.0:32067
+queried_new_template:  Started HttpServer2$SelectChannelConnectorWithSafeStartup@<*>
+===========================================
+Query times:  67
+===========================================
+Line-442/179993: No match. Web app /mapreduce started at 32067
+queried_new_template:  Web app <*> started at <*>
+===========================================
+Query times:  68
+===========================================
+Line-443/179993: No match. Registered webapp guice modules
+queried_new_template:  Registered webapp guice modules
+===========================================
+Query times:  69
+===========================================
+Line-444/179993: No match. JOB_CREATE job_1445087491445_0005
+queried_new_template:  JOB_CREATE <*>
+===========================================
+Query times:  70
+===========================================
+Line-449/179993: No match. nodeBlacklistingEnabled:true
+ChatGPT error
+queried_new_template:  nodeBlacklistingEnabled:true
+===========================================
+Query times:  71
+===========================================
+Line-450/179993: No match. maxTaskFailuresPerNode is 3
+queried_new_template:  maxTaskFailuresPerNode is <*>
+===========================================
+Query times:  72
+===========================================
+Line-451/179993: No match. blacklistDisablePercent is 33
+queried_new_template:  blacklistDisablePercent is <*>
+===========================================
+Query times:  73
+===========================================
+Line-452/179993: No match. Connecting to ResourceManager at MSRA-SA-41/10.190.173.170:8030
+queried_new_template:  Connecting to ResourceManager at <*>
+===========================================
+Query times:  74
+===========================================
+Line-453/179993: No match. maxContainerCapability: <memory:8192, vCores:32>
+queried_new_template:  maxContainerCapability: <memory:<*>, vCores:<*>
+===========================================
+Query times:  75
+===========================================
+Line-454/179993: No match. queue: default
+queried_new_template:  queue: <*>
+===========================================
+Query times:  76
+===========================================
+Line-455/179993: No match. Upper limit on the thread pool size is 500
+queried_new_template:  Upper limit on the thread pool size is <*>
+===========================================
+Query times:  77
+===========================================
+Line-456/179993: No match. yarn.client.max-cached-nodemanagers-proxies : 0
+queried_new_template:  yarn.client.max-cached-nodemanagers-proxies : <*>
+===========================================
+Query times:  78
+===========================================
+Line-457/179993: No match. Resolved MININT-FNANLI5.fareast.corp.microsoft.com to /default-rack
+queried_new_template:  Resolved <*> to <*>
+===========================================
+Query times:  79
+===========================================
+Line-459/179993: No match. task_1445087491445_0005_m_000000 Task Transitioned from NEW to SCHEDULED
+queried_new_template:  <*> Task Transitioned from <*> to <*>
+===========================================
+Query times:  80
+===========================================
+Line-497/179993: No match. attempt_1445087491445_0005_m_000000_0 TaskAttempt Transitioned from NEW to UNASSIGNED
+queried_new_template:  <*> TaskAttempt Transitioned from <*> to <*>
+===========================================
+Query times:  81
+===========================================
+Line-511/179993: No match. mapResourceRequest:<memory:1024, vCores:1>
+queried_new_template:  mapResourceRequest:<memory:<*>, vCores:<*>
+===========================================
+Query times:  82
+===========================================
+Line-512/179993: No match. Event Writer setup for JobId: job_1445087491445_0005, File: hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0005/job_1445087491445_0005_1.jhist
+queried_new_template:  Event Writer setup for JobId: <*>, File: <*>
+===========================================
+Query times:  83
+===========================================
+Line-513/179993: No match. Before Scheduling: PendingReds:1 ScheduledMaps:13 ScheduledReds:0 AssignedMaps:0 AssignedReds:0 CompletedMaps:0 CompletedReds:0 ContAlloc:0 ContRel:0 HostLocal:0 RackLocal:0
+queried_new_template:  Before Scheduling: PendingReds:<*> ScheduledMaps:<*> ScheduledReds:<*> AssignedMaps:<*> AssignedReds:<*> CompletedMaps:<*> CompletedReds:<*> ContAlloc:<*> ContRel:<*> HostLocal:<*> RackLocal:<*>
+===========================================
+Query times:  84
+===========================================
+Line-514/179993: No match. getResources() for application_1445087491445_0005: ask=7 release= 0 newContainers=0 finishedContainers=0 resourcelimit=<memory:13312, vCores:-7> knownNMs=3
+queried_new_template:  getResources() for <*>: ask=<*> release= <*> newContainers=<*> finishedContainers=<*> resourcelimit=<memory:<*>, vCores:<*> knownNMs=<*>
+===========================================
+Query times:  85
+===========================================
+Line-515/179993: No match. Recalculating schedule, headroom=<memory:13312, vCores:-7>
+queried_new_template:  Recalculating schedule, headroom=<*>
+===========================================
+Query times:  86
+===========================================
+Line-516/179993: No match. Reduce slow start threshold not met. completedMapsForReduceSlowstart 1
+queried_new_template:  Reduce slow start threshold not met. completedMapsForReduceSlowstart <*>
+===========================================
+Query times:  87
+===========================================
+Line-517/179993: No match. Got allocated containers 4
+queried_new_template:  Got allocated containers <*>
+===========================================
+Query times:  88
+===========================================
+Line-518/179993: No match. Assigned container container_1445087491445_0005_01_000002 to attempt_1445087491445_0005_m_000000_0
+queried_new_template:  Assigned container <*> to <*>
+===========================================
+Query times:  89
+===========================================
+Line-525/179993: No match. After Scheduling: PendingReds:1 ScheduledMaps:9 ScheduledReds:0 AssignedMaps:4 AssignedReds:0 CompletedMaps:0 CompletedReds:0 ContAlloc:4 ContRel:0 HostLocal:3 RackLocal:1
+queried_new_template:  After Scheduling: PendingReds:<*> ScheduledMaps:<*> ScheduledReds:<*> AssignedMaps:<*> AssignedReds:<*> CompletedMaps:<*> CompletedReds:<*> ContAlloc:<*> ContRel:<*> HostLocal:<*> RackLocal:<*>
+===========================================
+Query times:  90
+===========================================
+Line-527/179993: No match. The job-jar file on the remote FS is hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0005/job.jar
+queried_new_template:  The job-jar file on the remote FS is <*>
+===========================================
+Query times:  91
+===========================================
+Line-528/179993: No match. The job-conf file on the remote FS is /tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0005/job.xml
+queried_new_template:  The job-conf file on the remote FS is <*>
+===========================================
+Query times:  92
+===========================================
+Line-529/179993: No match. Adding #0 tokens and #1 secret keys for NM use for launching container
+queried_new_template:  Adding <*> tokens and <*> secret keys for NM use for launching container
+===========================================
+Query times:  93
+===========================================
+Line-530/179993: No match. Size of containertokens_dob is 1
+queried_new_template:  Size of containertokens_dob is <*>
+===========================================
+Query times:  94
+===========================================
+Line-531/179993: No match. Putting shuffle token in serviceData
+queried_new_template:  Putting shuffle token in serviceData
+===========================================
+Query times:  95
+===========================================
+Line-539/179993: No match. Processing the event EventType: CONTAINER_REMOTE_LAUNCH for container container_1445087491445_0005_01_000002 taskAttempt attempt_1445087491445_0005_m_000000_0
+queried_new_template:  Processing the event EventType: <*> for container <*> taskAttempt <*>
+===========================================
+Query times:  96
+===========================================
+Line-543/179993: No match. Launching attempt_1445087491445_0005_m_000001_0
+queried_new_template:  Launching <*>
+===========================================
+Query times:  97
+===========================================
+Line-547/179993: No match. Opening proxy : MSRA-SA-41.fareast.corp.microsoft.com:30535
+queried_new_template:  Opening proxy : <*>
+===========================================
+Query times:  98
+===========================================
+Line-551/179993: No match. Shuffle port returned by ContainerManager for attempt_1445087491445_0005_m_000001_0 : 13562
+queried_new_template:  Shuffle port returned by ContainerManager for <*>
+===========================================
+Query times:  99
+===========================================
+Line-555/179993: No match. TaskAttempt: [attempt_1445087491445_0005_m_000002_0] using containerId: [container_1445087491445_0005_01_000005 on NM: [MSRA-SA-39.fareast.corp.microsoft.com:49130]
+queried_new_template:  TaskAttempt: [<*>] using containerId: [<*> on NM: [<*>]]
+===========================================
+Query times:  100
+===========================================
+Line-563/179993: No match. ATTEMPT_START task_1445087491445_0005_m_000002
+queried_new_template:  ATTEMPT_START <*>
+===========================================
+Query times:  101
+===========================================
+Line-576/179993: No match. Auth successful for job_1445087491445_0005 (auth:SIMPLE)
+queried_new_template:  Auth successful for <*> (auth:SIMPLE)
+===========================================
+Query times:  102
+===========================================
+Line-577/179993: No match. JVM with ID : jvm_1445087491445_0005_m_000002 asked for a task
+queried_new_template:  JVM with ID : <*> asked for a task
+===========================================
+Query times:  103
+===========================================
+Line-578/179993: No match. JVM with ID: jvm_1445087491445_0005_m_000002 given task: attempt_1445087491445_0005_m_000000_0
+queried_new_template:  JVM with ID: <*> given task: <*>
+===========================================
+Query times:  104
+===========================================
+Line-645/179993: No match. Progress of TaskAttempt attempt_1445087491445_0005_m_000000_0 is : 0.12453667
+queried_new_template:  Progress of TaskAttempt <*> is : <*>
+===========================================
+Query times:  105
+===========================================
+Line-659/179993: No match. Exception in createBlockOutputStream
+queried_new_template:  Exception in createBlockOutputStream
+===========================================
+Query times:  106
+===========================================
+Line-660/179993: No match. Abandoning BP-1347369012-10.190.173.170-1444972147527:blk_1073742931_2130
+queried_new_template:  Abandoning <*>
+===========================================
+Query times:  107
+===========================================
+Line-661/179993: No match. Excluding datanode 10.86.169.121:50010
+queried_new_template:  Excluding datanode <*>
+===========================================
+Query times:  108
+===========================================
+Line-1100/179993: No match. Done acknowledgement from attempt_1445087491445_0005_m_000000_0
+queried_new_template:  Done acknowledgement from <*>
+===========================================
+Query times:  109
+===========================================
+Line-1103/179993: No match. KILLING attempt_1445087491445_0005_m_000000_0
+queried_new_template:  KILLING <*>
+===========================================
+Query times:  110
+===========================================
+Line-1106/179993: No match. Task succeeded with attempt attempt_1445087491445_0005_m_000000_0
+queried_new_template:  Task succeeded with attempt <*>
+===========================================
+Query times:  111
+===========================================
+Line-1108/179993: No match. Num completed Tasks: 1
+queried_new_template:  Num completed Tasks: <*>
+===========================================
+Query times:  112
+===========================================
+Line-1112/179993: No match. Reduce slow start threshold reached. Scheduling reduces.
+queried_new_template:  Reduce slow start threshold reached. Scheduling reduces.
+===========================================
+Query times:  113
+===========================================
+Line-1113/179993: No match. All maps assigned. Ramping up all remaining reduces:1
+queried_new_template:  All maps assigned. Ramping up all remaining reduces:<*>
+===========================================
+Query times:  114
+===========================================
+Line-1120/179993: No match. Received completed container container_1445087491445_0005_01_000002
+queried_new_template:  Received completed container <*>
+===========================================
+Query times:  115
+===========================================
+Line-1122/179993: No match. Diagnostics report from attempt_1445087491445_0005_m_000000_0: Container killed by the ApplicationMaster.
+queried_new_template:  Diagnostics report from <*>: Container killed by the ApplicationMaster.
+===========================================
+Query times:  116
+===========================================
+Line-1127/179993: No match. Assigned to reduce
+queried_new_template:  Assigned to reduce
+===========================================
+Query times:  117
+===========================================
+Line-1149/179993: No match. DefaultSpeculator.addSpeculativeAttempt -- we are speculating task_1445087491445_0005_m_000011
+queried_new_template:  DefaultSpeculator.addSpeculativeAttempt -- we are speculating <*>
+===========================================
+Query times:  118
+===========================================
+Line-1150/179993: No match. We launched 1 speculations. Sleeping 15000 milliseconds.
+queried_new_template:  We launched <*> speculations. Sleeping <*> milliseconds.
+===========================================
+Query times:  119
+===========================================
+Line-1151/179993: No match. Scheduling a redundant attempt for task task_1445087491445_0005_m_000011
+queried_new_template:  Scheduling a redundant attempt for task <*>
+===========================================
+Query times:  120
+===========================================
+Line-1227/179993: No match. MapCompletionEvents request from attempt_1445087491445_0005_r_000000_0. startIndex 0 maxEvents 10000
+queried_new_template:  MapCompletionEvents request from <*>. startIndex <*> maxEvents <*>
+===========================================
+Query times:  121
+===========================================
+Line-1731/179993: No match. Killing taskAttempt:attempt_1445087491445_0005_m_000009_0 because it is running on unusable node:04DN8IQ.fareast.corp.microsoft.com:55452
+queried_new_template:  Killing taskAttempt:<*> because it is running on unusable node:<*>
+===========================================
+Query times:  122
+===========================================
+Line-1764/179993: No match. Diagnostics report from attempt_1445087491445_0005_r_000000_0: Container released on a *lost* node
+queried_new_template:  Diagnostics report from <*>: Container released on a *lost* node
+===========================================
+Query times:  123
+===========================================
+Line-1795/179993: No match. Could not delete hdfs://msra-sa-41:9000/out/out2/_temporary/1/_temporary/attempt_1445087491445_0005_m_000011_1
+queried_new_template:  Could not delete <*>
+===========================================
+Query times:  124
+===========================================
+Line-1852/179993: No match. completedMapPercent 0.53846157 totalResourceLimit:<memory:16384, vCores:-4> finalMapResourceLimit:<memory:8192, vCores:-2> finalReduceResourceLimit:<memory:8192, vCores:-2> netScheduledMapResource:<memory:12288, vCores:12> netScheduledReduceResource:<memory:0, vCores:0>
+queried_new_template:  completedMapPercent <*> totalResourceLimit:<memory:<*>, vCores:<*> finalMapResourceLimit:<memory:<*>, vCores:<*> finalReduceResourceLimit:<memory:<*>, vCores:<*> netScheduledMapResource:<memory:<*>, vCores:<*> netScheduledReduceResource:<memory:<*>, vCores:<*>
+===========================================
+Query times:  125
+===========================================
+Line-1853/179993: No match. Ramping up 1
+queried_new_template:  Ramping up <*>
+===========================================
+Query times:  126
+===========================================
+Line-1856/179993: No match. Socket Reader #1 for port 32070: readAndProcess from client 10.86.164.9 threw exception [java.io.IOException: An existing connection was forcibly closed by the remote host]
+queried_new_template:  Socket Reader <*> for port <*>: readAndProcess from client <*> threw exception [<*>]
+===========================================
+Query times:  127
+===========================================
+Line-2007/179993: No match. Issuing kill to other attempt attempt_1445087491445_0005_m_000009_2
+queried_new_template:  Issuing kill to other attempt <*>
+===========================================
+Query times:  128
+===========================================
+Line-2650/179993: No match. Commit-pending state update from attempt_1445087491445_0005_r_000000_1
+queried_new_template:  Commit-pending state update from <*>
+===========================================
+Query times:  129
+===========================================
+Line-2652/179993: No match. attempt_1445087491445_0005_r_000000_1 given a go for committing the task output.
+queried_new_template:  <*> given a go for committing the task output.
+===========================================
+Query times:  130
+===========================================
+Line-2653/179993: No match. Commit go/no-go request from attempt_1445087491445_0005_r_000000_1
+queried_new_template:  Commit go/no-go request from <*>
+===========================================
+Query times:  131
+===========================================
+Line-2654/179993: No match. Result of canCommit for attempt_1445087491445_0005_r_000000_1:true
+queried_new_template:  Result of canCommit for <*>
+===========================================
+Query times:  132
+===========================================
+Line-2665/179993: No match. Calling handler for JobFinishedEvent
+queried_new_template:  Calling handler for JobFinishedEvent
+===========================================
+Query times:  133
+===========================================
+Line-2666/179993: No match. We are finishing cleanly so this is the last retry
+queried_new_template:  We are finishing cleanly so this is the last retry
+===========================================
+Query times:  134
+===========================================
+Line-2667/179993: No match. Notify RMCommunicator isAMLastRetry: true
+queried_new_template:  Notify RMCommunicator isAMLastRetry: <*>
+===========================================
+Query times:  135
+===========================================
+Line-2668/179993: No match. RMCommunicator notified that shouldUnregistered is: true
+queried_new_template:  RMCommunicator notified that shouldUnregistered is: <*>
+===========================================
+Query times:  136
+===========================================
+Line-2669/179993: No match. Notify JHEH isAMLastRetry: true
+queried_new_template:  Notify JHEH isAMLastRetry: <*>
+===========================================
+Query times:  137
+===========================================
+Line-2670/179993: No match. JobHistoryEventHandler notified that forceJobCompletion is true
+queried_new_template:  JobHistoryEventHandler notified that forceJobCompletion is <*>
+===========================================
+Query times:  138
+===========================================
+Line-2671/179993: No match. Calling stop for all the services
+queried_new_template:  Calling stop for all the services
+===========================================
+Query times:  139
+===========================================
+Line-2672/179993: No match. Stopping JobHistoryEventHandler. Size of the outstanding queue size is 0
+queried_new_template:  Stopping JobHistoryEventHandler. Size of the outstanding queue size is <*>
+===========================================
+Query times:  140
+===========================================
+Line-2673/179993: No match. Copying hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0005/job_1445087491445_0005_1.jhist to hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging
+queried_new_template:  Copying <*> to <*>
+===========================================
+Query times:  141
+===========================================
+Line-2674/179993: No match. Copied to done location: hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging
+queried_new_template:  Copied to done location: <*>
+===========================================
+Query times:  142
+===========================================
+Line-2677/179993: No match. Moved tmp to done: hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging
+queried_new_template:  Moved tmp to done: <*>
+===========================================
+Query times:  143
+===========================================
+Line-2680/179993: No match. Setting job diagnostics to
+queried_new_template:  Setting job diagnostics to
+===========================================
+Query times:  144
+===========================================
+Line-2681/179993: No match. History url is http://MSRA-SA-41.fareast.corp.microsoft.com:19888/jobhistory/job/job_1445087491445_0005
+queried_new_template:  History url is <*>
+===========================================
+Query times:  145
+===========================================
+Line-2682/179993: No match. Waiting for application to be successfully unregistered.
+queried_new_template:  Waiting for application to be successfully unregistered.
+===========================================
+Query times:  146
+===========================================
+Line-2683/179993: No match. Final Stats: PendingReds:0 ScheduledMaps:0 ScheduledReds:0 AssignedMaps:0 AssignedReds:1 CompletedMaps:13 CompletedReds:0 ContAlloc:27 ContRel:0 HostLocal:12 RackLocal:13
+queried_new_template:  Final Stats: PendingReds:<*> ScheduledMaps:<*> ScheduledReds:<*> AssignedMaps:<*> AssignedReds:<*> CompletedMaps:<*> CompletedReds:<*> ContAlloc:<*> ContRel:<*> HostLocal:<*> RackLocal:<*>
+===========================================
+Query times:  147
+===========================================
+Line-2684/179993: No match. Deleting staging directory hdfs://msra-sa-41:9000 /tmp/hadoop-yarn/staging/msrabi/.staging/job_1445087491445_0005
+queried_new_template:  Deleting staging directory <*> <*>
+===========================================
+Query times:  148
+===========================================
+Line-2685/179993: No match. Stopping server on 32070
+queried_new_template:  Stopping server on <*>
+===========================================
+Query times:  149
+===========================================
+Line-2686/179993: No match. Stopping IPC Server listener on 32070
+queried_new_template:  Stopping IPC Server listener on <*>
+===========================================
+Query times:  150
+===========================================
+Line-2687/179993: No match. Stopping IPC Server Responder
+queried_new_template:  Stopping IPC Server Responder
+===========================================
+Query times:  151
+===========================================
+Line-2688/179993: No match. TaskHeartbeatHandler thread interrupted
+queried_new_template:  TaskHeartbeatHandler thread interrupted
+===========================================
+Query times:  152
+===========================================
+Line-3555/179993: No match. Read 227948850 bytes from map-output for attempt_1445087491445_0005_m_000000_0
+queried_new_template:  Read <*> bytes from map-output for <*>
+===========================================
+Query times:  153
+===========================================
+Line-3556/179993: No match. MSRA-SA-41.fareast.corp.microsoft.com:13562 freed by fetcher#4 in 2525ms
+queried_new_template:  <*> freed by fetcher#<*> in <*>
+===========================================
+Query times:  154
+===========================================
+Line-3630/179993: No match. EventFetcher is interrupted.. Returning
+queried_new_template:  EventFetcher is interrupted.. Returning
+===========================================
+Query times:  155
+===========================================
+Line-3631/179993: No match. finalMerge called with 0 in-memory map-outputs and 13 on-disk map-outputs
+queried_new_template:  finalMerge called with <*> in-memory map-outputs and <*> on-disk map-outputs
+===========================================
+Query times:  156
+===========================================
+Line-3632/179993: No match. Merging 13 files, 2831866878 bytes from disk
+queried_new_template:  Merging <*> files, <*> bytes from disk
+===========================================
+Query times:  157
+===========================================
+Line-3633/179993: No match. Merging 0 segments, 0 bytes from memory into reduce
+queried_new_template:  Merging <*> segments, <*> bytes from memory into reduce
+===========================================
+Query times:  158
+===========================================
+Line-3635/179993: No match. Merging 4 intermediate segments out of a total of 13
+queried_new_template:  Merging <*> intermediate segments out of a total of <*>
+===========================================
+Query times:  159
+===========================================
+Line-3639/179993: No match. Task attempt_1445087491445_0005_r_000000_1 is allowed to commit now
+queried_new_template:  Task <*> is allowed to commit now
+===========================================
+Query times:  160
+===========================================
+Line-3640/179993: No match. Saved output of task 'attempt_1445087491445_0005_r_000000_1' to hdfs://msra-sa-41:9000/out/out2/_temporary/1/task_1445087491445_0005_r_000000
+queried_new_template:  Saved output of task <*> to <*>
+===========================================
+Query times:  161
+===========================================
+Line-3659/179993: No match. Recovery is enabled. Will try to recover from previous life on best effort basis.
+queried_new_template:  Recovery is enabled. Will try to recover from previous life on best effort basis.
+===========================================
+Query times:  162
+===========================================
+Line-3661/179993: No match. Previous history file is at hdfs://msra-sa-41:9000/tmp/hadoop-yarn/staging/msrabi/.staging/job_1445062781478_0018/job_1445062781478_0018_1.jhist
+queried_new_template:  Previous history file is at <*>
+===========================================
+Query times:  163
+===========================================
+Line-3662/179993: No match. Read from history task task_1445062781478_0018_m_000008
+queried_new_template:  Read from history task <*>
+===========================================
+Query times:  164
+===========================================
+Line-3671/179993: No match. Read completed tasks from history 9
+queried_new_template:  Read completed tasks from history <*>
+===========================================
+Query times:  165
+===========================================
+Line-3713/179993: No match. Recovering task task_1445062781478_0018_m_000000 from prior app attempt, status was SUCCEEDED
+queried_new_template:  Recovering task <*> from prior app attempt, status was <*>
+===========================================
+Query times:  166
+===========================================
+Line-4444/179993: No match. Stopping MapTask metrics system...
+queried_new_template:  Stopping MapTask metrics system...
+===========================================
+Query times:  167
+===========================================
+Line-4445/179993: No match. MapTask metrics system stopped.
+queried_new_template:  MapTask metrics system stopped.
+===========================================
+Query times:  168
+===========================================
+Line-4446/179993: No match. MapTask metrics system shutdown complete.
+queried_new_template:  MapTask metrics system shutdown complete.
+===========================================
+Query times:  169
+===========================================
+Line-4734/179993: No match. Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: "04DN8IQ/10.86.164.9"; destination host is: "minint-75dgdam1.fareast.corp.microsoft.com":53419;
+queried_new_template:  Communication exception: java.io.IOException: Failed on local exception: java.io.IOException: An existing connection was forcibly closed by the remote host; Host Details : local host is: "<*>"; destination host is: "<*>":<*>;
+===========================================
+Query times:  170
+===========================================
+Line-4735/179993: No match. Retrying connect to server: minint-75dgdam1.fareast.corp.microsoft.com/10.86.165.66:53419. Already tried 0 time(s); maxRetries=45
+queried_new_template:  Retrying connect to server: <*>. Already tried <*> time(s); maxRetries=<*>
+===========================================
+Query times:  171
+===========================================
+Line-5444/179993: No match. Releasing unassigned and invalid container Container: [ContainerId: container_1445062781478_0018_01_000012, NodeId: MININT-FNANLI5.fareast.corp.microsoft.com:64642, NodeHttpAddress: MININT-FNANLI5.fareast.corp.microsoft.com:8042, Resource: <memory:1024, vCores:1>, Priority: 20, Token: Token { kind: ContainerToken, service: 10.86.169.121:64642 }, ]. RM may have assignment issues
+queried_new_template:  Releasing unassigned and invalid container Container: [ContainerId: <*>, NodeId: <*>, NodeHttpAddress: <*>, Resource: <memory:<*>, vCores:<*>, Priority: <*>, Token: Token { kind: ContainerToken, service: <*> }, ]. RM may have assignment issues
+===========================================
+Query times:  172
+===========================================
+Line-5460/179993: No match. Container complete event for unknown container id container_1445062781478_0018_01_000012
+queried_new_template:  Container complete event for unknown container id <*>
+===========================================
+Query times:  173
+===========================================
+Line-5462/179993: No match. Cannot assign container Container: [ContainerId: container_1445062781478_0018_01_000013, NodeId: MININT-75DGDAM1.fareast.corp.microsoft.com:51951, NodeHttpAddress: MININT-75DGDAM1.fareast.corp.microsoft.com:8042, Resource: <memory:1024, vCores:1>, Priority: 20, Token: Token { kind: ContainerToken, service: 10.86.165.66:51951 }, ] for a map as either container memory less than required <memory:1024, vCores:1> or no pending map tasks - maps.isEmpty=true
+queried_new_template:  Cannot assign container Container: [ContainerId: <*>, NodeId: <*>, NodeHttpAddress: <*>, Resource: <memory:<*>, vCores:<*>, Priority: <*>, Token: Token { kind: ContainerToken, service: <*> }, ] for a map as either container memory less than required <memory:<*>, vCores:<*> or no pending map tasks - maps.isEmpty=<*>
+===========================================
+Query times:  174
+===========================================
+Line-7287/179993: No match. Exception in getting events
+queried_new_template:  Exception in getting events
+===========================================
+Query times:  175
+===========================================
+Line-7289/179993: No match. Retrying connect to server: minint-75dgdam1.fareast.corp.microsoft.com/10.86.165.66:53419. Already tried 0 time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=10, sleepTime=1000 MILLISECONDS)
+queried_new_template:  Retrying connect to server: <*>. Already tried <*> time(s); retry policy is RetryUpToMaximumCountWithFixedSleep(maxRetries=<*>, sleepTime=<*> MILLISECONDS)
+===========================================
+Query times:  176
+===========================================
+Line-10314/179993: No match. Address change detected. Old: msra-sa-41/10.190.173.170:9000 New: msra-sa-41:9000
+queried_new_template:  Address change detected. Old: <*> New: <*>
+===========================================
+Query times:  177
+===========================================
+Line-10315/179993: No match. Failed to renew lease for [DFSClient_NONMAPREDUCE_483047941_1] for 46 seconds. Will retry shortly ...
+queried_new_template:  Failed to renew lease for <*> for <*> seconds. Will retry shortly ...
+===========================================
+Query times:  178
+===========================================
+Line-10350/179993: No match. ERROR IN CONTACTING RM.
+queried_new_template:  ERROR IN CONTACTING RM.
+===========================================
+Query times:  179
+===========================================
+Line-10608/179993: No match. Communication exception: java.net.ConnectException: Call From MSRA-SA-39/172.22.149.145 to minint-fnanli5.fareast.corp.microsoft.com:49594 failed on connection exception: java.net.ConnectException: Connection timed out: no further information; For more details see: http://wiki.apache.org/hadoop/ConnectionRefused
+queried_new_template:  Communication exception: java.net.ConnectException: Call From <*> to <*> failed on connection exception: java.net.ConnectException: Connection timed out: no further information; For more details see: <*>
+===========================================
+Query times:  180
+===========================================
+Line-11719/179993: No match. TaskAttempt killed because it ran on unusable node MININT-FNANLI5.fareast.corp.microsoft.com:55629. AttemptId:attempt_1445087491445_0002_m_000006_1
+queried_new_template:  TaskAttempt killed because it ran on unusable node <*>. AttemptId:<*>
+===========================================
+Query times:  181
+===========================================
+Line-13853/179993: No match. Stopping ReduceTask metrics system...
+queried_new_template:  Stopping ReduceTask metrics system...
+===========================================
+Query times:  182
+===========================================
+Line-13854/179993: No match. ReduceTask metrics system stopped.
+queried_new_template:  ReduceTask metrics system stopped.
+===========================================
+Query times:  183
+===========================================
+Line-13855/179993: No match. ReduceTask metrics system shutdown complete.
+queried_new_template:  ReduceTask metrics system shutdown complete.
+===========================================
+Query times:  184
+===========================================
+Line-18035/179993: No match. DFSOutputStream ResponseProcessor exception for block BP-1347369012-10.190.173.170-1444972147527:blk_1073742514_1708
+queried_new_template:  DFSOutputStream ResponseProcessor exception for block <*>
+===========================================
+Query times:  185
+===========================================
+Line-18036/179993: No match. Error Recovery for block BP-1347369012-10.190.173.170-1444972147527:blk_1073742514_1708 in pipeline 10.190.173.170:50010, 10.86.164.9:50010: bad datanode 10.86.164.9:50010
+queried_new_template:  Error Recovery for block <*> in pipeline <*>: bad datanode <*>
+===========================================
+Query times:  186
+===========================================
+Line-21674/179993: No match. Failed to connect to /172.22.149.145:50010 for block, add to deadNodes and continue. java.net.NoRouteToHostException: No route to host: no further information
+queried_new_template:  Failed to connect to <*> for block, add to deadNodes and continue. java.net.NoRouteToHostException: No route to host: no further information
+===========================================
+Query times:  187
+===========================================
+Line-21677/179993: No match. Could not obtain BP-1347369012-10.190.173.170-1444972147527:blk_1073741828_1004 from any node: java.io.IOException: No live nodes contain block BP-1347369012-10.190.173.170-1444972147527:blk_1073741828_1004 after checking nodes = [172.22.149.145:50010, 10.190.173.170:50010], ignoredNodes = null No live nodes contain current block Block locations: 172.22.149.145:50010 10.190.173.170:50010 Dead nodes: 10.190.173.170:50010 172.22.149.145:50010. Will get new block locations from namenode and retry...
+queried_new_template:  Could not obtain <*> from any node: java.io.IOException: No live nodes contain block <*> after checking nodes = <*>, ignoredNodes = <*> No live nodes contain current block Block locations: <*> Dead nodes: <*>. Will get new block locations from namenode and retry...
+===========================================
+Query times:  188
+===========================================
+Line-21678/179993: No match. DFS chooseDataNode: got # 1 IOException, will wait for 723.7852941897946 msec.
+queried_new_template:  DFS chooseDataNode: got # <*> IOException, will wait for <*> msec.
+===========================================
+Query times:  189
+===========================================
+Line-21685/179993: No match. DFS Read
+queried_new_template:  DFS Read
+===========================================
+Query times:  190
+===========================================
+Line-21693/179993: No match. Exception running child : java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost
+queried_new_template:  Exception running child : java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>
+===========================================
+Query times:  191
+===========================================
+Line-21694/179993: No match. Runnning cleanup for the task
+queried_new_template:  Runnning cleanup for the task
+===========================================
+Query times:  192
+===========================================
+Line-21696/179993: No match. Exception cleaning up: java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost
+queried_new_template:  Exception cleaning up: java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>
+===========================================
+Query times:  193
+===========================================
+Line-22839/179993: No match. Slow ReadProcessor read fields took 65020ms (threshold=30000ms); ack: seqno: -2 status: SUCCESS status: ERROR downstreamAckTimeNanos: 0, targets: [10.86.169.121:50010, 10.190.173.170:50010]
+queried_new_template:  Slow ReadProcessor read fields took <*> (threshold=<*>); ack: seqno: <*> status: <*> status: <*> downstreamAckTimeNanos: <*>, targets: <*>
+===========================================
+Query times:  194
+===========================================
+Line-22843/179993: No match. DataStreamer Exception
+queried_new_template:  DataStreamer Exception
+===========================================
+Query times:  195
+===========================================
+Line-22951/179993: No match. Task: attempt_1445144423722_0020_m_000002_0 - exited : java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost
+queried_new_template:  Task: <*> - exited : java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>
+===========================================
+Query times:  196
+===========================================
+Line-22952/179993: No match. Diagnostics report from attempt_1445144423722_0020_m_000002_0: Error: java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to msra-sa-41:9000 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost
+queried_new_template:  Diagnostics report from <*>: Error: java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>
+===========================================
+Query times:  197
+===========================================
+Line-22964/179993: No match. Task cleanup failed for attempt attempt_1445144423722_0020_m_000002_0
+queried_new_template:  Task cleanup failed for attempt <*>
+===========================================
+Query times:  198
+===========================================
+Line-22969/179993: No match. Error writing History Event: org.apache.hadoop.mapreduce.jobhistory.TaskAttemptUnsuccessfulCompletionEvent@7317849d
+queried_new_template:  Error writing History Event: <*>
+===========================================
+Query times:  199
+===========================================
+Line-22970/179993: No match. 1 failures on node MININT-FNANLI5.fareast.corp.microsoft.com
+queried_new_template:  <*> failures on node <*>
+===========================================
+Query times:  200
+===========================================
+Line-22971/179993: No match. Added attempt_1445144423722_0020_m_000002_1 to list of failed maps
+queried_new_template:  Added <*> to list of failed maps
+===========================================
+Query times:  201
+===========================================
+Line-23941/179993: No match. Could not contact RM after 360000 milliseconds.
+queried_new_template:  Could not contact RM after <*> milliseconds.
+===========================================
+Query times:  202
+===========================================
+Line-23942/179993: No match. Error communicating with RM: Could not contact RM after 360000 milliseconds.
+queried_new_template:  Error communicating with RM: Could not contact RM after <*> milliseconds.
+===========================================
+Query times:  203
+===========================================
+Line-23950/179993: No match. In stop, writing event MAP_ATTEMPT_FAILED
+queried_new_template:  In stop, writing event <*>
+===========================================
+Query times:  204
+===========================================
+Line-23951/179993: No match. Service JobHistoryEventHandler failed in state STOPPED; cause: org.apache.avro.AvroTypeException: Attempt to process a enum when a union was expected.
+queried_new_template:  Service <*> failed in state <*>; cause: <*>: Attempt to process a enum when a union was expected.
+===========================================
+Query times:  205
+===========================================
+Line-23955/179993: No match. Diagnostics report from attempt_1445144423722_0020_m_000006_0: cleanup failed for container container_1445144423722_0020_01_000008 : java.lang.IllegalArgumentException: java.net.UnknownHostException: MSRA-SA-41.fareast.corp.microsoft.com
+queried_new_template:  Diagnostics report from <*>: cleanup failed for container <*> : java.lang.IllegalArgumentException: java.net.UnknownHostException: <*>
+===========================================
+Query times:  206
+===========================================
+Line-24007/179993: No match. Exception while unregistering
+queried_new_template:  Exception while unregistering
+===========================================
+Query times:  207
+===========================================
+Line-24014/179993: No match. Graceful stop failed
+queried_new_template:  Graceful stop failed
+===========================================
+Query times:  208
+===========================================
+Line-34586/179993: No match. Diagnostics report from attempt_1445062781478_0017_m_000002_0: AttemptID:attempt_1445062781478_0017_m_000002_0 Timed out after 600 secs
+queried_new_template:  Diagnostics report from <*>: AttemptID:<*> Timed out after <*> secs
+===========================================
+Query times:  209
+Finished processing line:  35998
+===========================================
+Line-40436/179993: No match. Ramping down all scheduled reduces:0
+queried_new_template:  Ramping down all scheduled reduces:<*>
+===========================================
+Query times:  210
+===========================================
+Line-40437/179993: No match. Going to preempt 1 due to lack of space for maps
+queried_new_template:  Going to preempt <*> due to lack of space for maps
+===========================================
+Query times:  211
+===========================================
+Line-44731/179993: No match. Preempting attempt_1445087491445_0004_r_000000_1000
+queried_new_template:  Preempting <*>
+===========================================
+Query times:  212
+===========================================
+Line-44745/179993: No match. Reduce preemption successful attempt_1445087491445_0004_r_000000_1000
+queried_new_template:  Reduce preemption successful <*>
+===========================================
+Query times:  213
+===========================================
+Line-45405/179993: No match. Connection retry failed with 4 attempts in 180 seconds
+queried_new_template:  Connection retry failed with <*> attempts in <*> seconds
+===========================================
+Query times:  214
+===========================================
+Line-45406/179993: No match. Failed to connect to MININT-FNANLI5.fareast.corp.microsoft.com:13562 with 1 map outputs
+queried_new_template:  Failed to connect to <*> with <*> map outputs
+===========================================
+Query times:  215
+===========================================
+Line-45407/179993: No match. Reporting fetch failure for attempt_1445087491445_0004_m_000005_0 to jobtracker.
+queried_new_template:  Reporting fetch failure for <*> to jobtracker.
+===========================================
+Query times:  216
+===========================================
+Line-47896/179993: No match. Error communicating with RM: Resource Manager doesn't recognize AttemptId: application_1445087491445_0004
+queried_new_template:  Error communicating with RM: Resource Manager doesn't recognize AttemptId: <*>
+===========================================
+Query times:  217
+===========================================
+Line-54123/179993: No match. Found jobId job_1445175094696_0003 to have not been closed. Will close
+queried_new_template:  Found jobId <*> to have not been closed. Will close
+===========================================
+Query times:  218
+===========================================
+Line-59476/179993: No match. Communication exception: java.net.NoRouteToHostException: No Route to Host from MININT-FNANLI5/127.0.0.1 to 10.190.173.170:25859 failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: http://wiki.apache.org/hadoop/NoRouteToHost
+queried_new_template:  Communication exception: java.net.NoRouteToHostException: No Route to Host from <*> to <*> failed on socket timeout exception: java.net.NoRouteToHostException: No route to host: no further information; For more details see: <*>
+===========================================
+Query times:  219
+===========================================
+Line-59488/179993: No match. Process Thread Dump: Communication exception
+queried_new_template:  Process Thread Dump: <*>
+===========================================
+Query times:  220
+===========================================
+Line-59489/179993: No match. Last retry, killing attempt_1445175094696_0004_m_000005_0
+queried_new_template:  Last retry, killing <*>
+===========================================
+Query times:  221
+===========================================
+Line-65944/179993: No match. Diagnostics report from attempt_1445182159119_0002_m_000007_0: Error: org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for output/attempt_1445182159119_0002_m_000007_0/file.out
+queried_new_template:  Diagnostics report from <*>: Error: org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for <*>
+===========================================
+Query times:  222
+===========================================
+Line-67016/179993: No match. Ignoring exception during close for org.apache.hadoop.mapred.MapTask$NewOutputCollector@6a6585ee
+queried_new_template:  Ignoring exception during close for <*>
+===========================================
+Query times:  223
+===========================================
+Line-67017/179993: No match. Exception running child : org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for output/attempt_1445182159119_0002_m_000007_0/file.out
+queried_new_template:  Exception running child : org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for <*>
+===========================================
+Query times:  224
+===========================================
+Line-70879/179993: No match. Task: attempt_1445182159119_0003_m_000000_0 - failed due to FSError: java.io.IOException: There is not enough space on the disk
+queried_new_template:  Task: <*> - failed due to FSError: java.io.IOException: There is not enough space on the disk
+===========================================
+Query times:  225
+===========================================
+Line-70898/179993: No match. Diagnostics report from attempt_1445182159119_0003_r_000000_0: Error: org.apache.hadoop.mapreduce.task.reduce.Shuffle$ShuffleError: error in shuffle in fetcher#3
+queried_new_template:  Diagnostics report from <*>: Error: org.apache.hadoop.mapreduce.task.reduce.Shuffle$ShuffleError: error in shuffle in fetcher#<*>
+===========================================
+Query times:  226
+===========================================
+Line-70923/179993: No match. Assigning container Container: [ContainerId: container_1445182159119_0003_01_000016, NodeId: 04DN8IQ.fareast.corp.microsoft.com:64260, NodeHttpAddress: 04DN8IQ.fareast.corp.microsoft.com:8042, Resource: <memory:1024, vCores:1>, Priority: 5, Token: Token { kind: ContainerToken, service: 10.86.164.138:64260 }, ] to fast fail map
+queried_new_template:  Assigning container <*> to <*>
+===========================================
+Query times:  227
+===========================================
+Line-70924/179993: No match. Assigned from earlierFailedMaps
+queried_new_template:  Assigned from earlierFailedMaps
+===========================================
+Query times:  228
+Finished processing line:  71996
+===========================================
+Line-72489/179993: No match. Exception running child : org.apache.hadoop.mapreduce.task.reduce.Shuffle$ShuffleError: error in shuffle in fetcher#3
+queried_new_template:  Exception running child : org.apache.hadoop.mapreduce.task.reduce.Shuffle$ShuffleError: error in shuffle in fetcher#<*>
+===========================================
+Query times:  229
+===========================================
+Line-74287/179993: No match. Task: attempt_1445182159119_0004_m_000004_0 - exited : java.io.IOException: There is not enough space on the disk
+queried_new_template:  Task: <*> - exited : <*>
+===========================================
+Query times:  230
+===========================================
+Line-74288/179993: No match. Diagnostics report from attempt_1445182159119_0004_m_000004_0: Error: java.io.IOException: There is not enough space on the disk
+queried_new_template:  Diagnostics report from <*>: Error: java.io.IOException: There is not enough space on the disk
+===========================================
+Query times:  231
+===========================================
+Line-74304/179993: No match. Diagnostics report from attempt_1445182159119_0004_m_000004_0: Error: java.io.IOException: Spill failed
+queried_new_template:  Diagnostics report from <*>: Error: java.io.IOException: Spill failed
+===========================================
+Query times:  232
+===========================================
+Line-76805/179993: No match. Unable to parse prior job history, aborting recovery
+queried_new_template:  Unable to parse prior job history, aborting recovery
+===========================================
+Query times:  233
+===========================================
+Line-76808/179993: No match. Could not parse the old history file. Will not have old AMinfos
+queried_new_template:  Could not parse the old history file. Will not have old AMinfos
+===========================================
+Query times:  234
+Finished processing line:  107994
+===========================================
+Line-115145/179993: No match. Error closing writer for JobID: job_1445144423722_0023
+queried_new_template:  Error closing writer for JobID: <*>
+===========================================
+Query times:  235
+Finished processing line:  143992
+===========================================
+Line-157508/179993: No match. IPC Server handler 29 on 58622, call statusUpdate(attempt_1445094324383_0003_m_000000_0, org.apache.hadoop.mapred.MapTaskStatus@cdcdbf7), rpc version=2, client version=19, methodsFingerPrint=937413979 from 10.86.169.121:52490 Call#68 Retry#0: output error
+queried_new_template:  IPC Server handler <*> on <*>, call statusUpdate(<*>, <*>), rpc version=<*>, client version=<*>, methodsFingerPrint=<*> from <*> Call#<*> Retry#<*>: output error
+===========================================
+Query times:  236
+===========================================
+Line-157509/179993: No match. IPC Server handler 29 on 58622 caught an exception
+queried_new_template:  IPC Server handler <*> on <*> caught an exception
+===========================================
+Query times:  237
+===========================================
+Line-172129/179993: No match. Shuffle failed : local error on this node: 04DN8IQ/10.86.164.138
+queried_new_template:  Shuffle failed : local error on this node: <*>
+===========================================
+Query times:  238
+Finished processing line:  179990
+Total query:  238
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:05:24.243767]
+
+=== Evaluation on Hadoop ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_deepseek-chat/Hadoop_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/236 [00:00<?, ?it/s] 15%|█▌        | 36/236 [00:00<00:00, 352.84it/s] 31%|███       | 72/236 [00:00<00:00, 343.90it/s] 45%|████▌     | 107/236 [00:00<00:00, 341.99it/s] 60%|██████    | 142/236 [00:00<00:00, 339.54it/s] 75%|███████▍  | 176/236 [00:00<00:00, 336.86it/s] 89%|████████▉ | 211/236 [00:00<00:00, 340.94it/s]100%|██████████| 236/236 [00:00<00:00, 329.94it/s]
+Grouping_Accuracy (GA): 0.9206, FGA: 0.9536,
+Grouping Accuracy calculation done. [Time taken: 0.749]
+Parsing_Accuracy (PA): 0.8341
+Parsing Accuracy calculation done. [Time taken: 0.008]
+  0%|          | 0/238 [00:00<?, ?it/s]100%|██████████| 238/238 [00:00<00:00, 22522.55it/s]
+PTA: 0.8277, RTA: 0.8347 FTA: 0.8312
+Identify : 238, Groundtruth : 236
+Template-level accuracy calculation done. [Time taken: 0.039]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 10075,
+      "completion_tokens": 807
+    }
+  },
+  "Hadoop": {
+    "queries": 238,
+    "post_process_calls": 238,
+    "add_calls": 238,
+    "add_insert=True": 238,
+    "add_with_relevant": 230,
+    "llm": {
+      "calls": 271,
+      "prompt_tokens": 85498,
+      "completion_tokens": 5556,
+      "retries": 1
+    }
+  }
+}
+Dataset  parse_time  identified_templates  ground_templates    GA    PA   FGA   PTA   RTA   FTA
+OpenSSH        -1.0                    35                38 0.748 0.999 0.877 0.914 0.842 0.877
+ Hadoop        -1.0                   238               236 0.921 0.834 0.954 0.828 0.835 0.831

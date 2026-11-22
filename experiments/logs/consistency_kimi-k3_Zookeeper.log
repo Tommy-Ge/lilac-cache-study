@@ -1,0 +1,27 @@
+https://api.deepseek.com/v1
+==========================================================
+Sending snapshot last zxid of peer is 0x100001564 zxid of leader is 0x300000000sent zxid of db as 0x300000000
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Sending snapshot last zxid of peer is <*> zxid of leader is <*> sent zxid of db as <*>
+==========================================================
+==========================================================
+Sending snapshot last zxid of peer is 0x100001564 zxid of leader is 0x300000000sent zxid of db as 0x300000000
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Sending snapshot last zxid of peer is <*> zxid of leader is <*> sent zxid of db as <*>
+==========================================================
+==========================================================
+Sending snapshot last zxid of peer is 0x0 zxid of leader is 0x100000000sent zxid of db as 0x100000000
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Sending snapshot last zxid of peer is <*> zxid of leader is <*> sent zxid of db as <*>
+==========================================================
+==========================================================
+Sending snapshot last zxid of peer is 0x0 zxid of leader is 0x100000000sent zxid of db as 0x100000000
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Sending snapshot last zxid of peer is <*> zxid of leader is <*> sent zxid of db as <*>
+==========================================================
+Zookeeper: 86 queries scored, 12 with agreement < 1
+{
+  "calls": 430,
+  "prompt_tokens": 148740,
+  "completion_tokens": 9609
+}

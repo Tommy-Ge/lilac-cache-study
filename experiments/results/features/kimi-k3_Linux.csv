@@ -1,0 +1,361 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+*** info [client.c(<*>)]:,3,0,1.0,True,0,0,1,3
+*** info [mice.c(<*>)]:,15,0,1.0,False,0,0,1,15
+*** info [startup.c(<*>)]:,8,0,1.0,True,0,0,1,8
+3c59x: Donald Becker and others. <*>,16,0,0.4,False,0,0,1,16
+<*> LOWMEM available.,8,0,1.0,False,0,0,1,8
+<*> Privoxy(<*>) Info: loading configuration file <*>,8,0,1.0,False,0,0,6,2
+<*> more authentication failure; logname= uid=<*> euid=<*> tty=<*> ruser= rhost=<*> user=<*>,6,0,1.0,False,3,2,3,3
+<*> records in,4,0,1.0,False,0,0,1,4
+<*> records out,4,0,1.0,False,0,0,1,4
+<*> shutdown succeeded,107,0,1.0,True,6,2,21,37
+<*> startup succeeded,261,0,1.0,False,25,3,28,41
+<*>: irq <*> detected,16,0,1.0,False,0,0,1,16
+ACPI disabled because your bios is from <*> and too old,8,0,1.0,False,0,0,1,8
+ACPI: ACPI tables contain no PCI IRQ routing entries,8,0,1.0,False,0,0,1,8
+ACPI: Interpreter disabled.,8,0,1.0,False,0,0,1,8
+ACPI: Subsystem revision <*>,8,0,1.0,False,0,0,1,8
+ALERT exited abnormally with [<*>],231,0,1.0,False,0,0,1,231
+"ANONYMOUS FTP LOGIN FROM <*>, <*> (<*>)",9,0,1.0,False,0,0,2,8
+Adding <*> swap on <*>. Priority:<*> extents:<*>,8,0,1.0,False,0,0,1,8
+Authentication failed from <*> (<*>): Permission denied in replay cache code,8,0,1.0,False,0,0,1,8
+Authentication failed from <*> (<*>): Software caused connection abort,17,0,1.0,False,2,1,2,15
+BIOS-e820: <*> - <*> (reserved),24,0,1.0,False,0,0,1,24
+BIOS-e820: <*> - <*> (usable),16,0,1.0,True,0,0,1,16
+BIOS-provided physical RAM map:,8,0,1.0,False,0,0,1,8
+Bluetooth: <*> ver <*>,8,0,1.0,False,0,0,1,8
+Bluetooth: Core ver <*>,8,8,1.0,False,0,0,1,8
+Bluetooth: HCI device and connection manager initialized,8,0,1.0,False,0,0,1,8
+Bluetooth: HCI socket layer initialized,8,0,1.0,False,0,0,1,8
+Bluetooth: L2CAP ver <*>,8,8,0.6,False,0,0,1,8
+Bluetooth: RFCOMM TTY layer initialized,8,0,1.0,False,0,0,1,8
+Bluetooth: RFCOMM socket layer initialized,8,0,1.0,False,0,0,1,8
+Bringing up loopback interface: succeeded,7,0,0.8,False,0,0,1,7
+Built <*> zonelists,8,0,1.0,False,0,0,1,8
+"CPU <*> irqstacks, hard=<*> soft=<*>",8,0,1.0,False,0,0,1,8
+CPU: Intel Pentium III (Coppermine) stepping <*>,8,0,1.0,False,0,0,1,8
+"CPU: L1 I cache: <*>, L1 D cache: <*>",8,0,1.0,False,0,0,1,8
+CPU: L2 cache: <*>,8,0,1.0,False,0,0,1,8
+Calibrating delay loop... <*> BogoMIPS,8,0,1.0,False,0,0,1,8
+Capability LSM initialized,8,0,1.0,False,0,0,1,8
+"Caught signal <*>, un-registering and exiting.",3,0,1.0,False,0,0,1,3
+Charge: * * * (<*> unknown),8,0,0.4,False,0,0,1,8
+Checking 'hlt' instruction... OK.,8,0,1.0,False,0,0,1,8
+Client hung up - probable port-scan,1,0,1.0,False,0,0,1,1
+Configuration file <*> parsed.,8,0,1.0,False,0,0,1,8
+Connecting at fd <*>,1,0,1.0,False,0,0,1,1
+Connection from <*> on illegal port,2,0,1.0,False,0,0,1,2
+Console: colour VGA+ <*>,8,0,1.0,False,0,0,1,8
+Couldn't authenticate user,10,0,1.0,False,0,0,1,10
+"DMA zone: <*> pages, LIFO batch:<*>",8,0,1.0,False,0,0,1,8
+DMI <*> present.,8,0,1.0,False,0,0,1,8
+"Dentry cache hash table entries: <*> (order: <*>, <*> bytes)",8,0,1.0,False,0,0,1,8
+Detected <*> MHz processor.,8,0,1.0,False,0,0,1,8
+"Device: <*>, found in smartd database.",8,0,0.8,False,0,0,1,8
+"Device: <*>, is SMART capable. Adding to ""monitor"" list.",8,0,1.0,False,0,0,1,8
+"Device: <*>, opened",8,0,0.8,False,0,0,1,8
+Disabled Privacy Extensions on device <*>(<*>),8,0,1.0,False,0,0,1,8
+"Dquot-cache hash table entries: <*> (order <*>, <*> bytes)",8,0,1.0,False,0,0,1,8
+"EXT3 FS on <*>, internal journal",16,0,1.0,False,0,0,1,16
+EXT3-fs: <*>: <*> orphan inodes deleted,1,0,1.0,False,0,0,1,1
+EXT3-fs: mounted filesystem with <*> data mode.,16,0,0.4,False,0,0,1,16
+EXT3-fs: recovery complete.,4,0,1.0,False,0,0,1,4
+EXT3-fs: write access will be enabled during recovery.,4,0,1.0,False,0,0,1,4
+Enabling fast FPU save and restore... done.,8,0,1.0,False,0,0,1,8
+Enabling unmasked SIMD FPU exception support... done.,8,0,1.0,False,0,0,1,8
+Exiting,4,0,1.0,True,0,0,1,4
+"FAILED LOGIN <*> FROM <*> FOR <*>, Authentication failure",4,0,0.6,False,0,0,1,4
+FDC <*> is a National Semiconductor PC87306,8,0,0.6,False,0,0,1,8
+Failure registering capabilities with the kernel,8,0,1.0,False,0,0,1,8
+Floppy drive(s): <*> is <*>,8,0,0.4,False,0,0,1,8
+Freeing initrd memory: <*> freed,8,0,1.0,False,0,0,1,8
+Freeing unused kernel memory: <*> freed,8,0,1.0,False,0,0,1,8
+HCI daemon ver <*> started,8,0,1.0,False,0,0,1,8
+"HighMem zone: <*> pages, LIFO batch:<*>",8,0,1.0,False,0,0,1,8
+Home page is <*>,8,0,0.6,False,0,0,1,8
+ICH: IDE controller at PCI slot <*>,8,0,1.0,False,0,0,1,8
+ICH: chipset revision <*>,8,0,1.0,False,0,0,1,8
+"IP: routing cache hash table of <*> buckets, <*>",8,0,1.0,False,0,0,1,8
+IPv6 over IPv4 tunneling driver,8,0,1.0,False,0,0,1,8
+Initializing CPU#<*>,8,0,1.0,False,0,0,1,8
+Initializing Cryptographic API,8,0,1.0,False,0,0,1,8
+Initializing IPsec netlink socket,8,0,1.0,False,0,0,1,8
+Initializing random number generator: succeeded,8,0,1.0,False,0,0,1,8
+"Inode-cache hash table entries: <*> (order: <*>, <*> bytes)",8,0,1.0,False,0,0,1,8
+Intel machine check architecture supported.,8,0,1.0,False,0,0,1,8
+Kerberos authentication failed,25,0,1.0,False,0,0,1,25
+Kernel command line: ro root=LABEL=/ rhgb quiet,7,0,0.6,False,0,0,1,7
+Kernel log daemon terminating.,5,0,1.0,False,0,0,1,5
+Kernel logging (proc) stopped.,5,0,1.0,False,0,0,1,5
+Linux Plug and Play Support <*> (c) Adam Belay,8,0,1.0,False,0,0,1,8
+Linux agpgart interface <*> (c) Dave Jones,8,0,1.0,False,0,0,1,8
+Linux version <*> (<*>) (gcc version <*> (<*>)) <*> <*> <*> <*> <*> <*> <*>,8,0,0.0,False,0,0,1,8
+Master rebooting...,1,0,1.0,False,0,0,1,1
+"Memory: <*> available (<*> kernel code, <*> reserved, <*> data, <*> init, <*> highmem)",8,0,1.0,False,0,0,1,8
+Monitoring <*> ATA and <*> SCSI devices,8,0,1.0,False,0,0,1,8
+"Mount-cache hash table entries: <*> (order: <*>, <*> bytes)",8,0,1.0,False,0,0,1,8
+Mounting other filesystems: succeeded,8,0,0.6,False,0,0,1,8
+NET-SNMP version <*>,8,0,1.0,False,0,0,1,8
+NET: Registered protocol family <*>,48,0,1.0,False,0,0,1,48
+No such internal service: <*> - DISABLING,8,0,1.0,False,0,0,1,8
+"Normal zone: <*> pages, LIFO batch:<*>",8,0,1.0,False,0,0,1,8
+On node <*> totalpages: <*>,8,0,1.0,False,0,0,1,8
+Opened configuration file <*>,8,0,1.0,False,0,0,1,8
+Out of Memory: Killed process <*> (<*>).,91,91,0.2,True,10,4,15,50
+Out of Memory: Killed process <*> (httpd).,8903,0,0.8,False,0,0,1,8903
+Out of Memory: Killed process <*> (mysqld).,25,25,0.8,True,0,0,1,25
+Out of Memory: Killed process <*> (named).,2,2,0.2,True,0,0,1,2
+Out of Memory: Killed process <*> (python).,1153,1153,0.2,True,0,0,1,1153
+Out of Memory: Killed process <*> (sendmail).,230,230,0.8,True,0,0,1,230
+PCI: Found IRQ <*> for device <*>,24,0,1.0,False,0,0,1,24
+PCI: Invalid ACPI-PCI IRQ routing table,8,0,1.0,False,0,0,1,8
+"PCI: PCI BIOS revision <*> entry at <*>, last bus=<*>",8,0,1.0,False,0,0,1,8
+PCI: Probing PCI hardware,8,0,1.0,False,0,0,1,8
+PCI: Probing PCI hardware (bus <*>),8,0,1.0,False,0,0,1,8
+PCI: Using IRQ router PIIX/ICH [<*>] at <*>,8,0,0.6,False,0,0,1,8
+PCI: Using configuration type <*>,8,0,1.0,False,0,0,1,8
+PID hash table entries: <*> (order <*>: <*> bytes),8,0,1.0,False,0,0,1,8
+POSIX conformance testing by UNIFIX,8,0,1.0,False,0,0,1,8
+RAMDISK driver initialized: <*> RAM disks of <*> size <*> blocksize,8,0,1.0,False,0,0,1,8
+RAMDISK: Compressed image found at block <*>,8,0,1.0,False,0,0,1,8
+Real Time Clock Driver <*>,8,0,1.0,False,0,0,1,8
+Received SNMP packet(s) from <*>,4,0,1.0,False,0,0,1,4
+SCSI subsystem initialized,8,0,1.0,False,0,0,1,8
+SELinux: Completing initialization.,1,0,1.0,False,0,0,1,1
+SELinux: Disabled at runtime.,7,0,1.0,False,0,0,1,7
+SELinux: Initializing.,8,0,1.0,False,0,0,1,8
+SELinux: Registering netfilter hooks,8,0,1.0,False,0,0,1,8
+SELinux: Setting up existing superblocks.,1,0,1.0,False,0,0,1,1
+SELinux: Starting in permissive mode,8,0,1.0,False,0,0,1,8
+SELinux: Unregistering netfilter hooks,7,0,1.0,True,0,0,1,7
+"SELinux: initialized (dev , type <*>), not configured for labeling",2,0,0.6,False,0,0,2,1
+"SELinux: initialized (dev , type devpts), uses transition SIDs",1,1,0.2,True,0,0,1,1
+"SELinux: initialized (dev , type sockfs), uses task SIDs",1,1,0.2,False,0,0,1,1
+"SELinux: initialized (dev , type tmpfs), uses transition SIDs",2,2,0.2,False,0,0,1,2
+"SELinux: initialized (dev <*>, type <*>), uses genfs_contexts",9,0,0.4,False,1,1,9,1
+"SELinux: initialized (dev <*>, type eventpollfs), uses genfs_contexts",1,1,0.6,True,0,0,1,1
+"SELinux: initialized (dev <*>, type pipefs), uses task SIDs",1,1,0.4,False,0,0,1,1
+"SELinux: initialized (dev <*>, type selinuxfs), uses genfs_contexts",1,1,0.4,True,0,0,1,1
+Security Scaffold <*> initialized,8,0,1.0,False,0,0,1,8
+"Serial: <*> driver $Revision: <*> $ <*> ports, IRQ sharing enabled",8,0,0.8,False,0,0,1,8
+Service <*> failed to start and is deactivated.,8,0,0.6,False,0,0,1,8
+Setting network parameters: succeeded,7,0,1.0,False,0,0,1,7
+Squid Parent: child process <*> exited with status <*>,4,0,1.0,False,0,0,1,4
+Squid Parent: child process <*> started,8,0,1.0,False,0,0,1,8
+Started gpm successfully. Entered daemon mode.,8,0,1.0,False,0,0,1,8
+Started working: <*> available services,8,0,1.0,False,0,0,1,8
+Starting <*>: succeeded,33,24,0.8,False,0,0,4,9
+Starting background readahead:,8,0,1.0,False,0,0,1,8
+Stopping <*>: succeeded,4,0,1.0,True,0,0,1,4
+Stopping Canna server: succeeded,4,0,0.4,False,0,0,1,4
+Stopping MySQL: failed,2,0,1.0,True,0,0,1,2
+Stopping MySQL: succeeded,3,0,1.0,True,0,0,1,3
+Stopping squid:,4,0,1.0,False,0,0,1,4
+Switching to runlevel: <*>,4,0,1.0,False,0,0,1,4
+TCP: Hash tables configured (established <*> bind <*>),8,0,1.0,False,0,0,1,8
+"There is already a security framework initialized, register_security failed.",8,0,1.0,False,0,0,1,8
+"Total HugeTLB memory allocated, <*>",8,0,1.0,False,0,0,1,8
+Transparent bridge - <*>,8,0,1.0,False,0,0,1,8
+USB Universal Host Controller Interface driver <*>,8,0,1.0,False,0,0,1,8
+Unable to get command line from client!,1,0,1.0,False,0,0,1,1
+Uniform CD-ROM driver Revision: <*>,8,0,1.0,False,0,0,1,8
+Uniform Multi-Platform E-IDE driver Revision: <*>,8,0,1.0,False,0,0,1,8
+User unknown timed out after <*> seconds at <*>,36,0,1.0,False,0,0,6,23
+Using <*> for high-res timesource,8,0,0.4,False,0,0,1,8
+Using <*> io scheduler,8,0,0.4,False,0,0,1,8
+VFS: Disk quotas <*>,8,0,1.0,False,0,0,1,8
+VFS: Mounted root (ext2 filesystem).,8,0,0.6,False,0,0,1,8
+VM: killing process <*>,28,0,0.6,False,0,0,2,26
+"Version <*> (APM BIOS <*>, Linux driver <*>)",8,0,1.0,False,0,0,1,8
+Version <*> Starting,8,0,1.0,False,0,0,1,8
+"Warning! Could not relabel with system_u:object_r:devpts_t, not relabeling.",1,0,0.0,False,0,0,1,1
+You can enable it with acpi=force,8,0,1.0,False,0,0,1,8
+[<*>] __alloc_pages+<*>,90,0,1.0,True,0,0,1,90
+[<*>] __call_console_drivers+<*>,5,0,1.0,True,0,0,1,5
+[<*>] __fput+<*>,2,0,1.0,True,0,0,1,2
+[<*>] __getblk+<*>,14,0,1.0,True,0,0,1,14
+[<*>] __getblk_slow+<*>,14,0,1.0,True,0,0,1,14
+[<*>] __mark_inode_dirty+<*>,14,0,1.0,True,0,0,1,14
+[<*>] __print_symbol+<*>,15,0,0.8,True,0,0,1,15
+[<*>] __wake_up+<*>,19,9,1.0,True,9,1,2,10
+[<*>] acct_process+<*>,15,0,1.0,True,0,0,1,15
+[<*>] check_free_space+<*>,4,0,0.8,True,0,0,1,4
+[<*>] clear_page_tables+<*>,1,0,1.0,True,0,0,1,1
+[<*>] d_instantiate+<*>,5,0,1.0,True,0,0,1,5
+[<*>] do_IRQ+<*>,13,0,1.0,True,0,0,1,13
+[<*>] do_acct_process+<*>,15,0,1.0,True,0,0,1,15
+[<*>] do_exit+<*>,15,0,1.0,True,0,0,1,15
+[<*>] do_no_page+<*>,30,0,0.8,True,0,0,1,30
+[<*>] do_page_cache_readahead+<*>,23,0,1.0,True,0,0,1,23
+[<*>] do_page_fault+<*>,190,0,1.0,False,0,0,1,190
+[<*>] do_rw_proc+<*>,3,0,0.8,True,0,0,1,3
+[<*>] do_swap_page+<*>,41,0,1.0,True,0,0,1,41
+[<*>] do_sync_write+<*>,15,0,1.0,True,0,0,1,15
+[<*>] do_wp_page+<*>,10,0,0.8,True,0,0,1,10
+[<*>] dput+<*>,5,0,1.0,True,0,0,1,5
+[<*>] dump_stack+<*>,13,0,1.0,True,0,0,1,13
+[<*>] ext3_dirty_inode+<*> [ext3],14,0,1.0,True,0,0,1,14
+[<*>] ext3_file_write+<*> [ext3],15,0,1.0,False,0,0,1,15
+[<*>] ext3_get_inode_loc+<*> [ext3],14,0,1.0,True,0,0,1,14
+[<*>] ext3_mark_inode_dirty+<*> [ext3],14,0,1.0,True,0,0,1,14
+[<*>] ext3_reserve_inode_write+<*> [ext3],14,0,1.0,True,0,0,1,14
+[<*>] filemap_nopage+<*>,30,0,1.0,True,0,0,1,30
+[<*>] find_or_create_page+<*>,14,0,1.0,True,0,0,1,14
+[<*>] follow_page+<*>,19,0,1.0,True,0,0,1,19
+[<*>] free_pgtables+<*>,1,0,1.0,True,0,0,1,1
+[<*>] generic_file_aio_write+<*>,15,0,1.0,True,0,0,1,15
+[<*>] generic_file_aio_write_nolock+<*>,15,0,1.0,True,0,0,1,15
+[<*>] get_user_size+<*>,6,0,1.0,True,0,0,1,6
+[<*>] grow_dev_page+<*>,14,0,1.0,True,0,0,1,14
+[<*>] handle_mm_fault+<*>,73,0,1.0,True,0,0,1,73
+[<*>] inode_update_time+<*>,14,0,1.0,True,0,0,1,14
+[<*>] input_unregister_device+<*>,2,0,1.0,True,0,0,1,2
+[<*>] invalidate_inode_buffers+0x<*>/0x<*>,3,0,0.0,True,0,0,1,3
+[<*>] journal_start+<*> [jbd],14,0,1.0,False,0,0,1,14
+[<*>] mempool_alloc+<*>,11,0,1.0,True,0,0,1,11
+[<*>] module_text_address+<*>,1,0,1.0,True,0,0,1,1
+[<*>] page_cache_read+<*>,10,0,1.0,True,0,0,1,10
+[<*>] printk+<*>,12,1,0.8,True,1,1,2,11
+[<*>] proc_dointvec+<*>,8,4,1.0,True,4,1,2,4
+[<*>] put_user_size+<*>,49,0,0.8,True,0,0,1,49
+[<*>] read_swap_cache_async+<*>,44,0,0.8,True,0,0,1,44
+[<*>] recalc_task_prio+<*>,20,0,1.0,True,0,0,1,20
+[<*>] rw_vm+<*>,16,0,0.8,True,0,0,1,16
+[<*>] schedule+<*>,72,0,1.0,True,0,0,1,72
+[<*>] show_trace+<*>,11,0,1.0,True,0,0,1,11
+[<*>] swapin_readahead+<*>,23,0,0.8,True,0,0,1,23
+[<*>] sys_rt_sigaction+<*>,5,0,1.0,True,0,0,1,5
+[<*>] sys_rt_sigprocmask+<*>,5,0,1.0,True,0,0,1,5
+[<*>] sys_setuid+<*>,1,0,1.0,True,0,0,1,1
+[<*>] unmap_region+<*>,1,0,1.0,True,0,0,1,1
+[<*>] unmap_vma_list+<*>,1,0,1.0,True,0,0,1,1
+[<*>] vt_console_print+<*>,16,0,1.0,True,0,0,1,16
+[<021529bb>] d_alloc+<*>,5,0,0.0,False,0,0,1,5
+[smux_accept] accepted fd <*> from <*>,1,0,1.0,False,0,0,1,1
+agpgart: AGP aperture is <*> @ <*>,8,0,1.0,False,0,0,1,8
+agpgart: Detected an Intel <*> Chipset.,8,0,0.0,False,0,0,1,8
+agpgart: Maximum main memory to use for agp memory: <*>,8,0,1.0,False,0,0,1,8
+agpgart: detected <*> dedicated video ram.,8,0,1.0,False,0,0,1,8
+apm: BIOS version <*> Flags <*> (Driver version <*>),8,0,1.0,False,0,0,1,8
+audit(<*>): avc: denied { <*> } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>,52,0,0.4,False,16,16,52,1
+audit(<*>): avc: denied { read write } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>,3,3,1.0,False,1,1,3,1
+audit(<*>): initialized,8,0,1.0,False,0,0,1,8
+audit(<*>): item=<*> name=/initrd inode=<*> dev=<*>,2,2,0.2,True,0,0,1,2
+audit(<*>): item=<*> name=<*> inode=<*> dev=<*>,55,0,1.0,False,39,26,31,7
+audit(<*>): syscall=<*> exit=<*> a0=<*> a1=<*> a2=<*> a3=<*> items=<*> pid=<*> loginuid=<*> uid=<*> gid=<*> euid=<*> suid=<*> fsuid=<*> egid=<*> sgid=<*> fsgid=<*>,113,0,1.0,False,4,4,5,109
+audit: enabled (after initialization),1,0,1.0,False,0,0,1,1
+audit: initializing netlink socket (<*>),7,0,0.0,False,0,0,1,7
+authentication failure; logname= uid=<*> euid=<*> tty=<*> ruser= rhost=<*> user=<*>,2876,0,0.6,False,923,95,103,1597
+authentication failure; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>,3,3,0.8,False,0,0,2,2
+bad username [<*>],13,0,1.0,False,0,0,1,13
+bind failed (Address already in use (errno = <*>)). service = <*>,8,0,1.0,False,0,0,1,8
+cdrom: open failed.,8,0,1.0,False,0,0,1,8
+check pass; user unknown,1043,0,1.0,False,0,0,1,1043
+checking if image is initramfs...it isn't (no cpio magic); looks like an initrd,8,0,1.0,False,0,0,1,8
+"configure: keyword <*> unknown, line ignored",8,0,1.0,False,0,0,1,8
+connect from <*>,1,0,1.0,False,0,0,1,1
+connection from <*> at <*>,3357,0,0.4,False,155,7,128,189
+couldn't add command channel <*>: not found,16,0,1.0,False,0,0,1,16
+creating device node '<*>',268,0,0.8,False,0,0,1,268
+exiting,2,0,1.0,True,0,0,1,2
+file descriptor of service <*> has been closed,8,0,1.0,False,0,0,1,8
+frequency initialized <*> PPM from /var/lib/ntp/drift,8,0,0.0,False,0,0,1,8
+getpeername (ftpd): Transport endpoint is not connected,43,0,1.0,False,0,0,1,43
+"hda: <*> sectors (<*> MB) w/<*>KiB Cache, CHS=<*>, UDMA(<*>)",8,0,0.4,False,0,0,1,8
+hda: dma_timer_expiry: dma status == <*>,1,0,1.0,False,0,0,1,1
+hda: max request size: <*>,8,0,1.0,False,0,0,1,8
+hda: status timeout: status=<*> { Busy },1,0,1.0,False,0,0,1,1
+"httpd: page allocation failure. order:<*>, mode:<*>",77,0,1.0,False,0,0,1,77
+ide-floppy driver <*>,8,0,1.0,False,0,0,1,8
+ide0 at <*> on irq <*>,8,0,0.2,False,0,0,1,8
+"ide0: BM-DMA at <*>-<*>, BIOS settings: hda:<*>, hdb:<*>",8,0,0.0,False,0,0,1,8
+"ide1 at <*>,<*> on irq <*>",8,0,0.6,False,0,0,1,8
+"ide1: BM-DMA at <*>-<*>, BIOS settings: hdc:DMA, hdd:pio",8,0,0.4,False,0,0,1,8
+ide: Assuming <*> system bus speed for PIO modes; override with idebus=xx,8,0,0.8,False,0,0,1,8
+imps2: Auto-detected intellimouse PS/<*>,15,0,1.0,False,0,0,1,15
+input: <*> on <*>,16,0,0.8,False,0,0,2,8
+inserting floppy driver for <*>,8,0,1.0,False,0,0,1,8
+ip_tables: (C) <*> Netfilter core team,17,0,1.0,False,0,0,1,17
+isapnp: No Plug & Play device found,8,0,1.0,False,0,0,1,8
+isapnp: Scanning for PnP cards...,8,0,1.0,False,0,0,1,8
+jserver shutdown failed,1,1,1.0,True,0,0,1,1
+kernel time sync disabled <*>,8,0,1.0,False,0,0,1,8
+kernel time sync enabled <*>,8,0,1.0,False,0,0,1,8
+kernel time sync status <*>,8,0,1.0,False,0,0,1,8
+kernel.core_uses_pid = <*>,4,0,1.0,False,0,0,1,4
+kernel.sysrq = <*>,2,0,1.0,True,0,0,1,2
+kjournald starting. Commit interval <*> seconds,16,0,1.0,False,0,0,1,16
+"klogd <*>, log source = <*> started.",9,0,0.6,False,0,0,1,9
+"listening on IPv4 interface <*>, <*>",192,0,0.8,False,8,1,2,184
+loading configuration from <*>,8,0,1.0,False,0,0,1,8
+mapped <*> trampoline to <*>.,8,0,1.0,False,0,0,1,8
+md: Autodetecting RAID arrays.,8,0,1.0,False,0,0,1,8
+md: autorun ...,8,0,1.0,False,0,0,1,8
+"md: md driver <*> MAX_MD_DEVS=<*>, MD_SB_DISKS=<*>",8,0,1.0,False,0,0,1,8
+messagebus -TERM succeeded,3,0,0.0,False,0,0,1,3
+messagebus shutdown failed,1,1,1.0,True,0,0,1,1
+mice: PS/<*> mouse device common for all mice,8,0,1.0,False,0,0,1,8
+microcode: CPU0 already at revision <*> (current=<*>),8,0,1.0,False,0,0,1,8
+microcode: No suitable data for cpu <*>,8,0,1.0,False,0,0,1,8
+named shutdown failed,2,2,1.0,True,0,0,1,2
+net.ipv4.conf.default.rp_filter = <*>,2,0,1.0,True,0,0,1,2
+no longer listening on <*>,48,0,1.0,False,0,0,1,48
+notify question section contains no SOA,16,0,1.0,False,0,0,1,16
+ntpd exiting on signal <*>,4,0,1.0,False,0,0,1,4
+open(<*>): No such file or directory,5,0,1.0,False,0,0,1,5
+"pam_check_access failed, user does not have proper access: <*>",1,0,1.0,False,0,0,1,1
+"parport0: PC-style at <*> (<*>) [PCSPP,TRISTATE,EPP]",16,0,0.4,False,0,0,1,16
+password changed for <*>,4,0,1.0,False,0,0,1,4
+pci_hotplug: PCI Hot Plug PCI Core version: <*>,8,0,1.0,False,0,0,1,8
+portmap shutdown failed,1,1,1.0,True,0,0,1,1
+precision = <*> usec,8,0,1.0,False,0,0,1,8
+process <*> is using obsolete setsockopt SO_BSDCOMPAT,8,0,0.0,False,0,0,1,8
+removing device node '<*>',216,0,0.8,True,0,0,1,216
+restart.,42,0,1.0,False,0,0,1,42
+rpc.statd shutdown failed,1,1,1.0,True,0,0,1,1
+rsync error: error in rsync protocol data stream (code <*>) at io.c(<*>),1,0,1.0,False,0,0,1,1
+rsync: connection unexpectedly closed (<*> bytes read so far),1,0,1.0,False,0,0,1,1
+"rsyncd version <*> starting, listening on port <*>",8,0,1.0,False,0,0,1,8
+running,8,0,1.0,True,0,0,1,8
+"security: <*> classes, <*> rules",1,0,1.0,False,0,0,1,1
+"security: <*> users, <*> roles, <*> types, <*> bools",1,0,1.0,False,0,0,1,1
+select reported EBADF but no bad file descriptors were found,8,0,0.8,False,0,0,1,8
+selinux_register_security: Registering secondary module capability,8,0,1.0,False,0,0,1,8
+sendmail shutdown failed,5,0,1.0,False,0,0,1,5
+"sendmail: page allocation failure. order:<*>, mode:<*>",11,0,1.0,True,0,0,1,11
+serio: i8042 AUX port at <*> irq <*>,8,0,0.0,False,0,0,1,8
+serio: i8042 KBD port at <*> irq <*>,8,0,0.2,False,0,0,1,8
+service(sshd) ignoring max retries; <*> > <*>,11,0,1.0,False,0,0,1,11
+session closed for user <*>,561,0,1.0,False,0,0,5,231
+session opened for user <*> by (uid=<*>),552,0,1.0,False,0,0,5,231
+session opened for user <*> by LOGIN(uid=<*>),7,7,1.0,True,0,0,1,7
+session opened for user <*> by root(uid=<*>),2,2,0.8,True,0,0,1,2
+shutting down,2,0,1.0,False,0,0,1,2
+shutting down for system reboot,4,0,1.0,False,0,0,1,4
+sm-client shutdown failed,3,3,1.0,True,0,0,1,3
+smartd has fork()ed into background mode. New PID=<*>.,8,0,1.0,False,0,0,1,8
+smartd is exiting (exit status <*>),4,0,1.0,False,0,0,1,4
+smartd received signal <*>: Terminated,4,0,0.8,False,0,0,1,4
+sshd -<*> succeeded,4,0,0.0,False,0,0,1,4
+started.,8,0,1.0,True,0,0,1,8
+starting BIND <*> -u named -t <*>,8,0,0.6,False,0,0,1,8
+succeeded,16,0,1.0,True,0,0,1,16
+"synchronized to LOCAL(<*>), stratum=<*>",8,0,1.0,False,0,0,1,8
+terminating,3,0,1.0,True,0,0,1,3
+ttloop: peer died: <*>,112,0,0.0,False,0,0,1,112
+ttloop: read: Connection reset by peer,10,0,1.0,False,0,0,1,10
+ttloop: read: Connection timed out,57,0,1.0,False,0,0,1,57
+tty2: invalid character <*> in login name,1,0,0.8,False,0,0,1,1
+uhci_hcd <*>: UHCI Host Controller,8,0,1.0,False,0,0,1,8
+"uhci_hcd <*>: irq <*>, io base <*>",8,0,1.0,False,0,0,1,8
+"uhci_hcd <*>: new USB bus registered, assigned bus number <*>",8,0,1.0,False,0,0,1,8
+usbcore: registered new driver <*>,8,0,1.0,False,0,0,1,8
+usbcore: registered new driver hiddev,8,8,0.2,False,0,0,1,8
+usbcore: registered new driver hub,8,8,0.8,False,0,0,1,8
+usbcore: registered new driver usbfs,8,8,0.8,False,0,0,1,8
+using <*> CPU,8,0,1.0,False,0,0,1,8
+wall: user <*> broadcasted <*> lines (<*> chars),1,0,1.0,False,0,0,1,1
+warning: can't get client address: Connection reset by peer,18,0,1.0,False,0,0,1,18
+xfs shutdown failed,1,1,1.0,True,0,0,1,1
+xinetd Version <*> started with libwrap loadavg options compiled in.,8,0,1.0,False,0,0,1,8
+zapping low mappings.,8,0,1.0,False,0,0,1,8

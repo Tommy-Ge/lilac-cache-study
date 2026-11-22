@@ -1,0 +1,196 @@
+dataset       order  k     GA  misplaced
+OpenSSH        none  0 0.7481        237
+OpenSSH   frequency  5 0.7481        237
+OpenSSH   frequency 10 0.9995        233
+OpenSSH   frequency 20 1.0000          0
+OpenSSH consistency  5 0.7481        237
+OpenSSH consistency 10 0.9995        233
+OpenSSH consistency 20 1.0000          0
+OpenSSH    combined  5 0.7486          4
+OpenSSH    combined 10 0.7486          4
+OpenSSH    combined 20 1.0000          0
+OpenSSH upper_bound  5 1.0000          0
+OpenSSH upper_bound 10 1.0000          0
+OpenSSH upper_bound 20 1.0000          0
+dataset       order  k     GA  misplaced
+ Hadoop        none  0 0.9153       1909
+ Hadoop   frequency  5 0.9839        241
+ Hadoop   frequency 10 0.9839        241
+ Hadoop   frequency 20 0.9839        241
+ Hadoop consistency  5 0.9153       1909
+ Hadoop consistency 10 0.9207       1853
+ Hadoop consistency 20 0.9207       1853
+ Hadoop    combined  5 0.9153       1909
+ Hadoop    combined 10 0.9839        241
+ Hadoop    combined 20 0.9839        241
+ Hadoop upper_bound  5 0.9947         45
+ Hadoop upper_bound 10 1.0000          0
+ Hadoop upper_bound 20 1.0000          0
+dataset       order  k     GA  misplaced
+    BGL        none  0 0.9201      18059
+    BGL   frequency  5 0.9201      18059
+    BGL   frequency 10 0.9784      18051
+    BGL   frequency 20 0.9909      11545
+    BGL consistency  5 0.9213      15603
+    BGL consistency 10 0.9213      15600
+    BGL consistency 20 0.9213      15527
+    BGL    combined  5 0.9337       9097
+    BGL    combined 10 0.9337       8041
+    BGL    combined 20 0.9350       5848
+    BGL upper_bound  5 0.9337       3568
+    BGL upper_bound 10 0.9406        634
+    BGL upper_bound 20 1.0000          3
+dataset       order  k     GA  misplaced
+  Linux        none  0 0.4099       1613
+  Linux   frequency  5 0.4099        460
+  Linux   frequency 10 0.4099        460
+  Linux   frequency 20 0.4099        139
+  Linux consistency  5 0.4099       1613
+  Linux consistency 10 0.4099       1613
+  Linux consistency 20 0.4099        357
+  Linux    combined  5 0.4107        221
+  Linux    combined 10 0.4111        217
+  Linux    combined 20 0.4111        126
+  Linux upper_bound  5 0.4113         90
+  Linux upper_bound 10 0.4131         49
+  Linux upper_bound 20 0.9958         13
+dataset       order  k     GA  misplaced
+    Mac        none  0 0.8810       3696
+    Mac   frequency  5 0.8810       3696
+    Mac   frequency 10 0.8810       3696
+    Mac   frequency 20 0.8810       3696
+    Mac consistency  5 0.8810       3696
+    Mac consistency 10 0.8810       3696
+    Mac consistency 20 0.8817       3681
+    Mac    combined  5 0.8810       3696
+    Mac    combined 10 0.8810       3696
+    Mac    combined 20 0.9191       2353
+    Mac upper_bound  5 0.9296       1620
+    Mac upper_bound 10 0.9510        694
+    Mac upper_bound 20 0.9730        196
+dataset       order  k  GA  misplaced
+ Apache        none  0 1.0          0
+ Apache   frequency  5 1.0          0
+ Apache   frequency 10 1.0          0
+ Apache   frequency 20 1.0          0
+ Apache consistency  5 1.0          0
+ Apache consistency 10 1.0          0
+ Apache consistency 20 1.0          0
+ Apache    combined  5 1.0          0
+ Apache    combined 10 1.0          0
+ Apache    combined 20 1.0          0
+ Apache upper_bound  5 1.0          0
+ Apache upper_bound 10 1.0          0
+ Apache upper_bound 20 1.0          0
+dataset       order  k     GA  misplaced
+    HPC        none  0 0.8726         28
+    HPC   frequency  5 0.8726         28
+    HPC   frequency 10 0.8726         28
+    HPC   frequency 20 0.8726         28
+    HPC consistency  5 1.0000          0
+    HPC consistency 10 1.0000          0
+    HPC consistency 20 1.0000          0
+    HPC    combined  5 0.8726         28
+    HPC    combined 10 0.8726         28
+    HPC    combined 20 0.8726         28
+    HPC upper_bound  5 1.0000          0
+    HPC upper_bound 10 1.0000          0
+    HPC upper_bound 20 1.0000          0
+  dataset       order  k  GA  misplaced
+HealthApp        none  0 1.0          4
+HealthApp   frequency  5 1.0          4
+HealthApp   frequency 10 1.0          4
+HealthApp   frequency 20 1.0          4
+HealthApp consistency  5 1.0          4
+HealthApp consistency 10 1.0          4
+HealthApp consistency 20 1.0          4
+HealthApp    combined  5 1.0          4
+HealthApp    combined 10 1.0          4
+HealthApp    combined 20 1.0          4
+HealthApp upper_bound  5 1.0          0
+HealthApp upper_bound 10 1.0          0
+HealthApp upper_bound 20 1.0          0
+  dataset       order  k  GA  misplaced
+OpenStack        none  0 1.0          0
+OpenStack   frequency  5 1.0          0
+OpenStack   frequency 10 1.0          0
+OpenStack   frequency 20 1.0          0
+OpenStack consistency  5 1.0          0
+OpenStack consistency 10 1.0          0
+OpenStack consistency 20 1.0          0
+OpenStack    combined  5 1.0          0
+OpenStack    combined 10 1.0          0
+OpenStack    combined 20 1.0          0
+OpenStack upper_bound  5 1.0          0
+OpenStack upper_bound 10 1.0          0
+OpenStack upper_bound 20 1.0          0
+  dataset       order  k  GA  misplaced
+Proxifier        none  0 1.0          0
+Proxifier   frequency  5 1.0          0
+Proxifier   frequency 10 1.0          0
+Proxifier   frequency 20 1.0          0
+Proxifier consistency  5 1.0          0
+Proxifier consistency 10 1.0          0
+Proxifier consistency 20 1.0          0
+Proxifier    combined  5 1.0          0
+Proxifier    combined 10 1.0          0
+Proxifier    combined 20 1.0          0
+Proxifier upper_bound  5 1.0          0
+Proxifier upper_bound 10 1.0          0
+Proxifier upper_bound 20 1.0          0
+  dataset       order  k     GA  misplaced
+Zookeeper        none  0 0.9977          9
+Zookeeper   frequency  5 0.9977          9
+Zookeeper   frequency 10 0.9977          9
+Zookeeper   frequency 20 0.9999          1
+Zookeeper consistency  5 1.0000          0
+Zookeeper consistency 10 1.0000          0
+Zookeeper consistency 20 1.0000          0
+Zookeeper    combined  5 0.9999          1
+Zookeeper    combined 10 0.9999          1
+Zookeeper    combined 20 0.9999          1
+Zookeeper upper_bound  5 1.0000          0
+Zookeeper upper_bound 10 1.0000          0
+Zookeeper upper_bound 20 1.0000          0
+dataset       order  k  GA  misplaced
+   HDFS        none  0 1.0          5
+   HDFS   frequency  5 1.0          5
+   HDFS   frequency 10 1.0          5
+   HDFS   frequency 20 1.0          5
+   HDFS consistency  5 1.0          5
+   HDFS consistency 10 1.0          5
+   HDFS consistency 20 1.0          5
+   HDFS    combined  5 1.0          0
+   HDFS    combined 10 1.0          0
+   HDFS    combined 20 1.0          0
+   HDFS upper_bound  5 1.0          0
+   HDFS upper_bound 10 1.0          0
+   HDFS upper_bound 20 1.0          0
+dataset       order  k     GA  misplaced
+  Spark        none  0 0.9997       2505
+  Spark   frequency  5 0.9997       2505
+  Spark   frequency 10 0.9997       2505
+  Spark   frequency 20 0.9997       2505
+  Spark consistency  5 0.9998       2143
+  Spark consistency 10 0.9998       2143
+  Spark consistency 20 0.9998       2092
+  Spark    combined  5 0.9997       2505
+  Spark    combined 10 0.9997       2491
+  Spark    combined 20 0.9997       2335
+  Spark upper_bound  5 0.9999        543
+  Spark upper_bound 10 1.0000         68
+  Spark upper_bound 20 1.0000          0
+    dataset       order  k     GA  misplaced
+Thunderbird        none  0 0.8543     160638
+Thunderbird   frequency  5 0.8543     160638
+Thunderbird   frequency 10 0.8543     160638
+Thunderbird   frequency 20 0.8543     160638
+Thunderbird consistency  5 0.8558     160246
+Thunderbird consistency 10 0.8558     160246
+Thunderbird consistency 20 0.8566     145915
+Thunderbird    combined  5 0.8543     160638
+Thunderbird    combined 10 0.8543     160638
+Thunderbird    combined 20 0.8563     143365
+Thunderbird upper_bound  5 0.8736     105656
+Thunderbird upper_bound 10 0.8762      74079
+Thunderbird upper_bound 20 0.8805      20096

@@ -1,0 +1,1010 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/HealthApp/HealthApp_full.log
+===========================================
+Line-0/212394: No match. onStandStepChanged 3579
+queried_new_template:  onStandStepChanged <*>
+===========================================
+Query times:  1
+===========================================
+Line-1/212394: No match. onReceive action: android.intent.action.SCREEN_ON
+queried_new_template:  onReceive action: <*>
+===========================================
+Query times:  2
+===========================================
+Line-2/212394: No match. processHandleBroadcastAction action:android.intent.action.SCREEN_ON
+queried_new_template:  processHandleBroadcastAction action:<*>
+===========================================
+Query times:  3
+===========================================
+Line-3/212394: No match. flush sensor data
+queried_new_template:  flush sensor data
+===========================================
+Query times:  4
+===========================================
+Line-4/212394: No match. getTodayTotalDetailSteps = 1514038440000##6993##548365##8661##12266##27164404
+queried_new_template:  getTodayTotalDetailSteps = <*>##<*>##<*>##<*>##<*>##<*>
+===========================================
+Query times:  5
+===========================================
+Line-5/212394: No match. setTodayTotalDetailSteps=1514038440000##7007##548365##8661##12361##27173954
+ChatGPT error
+queried_new_template:  setTodayTotalDetailSteps=<*>##<*>##<*>##<*>##<*>##<*>
+===========================================
+Query times:  6
+===========================================
+Line-7/212394: No match. calculateCaloriesWithCache totalCalories=126775
+queried_new_template:  calculateCaloriesWithCache totalCalories=<*>
+===========================================
+Query times:  7
+===========================================
+Line-8/212394: No match. calculateAltitudeWithCache totalAltitude=240
+queried_new_template:  calculateAltitudeWithCache totalAltitude=<*>
+===========================================
+Query times:  8
+===========================================
+Line-9/212394: No match. REPORT : 7007 5002 150089 240
+queried_new_template:  REPORT : <*> <*> <*> <*>
+===========================================
+Query times:  9
+===========================================
+Line-60/212394: No match. isScreenOn true
+queried_new_template:  isScreenOn <*>
+===========================================
+Query times:  10
+===========================================
+Line-61/212394: No match. screen status unknown,think screen on
+queried_new_template:  screen status unknown,think screen <*>
+===========================================
+Query times:  11
+===========================================
+Line-600/212394: No match. flushTempCacheToDB by stand
+queried_new_template:  flushTempCacheToDB by <*>
+===========================================
+Query times:  12
+===========================================
+Line-601/212394: No match. Alarm uploadStaticsToDB totalSteps=7163Calories:153367Floor:240Distance:5112
+queried_new_template:  Alarm uploadStaticsToDB totalSteps=<*>
+===========================================
+Query times:  13
+===========================================
+Line-602/212394: No match. writeDataToDB size 327
+queried_new_template:  writeDataToDB size <*>
+===========================================
+Query times:  14
+===========================================
+Line-603/212394: No match. upLoadOneMinuteDataToEngine time=25233975,0,93,0,20002
+queried_new_template:  upLoadOneMinuteDataToEngine time=<*>
+===========================================
+Query times:  15
+===========================================
+Line-608/212394: No match. getBinderPackageName packageName = com.huawei.health
+queried_new_template:  getBinderPackageName packageName = <*>
+===========================================
+Query times:  16
+===========================================
+Line-610/212394: No match. getAppContext() isAppValid health or wear, packageName = com.huawei.health
+queried_new_template:  getAppContext() isAppValid health or wear, packageName = <*>
+===========================================
+Query times:  17
+===========================================
+Line-613/212394: No match. insertHiHealthData() checkAppType 0 appID = 1
+queried_new_template:  insertHiHealthData() checkAppType <*> appID = <*>
+===========================================
+Query times:  18
+===========================================
+Line-614/212394: No match. insertHiHealthData() size = 4,app = 1,One Data Type = 40002,packageName = com.huawei.health,writeStatType = 0
+queried_new_template:  insertHiHealthData() size = <*>,app = <*>,One Data Type = <*>,packageName = <*>,writeStatType = <*>
+===========================================
+Query times:  19
+===========================================
+Line-615/212394: No match. saveHealthDetailData() deviceID = 2,clientID=1,id=1
+queried_new_template:  saveHealthDetailData() deviceID = <*>,clientID=<*>,id=<*>
+===========================================
+Query times:  20
+===========================================
+Line-616/212394: No match. saveStatData() type =40002,time = 1513958400000,statClient = 2,who is 1
+queried_new_template:  saveStatData() type =<*>,time = <*>,statClient = <*>,who is <*>
+===========================================
+Query times:  21
+===========================================
+Line-617/212394: No match. new date =20171223, type=40002,7163.0,old=6983.0
+queried_new_template:  new date =<*>, type=<*>,old=<*>
+===========================================
+Query times:  22
+===========================================
+Line-620/212394: No match. saveHealthDetailData() saveOneDetailData fail hiHealthData = 1513958400000,type = 40003
+queried_new_template:  saveHealthDetailData() saveOneDetailData fail hiHealthData = <*>,type = <*>
+===========================================
+Query times:  23
+===========================================
+Line-626/212394: No match. bulkSaveDetailHiHealthData() size = 4,totalTime = 30
+queried_new_template:  bulkSaveDetailHiHealthData() size = <*>,totalTime = <*>
+===========================================
+Query times:  24
+===========================================
+Line-627/212394: No match. startListenerChange subscribeList = [1]
+queried_new_template:  startListenerChange subscribeList = [<*>]
+===========================================
+Query times:  25
+===========================================
+Line-628/212394: No match. insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = 4,errorMessage = ERR_DATA_INSERT
+queried_new_template:  insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = <*>,errorMessage = <*>
+===========================================
+Query times:  26
+===========================================
+Line-629/212394: No match. insertHiHealthData() end totalTime = 45
+queried_new_template:  insertHiHealthData() end totalTime = <*>
+===========================================
+Query times:  27
+===========================================
+Line-630/212394: No match. uploadStaticsToDB() onResult type = 4 obj=true
+queried_new_template:  uploadStaticsToDB() onResult type = <*> obj=<*>
+===========================================
+Query times:  28
+===========================================
+Line-631/212394: No match. uploadStaticsToDB failed message=true
+queried_new_template:  uploadStaticsToDB failed message=<*>
+===========================================
+Query times:  29
+===========================================
+Line-632/212394: No match. checkInsertStatus stepSum or calorieSum is enough
+queried_new_template:  checkInsertStatus stepSum or calorieSum is enough
+===========================================
+Query times:  30
+===========================================
+Line-636/212394: No match. checkInsertStatus stepStatSum or calorieStatSum is enough
+queried_new_template:  checkInsertStatus stepStatSum or calorieStatSum is enough
+===========================================
+Query times:  31
+===========================================
+Line-637/212394: No match. stepSyncOrNot appSynTimes is 0, statsyncTimes is 0
+queried_new_template:  stepSyncOrNot appSynTimes is <*>, statsyncTimes is <*>
+===========================================
+Query times:  32
+===========================================
+Line-638/212394: No match. startInsertSportSync start auto sync,app is 1
+queried_new_template:  startInsertSportSync start auto sync,app is <*>
+===========================================
+Query times:  33
+===========================================
+Line-640/212394: No match. checkFirstSyncByType no such data in db ,type is 1 deviceCode is 0
+queried_new_template:  checkFirstSyncByType no such data in db ,type is <*> deviceCode is <*>
+===========================================
+Query times:  34
+===========================================
+Line-641/212394: No match. startInsertSportSync first 500 steps sync,do all sync
+queried_new_template:  startInsertSportSync first <*> steps sync,do all sync
+===========================================
+Query times:  35
+===========================================
+Line-643/212394: No match. startSync hiSyncOption = HiSyncOption{syncAction=2, syncMethod=2, syncScope=0, syncDataType=20000, syncModel=2, pushAction=0},app = 1 who = 1
+queried_new_template:  startSync hiSyncOption = HiSyncOption{syncAction=<*>, syncMethod=<*>, syncScope=<*>, syncDataType=<*>, syncModel=<*>, pushAction=<*>},app = <*> who = <*>
+===========================================
+Query times:  36
+===========================================
+Line-646/212394: No match. needAutoSync autoSyncSwitch is open
+queried_new_template:  needAutoSync autoSyncSwitch is open
+===========================================
+Query times:  37
+===========================================
+Line-648/212394: No match. initDataPrivacy the dataPrivacy switch is open, start push health data!
+queried_new_template:  initDataPrivacy the dataPrivacy switch is open, start push health data!
+===========================================
+Query times:  38
+===========================================
+Line-649/212394: No match. initDataPrivacy the dataPrivacy is true
+queried_new_template:  initDataPrivacy the dataPrivacy is <*>
+===========================================
+Query times:  39
+===========================================
+Line-650/212394: No match. initUserPrivacy the userPrivacy switch is open, start push user data!
+queried_new_template:  initUserPrivacy the userPrivacy switch is open, start push user data!
+===========================================
+Query times:  40
+===========================================
+Line-651/212394: No match. initUserPrivacy the userPrivacy is true
+queried_new_template:  initUserPrivacy the userPrivacy is <*>
+===========================================
+Query times:  41
+===========================================
+Line-652/212394: No match. ifCanSync not! no cloud version
+queried_new_template:  ifCanSync not! no cloud version
+===========================================
+Query times:  42
+===========================================
+Line-653/212394: No match. sendSyncFailedBroadcast
+ChatGPT error
+queried_new_template:  sendSyncFailedBroadcast
+===========================================
+Query times:  43
+===========================================
+Line-668/212394: No match. saveRealTimeHealthDatasStat() size = 1,totalTime = 48
+queried_new_template:  saveRealTimeHealthDatasStat() size = <*>,totalTime = <*>
+===========================================
+Query times:  44
+===========================================
+Line-671/212394: No match. InsertCallBack() onSuccess type = 0 data=true
+queried_new_template:  InsertCallBack() onSuccess type = <*> data=<*>
+===========================================
+Query times:  45
+===========================================
+Line-672/212394: No match. InsertEvent success begin:25233975 end:25233979
+queried_new_template:  InsertEvent success begin:<*> end:<*>
+===========================================
+Query times:  46
+===========================================
+Line-673/212394: No match. setWriteDBLastDataMinute=25233979
+ChatGPT error
+queried_new_template:  setWriteDBLastDataMinute=<*>
+===========================================
+Query times:  47
+===========================================
+Line-860/212394: No match. timeStamp back,extendReportTimeStamp=1514039575000
+queried_new_template:  timeStamp back,extendReportTimeStamp=<*>
+===========================================
+Query times:  48
+===========================================
+Line-1098/212394: No match. getTodaySportData mStepsRecordManager=com.huawei.health.g.c@8a2a501
+queried_new_template:  getTodaySportData mStepsRecordManager=<*>
+===========================================
+Query times:  49
+===========================================
+Line-1521/212394: No match. theDayChanged 1514044800216
+queried_new_template:  theDayChanged <*>
+===========================================
+Query times:  50
+===========================================
+Line-1522/212394: No match. initEnviroument
+ChatGPT error
+queried_new_template:  initEnviroument
+===========================================
+Query times:  51
+===========================================
+Line-1523/212394: No match. getStepCounterStatus
+ChatGPT error
+queried_new_template:  getStepCounterStatus
+===========================================
+Query times:  52
+===========================================
+Line-1524/212394: No match. getStepCounterStatus= true
+queried_new_template:  getStepCounterStatus= <*>
+===========================================
+Query times:  53
+===========================================
+Line-1525/212394: No match. reStartStepCounter
+ChatGPT error
+queried_new_template:  reStartStepCounter
+===========================================
+Query times:  54
+===========================================
+Line-1527/212394: No match. registersensorsuccess: true
+queried_new_template:  registersensorsuccess: <*>
+===========================================
+Query times:  55
+===========================================
+Line-1528/212394: No match. clear()
+ChatGPT error
+queried_new_template:  clear()
+===========================================
+Query times:  56
+===========================================
+Line-1529/212394: No match. getTodayBasicStandardSteps= 1514018661124##0##3428
+queried_new_template:  getTodayBasicStandardSteps= <*>##<*>##<*>
+===========================================
+Query times:  57
+===========================================
+Line-1530/212394: No match. getDiffTotalSteps= 1513958400215##0
+queried_new_template:  getDiffTotalSteps= <*>##<*>
+===========================================
+Query times:  58
+===========================================
+Line-1531/212394: No match. setBasicStandardSteps basicStandardStep=3786 restartSteps=0
+queried_new_template:  setBasicStandardSteps basicStandardStep=<*> restartSteps=<*>
+===========================================
+Query times:  59
+===========================================
+Line-1532/212394: No match. setDiffTotalSteps=0
+ChatGPT error
+queried_new_template:  setDiffTotalSteps=<*>
+===========================================
+Query times:  60
+===========================================
+Line-1536/212394: No match. reload : 3786 restar 0
+queried_new_template:  reload : <*> restar <*>
+===========================================
+Query times:  61
+===========================================
+Line-1542/212394: No match. next day:steps0mLastReport7214
+queried_new_template:  next day:<*>
+===========================================
+Query times:  62
+===========================================
+Line-1543/212394: No match. setGoalNotifiShownRecord 1514044800237 false
+queried_new_template:  setGoalNotifiShownRecord <*> <*>
+===========================================
+Query times:  63
+===========================================
+Line-1544/212394: No match. closeNotification...
+ChatGPT error
+queried_new_template:  closeNotification...
+===========================================
+Query times:  64
+===========================================
+Line-1545/212394: No match. deleteHealthNotification()
+ChatGPT error
+queried_new_template:  deleteHealthNotification()
+===========================================
+Query times:  65
+===========================================
+Line-1692/212394: No match. checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is 20171224 oldDay is 20171223
+queried_new_template:  checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is <*> oldDay is <*>
+===========================================
+Query times:  66
+===========================================
+Line-3672/212394: No match. getTodayNoSyncTotalValue datas is null or empty
+queried_new_template:  getTodayNoSyncTotalValue datas is null or empty
+===========================================
+Query times:  67
+===========================================
+Line-4202/212394: No match. FAILED_SCREEN_OFF block report
+queried_new_template:  FAILED_SCREEN_OFF block report
+===========================================
+Query times:  68
+===========================================
+Line-6685/212394: No match. setDeviceShutDownValue shutDownTime=0,isShutDown=false
+queried_new_template:  setDeviceShutDownValue shutDownTime=<*>,isShutDown=<*>
+===========================================
+Query times:  69
+===========================================
+Line-6686/212394: No match. getFirstStartDaemonFromUI: true
+queried_new_template:  getFirstStartDaemonFromUI: <*>
+===========================================
+Query times:  70
+===========================================
+Line-6687/212394: No match. getDeviceShutDownBoolean shutDown=false
+queried_new_template:  getDeviceShutDownBoolean shutDown=<*>
+===========================================
+Query times:  71
+===========================================
+Line-6688/212394: No match. getDeviceShutDownTime shutDownTime=0
+queried_new_template:  getDeviceShutDownTime shutDownTime=<*>
+===========================================
+Query times:  72
+===========================================
+Line-6690/212394: No match. getVersion
+ChatGPT error
+queried_new_template:  getVersion
+===========================================
+Query times:  73
+===========================================
+Line-6691/212394: No match. getVersion= Athene3
+queried_new_template:  getVersion= <*>
+===========================================
+Query times:  74
+===========================================
+Line-6692/212394: No match. getServiceRestartRecord= 1514018661059
+queried_new_template:  getServiceRestartRecord= <*>
+===========================================
+Query times:  75
+===========================================
+Line-6693/212394: No match. setServiceRestartRecord=1514100778324
+ChatGPT error
+queried_new_template:  setServiceRestartRecord=<*>
+===========================================
+Query times:  76
+===========================================
+Line-6694/212394: No match. getStepsTarget
+ChatGPT error
+queried_new_template:  getStepsTarget
+===========================================
+Query times:  77
+===========================================
+Line-6695/212394: No match. getStepsTarget= 10000
+queried_new_template:  getStepsTarget= <*>
+===========================================
+Query times:  78
+===========================================
+Line-6696/212394: No match. FAILED_ERROR_DATA
+ChatGPT error
+queried_new_template:  FAILED_ERROR_DATA
+===========================================
+Query times:  79
+===========================================
+Line-6697/212394: No match. getLastSyncDBTime= -1
+queried_new_template:  getLastSyncDBTime= <*>
+===========================================
+Query times:  80
+===========================================
+Line-6698/212394: No match. userInfo changed detail
+queried_new_template:  userInfo changed detail
+===========================================
+Query times:  81
+===========================================
+Line-6699/212394: No match. getDiffTotalCalories
+ChatGPT error
+queried_new_template:  getDiffTotalCalories
+===========================================
+Query times:  82
+===========================================
+Line-6700/212394: No match. getDiffTotalCalories= 1513941509360##38.0
+queried_new_template:  getDiffTotalCalories= <*>##<*>
+===========================================
+Query times:  83
+===========================================
+Line-6701/212394: No match. getDiffTotalAltitude= 1513941509363##0.0
+queried_new_template:  getDiffTotalAltitude= <*>##<*>
+===========================================
+Query times:  84
+===========================================
+Line-6702/212394: No match. getIntercepterDistance from Prefence success and intercepterDistanceStr= 1513941509364##0.0
+queried_new_template:  getIntercepterDistance from Prefence success and intercepterDistanceStr= <*>##<*>
+===========================================
+Query times:  85
+===========================================
+Line-6703/212394: No match. registerDynamicBroadcastReceiver
+ChatGPT error
+queried_new_template:  registerDynamicBroadcastReceiver
+===========================================
+Query times:  86
+===========================================
+Line-6704/212394: No match. readXmlIfSupportEX
+ChatGPT error
+queried_new_template:  readXmlIfSupportEX
+===========================================
+Query times:  87
+===========================================
+Line-6706/212394: No match. policy=/system/emui/base:/system/emui/china:/vendor/etc:/odm/etc:/product/etc:/hw_odm:/hw_oem:/data/cust:/version/region_comm/china:/cust_spec
+ChatGPT error
+queried_new_template:  policy=/system/emui/base:/system/emui/china:/vendor/etc:/odm/etc:/product/etc:/hw_odm:/hw_oem:/data/cust:/version/region_comm/china:/cust_spec
+===========================================
+Query times:  88
+===========================================
+Line-6707/212394: No match. getCfgFile enter...
+queried_new_template:  getCfgFile enter...
+===========================================
+Query times:  89
+===========================================
+Line-6709/212394: No match. support extand step counter!,return true
+queried_new_template:  support extand step counter!,return <*>
+===========================================
+Query times:  90
+===========================================
+Line-6711/212394: No match. readXmlIfSupportEX result=true
+queried_new_template:  readXmlIfSupportEX result=<*>
+===========================================
+Query times:  91
+===========================================
+Line-6713/212394: No match. supportStandStepCounter true
+queried_new_template:  supportStandStepCounter <*>
+===========================================
+Query times:  92
+===========================================
+Line-6715/212394: No match. supportPrivateStandStepcounter=true,supportStandStepCounter=true
+ChatGPT error
+queried_new_template:  supportPrivateStandStepcounter=true,supportStandStepCounter=true
+===========================================
+Query times:  93
+===========================================
+Line-6717/212394: No match. setDeviceClassType=1
+ChatGPT error
+queried_new_template:  setDeviceClassType=<*>
+===========================================
+Query times:  94
+===========================================
+Line-6719/212394: No match. initStepCounter : deviceType 1
+queried_new_template:  initStepCounter : deviceType <*>
+===========================================
+Query times:  95
+===========================================
+Line-6720/212394: No match. getStepsNotificationShowStatus
+ChatGPT error
+queried_new_template:  getStepsNotificationShowStatus
+===========================================
+Query times:  96
+===========================================
+Line-6721/212394: No match. getMidWareStepCountService: pkgName = com.huawei.systemserver, service = com.huawei.systemserver.ihealth.connectivity.HwStepCounterService
+queried_new_template:  getMidWareStepCountService: pkgName = <*>, service = <*>
+===========================================
+Query times:  97
+===========================================
+Line-6722/212394: No match. getStepsNotificationShowStatus= false
+queried_new_template:  getStepsNotificationShowStatus= <*>
+===========================================
+Query times:  98
+===========================================
+Line-6723/212394: No match. getGoalNotificationShowStatus
+ChatGPT error
+queried_new_template:  getGoalNotificationShowStatus
+===========================================
+Query times:  99
+===========================================
+Line-6724/212394: No match. getGoalNotificationShowStatus= true
+queried_new_template:  getGoalNotificationShowStatus= <*>
+===========================================
+Query times:  100
+===========================================
+Line-6725/212394: No match. setGoalNotificationShowStatus=true
+ChatGPT error
+queried_new_template:  setGoalNotificationShowStatus=true
+===========================================
+Query times:  101
+===========================================
+Line-6727/212394: No match. getMidWareStepCountService: isSystemApp = true
+queried_new_template:  getMidWareStepCountService: isSystemApp = <*>
+===========================================
+Query times:  102
+===========================================
+Line-6728/212394: No match. initExtendStepCounter 101
+queried_new_template:  initExtendStepCounter <*>
+===========================================
+Query times:  103
+===========================================
+Line-6732/212394: No match. getWriteDBLastDataMinute
+ChatGPT error
+queried_new_template:  getWriteDBLastDataMinute
+===========================================
+Query times:  104
+===========================================
+Line-6733/212394: No match. getWriteDBLastDataMinute= 25234951
+queried_new_template:  getWriteDBLastDataMinute= <*>
+===========================================
+Query times:  105
+===========================================
+Line-6736/212394: No match. initCacheFromFile enter...
+queried_new_template:  initCacheFromFile enter...
+===========================================
+Query times:  106
+===========================================
+Line-6740/212394: No match. context=com.huawei.health.manager.DaemonService@c6229ff
+ChatGPT error
+queried_new_template:  context=com.huawei.health.manager.DaemonService@c6229ff
+===========================================
+Query times:  107
+===========================================
+Line-6741/212394: No match. initDataManager enter...
+queried_new_template:  initDataManager enter...
+===========================================
+Query times:  108
+===========================================
+Line-6744/212394: No match. SystemClock.elapsedRealtime(): 29950
+queried_new_template:  SystemClock.elapsedRealtime(): <*>
+===========================================
+Query times:  109
+===========================================
+Line-6753/212394: No match. the first init mLastReportTimeStamp1514100674406
+queried_new_template:  the first init <*>
+===========================================
+Query times:  110
+===========================================
+Line-6759/212394: No match. target init: target10000
+queried_new_template:  target init: <*>
+===========================================
+Query times:  111
+===========================================
+Line-6760/212394: No match. getARDebugConfig
+ChatGPT error
+queried_new_template:  getARDebugConfig
+===========================================
+Query times:  112
+===========================================
+Line-6761/212394: No match. setActionRestartSensorAlarm=1514131087050
+ChatGPT error
+queried_new_template:  setActionRestartSensorAlarm=<*>
+===========================================
+Query times:  113
+===========================================
+Line-6762/212394: No match. onStartCommand Intent { cmp=com.huawei.health/.manager.DaemonService }
+queried_new_template:  onStartCommand Intent { cmp=<*> }
+===========================================
+Query times:  114
+===========================================
+Line-6763/212394: No match. MyServiceConn connect 1.0.0.0
+queried_new_template:  MyServiceConn connect <*>
+===========================================
+Query times:  115
+===========================================
+Line-6766/212394: No match. startStepCounter enter...
+queried_new_template:  startStepCounter enter...
+===========================================
+Query times:  116
+===========================================
+Line-6767/212394: No match. setStepCounterStatus=true
+ChatGPT error
+queried_new_template:  setStepCounterStatus=true
+===========================================
+Query times:  117
+===========================================
+Line-6768/212394: No match. start compare with midware counter
+queried_new_template:  start compare with midware counter
+===========================================
+Query times:  118
+===========================================
+Line-6769/212394: No match. compareMidWareCacheAndLocalCache enter...
+queried_new_template:  compareMidWareCacheAndLocalCache enter...
+===========================================
+Query times:  119
+===========================================
+Line-6770/212394: No match. startStepCounterInter mStandStepCounter = com.huawei.health.b.b.a@c83b4a6
+queried_new_template:  startStepCounterInter mStandStepCounter = <*>
+===========================================
+Query times:  120
+===========================================
+Line-6771/212394: No match. getMidWareCache mRemote=com.huawei.health.c.c@d990a94
+queried_new_template:  getMidWareCache mRemote=<*>
+===========================================
+Query times:  121
+===========================================
+Line-6772/212394: No match. getMidWareCache result=true
+queried_new_template:  getMidWareCache result=<*>
+===========================================
+Query times:  122
+===========================================
+Line-6773/212394: No match. MyGetDetailDataCallback onResult bundle == null
+queried_new_template:  MyGetDetailDataCallback onResult bundle == null
+===========================================
+Query times:  123
+===========================================
+Line-6776/212394: No match. startStepCounterInter stand
+queried_new_template:  startStepCounterInter <*>
+===========================================
+Query times:  124
+===========================================
+Line-6777/212394: No match. registerLogCallback com.huawei.health.c.c@d990a94
+queried_new_template:  registerLogCallback <*>
+===========================================
+Query times:  125
+===========================================
+Line-7251/212394: No match. onCreate()
+ChatGPT error
+queried_new_template:  onCreate()
+===========================================
+Query times:  126
+===========================================
+Line-7252/212394: No match. initSyncModel current SyncModel is 2
+queried_new_template:  initSyncModel current SyncModel is <*>
+===========================================
+Query times:  127
+===========================================
+Line-7253/212394: No match. onBind intent = Intent { act=com.huawei.hihealthservice.HiHealthService pkg=com.huawei.health }
+queried_new_template:  onBind intent = Intent { act=<*> pkg=<*> }
+===========================================
+Query times:  128
+===========================================
+Line-7254/212394: No match. moveOldData()
+ChatGPT error
+queried_new_template:  moveOldData()
+===========================================
+Query times:  129
+===========================================
+Line-7266/212394: No match. initBinder() app = 1, packageName = com.huawei.health
+queried_new_template:  initBinder() app = <*>, packageName = <*>
+===========================================
+Query times:  130
+===========================================
+Line-7267/212394: No match. getStringHuid() who is com.huawei.health
+queried_new_template:  getStringHuid() who is <*>
+===========================================
+Query times:  131
+===========================================
+Line-14308/212394: No match. startNotification...
+ChatGPT error
+queried_new_template:  startNotification...
+===========================================
+Query times:  132
+===========================================
+Line-14309/212394: No match. createHealthNotification()
+ChatGPT error
+queried_new_template:  createHealthNotification()
+===========================================
+Query times:  133
+===========================================
+Line-14310/212394: No match. upDateHealthNotification()|214|7.14|10000
+ChatGPT error
+queried_new_template:  upDateHealthNotification()|<*>|<*>|<*>
+===========================================
+Query times:  134
+===========================================
+Line-14311/212394: No match. rebuild notification
+queried_new_template:  rebuild notification
+===========================================
+Query times:  135
+===========================================
+Line-32809/212394: No match. checkSportDataNum setp and calories is too less
+queried_new_template:  checkSportDataNum setp and calories is too less
+===========================================
+Query times:  136
+Finished processing line:  42478
+===========================================
+Line-56060/212394: No match. checkLocalDataValue false
+queried_new_template:  checkLocalDataValue <*>
+===========================================
+Query times:  137
+===========================================
+Line-56752/212394: No match. context=com.huawei.health.manager.DaemonService@e1926d8
+ChatGPT error
+queried_new_template:  context=com.huawei.health.manager.DaemonService@e1926d8
+===========================================
+Query times:  138
+Finished processing line:  84956
+===========================================
+Line-115601/212394: No match. initDiffCaloriesfromFile mCaloriesDiff=38.0
+queried_new_template:  initDiffCaloriesfromFile mCaloriesDiff=<*>
+===========================================
+Query times:  139
+===========================================
+Line-115603/212394: No match. initDiffAltitude from File mAltitudeDiff=0.0
+queried_new_template:  initDiffAltitude from File mAltitudeDiff=<*>
+===========================================
+Query times:  140
+===========================================
+Line-115605/212394: No match. initTrackDistancefromFile from File mTrackDistance=0.0
+queried_new_template:  initTrackDistancefromFile from File mTrackDistance=<*>
+===========================================
+Query times:  141
+===========================================
+Line-115640/212394: No match. context=com.huawei.health.manager.DaemonService@464b2d9
+ChatGPT error
+queried_new_template:  context=com.huawei.health.manager.DaemonService@464b2d9
+===========================================
+Query times:  142
+Finished processing line:  127434
+===========================================
+Line-149594/212394: No match. context=com.huawei.health.manager.DaemonService@191aeab
+ChatGPT error
+queried_new_template:  context=com.huawei.health.manager.DaemonService@191aeab
+===========================================
+Query times:  143
+Finished processing line:  169912
+===========================================
+Line-185827/212394: No match. insert conflict event timeBegin 25247769 timeEnd 25247776
+queried_new_template:  insert conflict event timeBegin <*> timeEnd <*>
+===========================================
+Query times:  144
+===========================================
+Line-196556/212394: No match. setFirstStartDaemonFromUI success: true
+queried_new_template:  setFirstStartDaemonFromUI success: <*>
+===========================================
+Query times:  145
+===========================================
+Line-196557/212394: No match. onStartCommand Intent { pkg=com.huawei.health cmp=com.huawei.health/.manager.DaemonService (has extras) }
+queried_new_template:  onStartCommand Intent { pkg=<*> cmp=<*> (has extras) }
+===========================================
+Query times:  146
+===========================================
+Line-196561/212394: No match. subscribeHiHealthData() checkAppType 0 appID = 1
+queried_new_template:  subscribeHiHealthData() checkAppType <*> appID = <*>
+===========================================
+Query times:  147
+===========================================
+Line-196562/212394: No match. switchTrackMonitor false
+queried_new_template:  switchTrackMonitor <*>
+===========================================
+Query times:  148
+===========================================
+Line-196567/212394: No match. fetchPhoneDataClient
+ChatGPT error
+queried_new_template:  fetchPhoneDataClient
+===========================================
+Query times:  149
+===========================================
+Line-196570/212394: No match. getUserPreference key = custom.UserPreference_HeartZone_Config
+queried_new_template:  getUserPreference key = <*>
+===========================================
+Query times:  150
+===========================================
+Line-196590/212394: No match. aggregateHiHealthData() checkAppType 0 appID = 1 id = 1 time= 1514890379518
+queried_new_template:  aggregateHiHealthData() checkAppType <*> appID = <*> id = <*> time= <*>
+===========================================
+Query times:  151
+===========================================
+Line-196591/212394: No match. readHiHealthData() checkAppType 0 appID = 1 id = 1 time = 1514890379525
+queried_new_template:  readHiHealthData() checkAppType <*> appID = <*> id = <*> time = <*>
+===========================================
+Query times:  152
+===========================================
+Line-196592/212394: No match. aggregateHiHealthData aggregateOption is HiAggregateOption{startTime=1512230400000, endTime=1514908799999, type=[2004, 2001], alignType=0, aggregateType=1, groupUnitType=0}
+queried_new_template:  aggregateHiHealthData aggregateOption is HiAggregateOption{startTime=<*>, endTime=<*>, type=[<*>], alignType=<*>, aggregateType=<*>, groupUnitType=<*>}
+===========================================
+Query times:  153
+===========================================
+Line-196595/212394: No match. readHiHealthData() readOption = HiDataReadOption{startTime=1512298379500, endTime=1514890379500, type=[44105, 44004], count = 7, sortOrder=1, readType=0, alignType=0}
+queried_new_template:  readHiHealthData() readOption = HiDataReadOption{startTime=<*>, endTime=<*>, type=[<*>], count = <*>, sortOrder=<*>, readType=<*>, alignType=<*>}
+===========================================
+Query times:  154
+===========================================
+Line-196597/212394: No match. aggregateHiHealthDataEx() checkAppType 0 appID = 1
+queried_new_template:  aggregateHiHealthDataEx() checkAppType <*> appID = <*>
+===========================================
+Query times:  155
+===========================================
+Line-196602/212394: No match. aggregateHiHealthData() time = 1514890379518, totalTime = 37
+queried_new_template:  aggregateHiHealthData() time = <*>, totalTime = <*>
+===========================================
+Query times:  156
+===========================================
+Line-196606/212394: No match. readHiHealthData() end time = 1514890379525, totalTime = 31
+queried_new_template:  readHiHealthData() end time = <*>, totalTime = <*>
+===========================================
+Query times:  157
+===========================================
+Line-196648/212394: No match. fetchDataSourceByType type = 2,timeInterval = HiTimeInterval{startTime=2018-01-02 18:52:59, endTime=2018-01-02 18:52:59, timeZone=0}
+queried_new_template:  fetchDataSourceByType type = <*>,timeInterval = HiTimeInterval{startTime=<*>, endTime=<*>, timeZone=<*>}
+===========================================
+Query times:  158
+===========================================
+Line-196650/212394: No match. getHealthClientListByTime() dataClientIDs is null timeInterval = HiTimeInterval{startTime=2018-01-02 18:52:59, endTime=2018-01-02 18:52:59, timeZone=0}
+queried_new_template:  getHealthClientListByTime() dataClientIDs is null timeInterval = HiTimeInterval{startTime=<*>, endTime=<*>, timeZone=<*>}
+===========================================
+Query times:  159
+===========================================
+Line-200064/212394: No match. context=com.huawei.health.manager.DaemonService@3168a42
+ChatGPT error
+queried_new_template:  context=com.huawei.health.manager.DaemonService@3168a42
+===========================================
+Query times:  160
+Finished processing line:  212390
+Total query:  160
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:01:37.944650]
+
+=== Evaluation on HealthApp ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_deepseek-chat/HealthApp_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/156 [00:00<?, ?it/s] 14%|█▍        | 22/156 [00:00<00:00, 214.53it/s] 31%|███       | 48/156 [00:00<00:00, 238.35it/s] 47%|████▋     | 73/156 [00:00<00:00, 243.19it/s] 63%|██████▎   | 98/156 [00:00<00:00, 244.13it/s] 79%|███████▉  | 123/156 [00:00<00:00, 243.96it/s] 95%|█████████▍| 148/156 [00:00<00:00, 237.99it/s]100%|██████████| 156/156 [00:00<00:00, 239.04it/s]
+Grouping_Accuracy (GA): 1.0000, FGA: 0.9810,
+Grouping Accuracy calculation done. [Time taken: 0.711]
+Parsing_Accuracy (PA): 0.6176
+Parsing Accuracy calculation done. [Time taken: 0.012]
+  0%|          | 0/160 [00:00<?, ?it/s]100%|██████████| 160/160 [00:00<00:00, 14342.26it/s]
+PTA: 0.8250, RTA: 0.8462 FTA: 0.8354
+Identify : 160, Groundtruth : 156
+Template-level accuracy calculation done. [Time taken: 0.052]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 10075,
+      "completion_tokens": 807
+    }
+  },
+  "Hadoop": {
+    "queries": 238,
+    "post_process_calls": 238,
+    "add_calls": 238,
+    "add_insert=True": 238,
+    "add_with_relevant": 230,
+    "llm": {
+      "calls": 271,
+      "prompt_tokens": 85498,
+      "completion_tokens": 5556,
+      "retries": 1
+    }
+  },
+  "Linux": {
+    "queries": 365,
+    "post_process_calls": 378,
+    "add_calls": 365,
+    "add_insert=True": 365,
+    "add_with_relevant": 363,
+    "llm": {
+      "calls": 358,
+      "prompt_tokens": 78893,
+      "completion_tokens": 7057
+    }
+  },
+  "BGL": {
+    "queries": 328,
+    "post_process_calls": 328,
+    "add_calls": 328,
+    "add_insert=True": 328,
+    "add_with_relevant": 324,
+    "llm": {
+      "calls": 320,
+      "prompt_tokens": 75950,
+      "completion_tokens": 6721
+    }
+  },
+  "Mac": {
+    "queries": 648,
+    "post_process_calls": 649,
+    "add_calls": 648,
+    "add_insert=True": 648,
+    "add_with_relevant": 642,
+    "llm": {
+      "calls": 636,
+      "prompt_tokens": 185239,
+      "completion_tokens": 19624
+    }
+  },
+  "Proxifier": {
+    "queries": 11,
+    "post_process_calls": 11,
+    "add_calls": 11,
+    "add_insert=True": 11,
+    "add_with_relevant": 10,
+    "llm": {
+      "calls": 11,
+      "prompt_tokens": 3634,
+      "completion_tokens": 275
+    }
+  },
+  "Apache": {
+    "queries": 29,
+    "post_process_calls": 29,
+    "add_calls": 29,
+    "add_insert=True": 29,
+    "add_with_relevant": 16,
+    "llm": {
+      "calls": 29,
+      "prompt_tokens": 6949,
+      "completion_tokens": 536
+    }
+  },
+  "OpenStack": {
+    "queries": 48,
+    "post_process_calls": 48,
+    "add_calls": 48,
+    "add_insert=True": 48,
+    "add_with_relevant": 47,
+    "llm": {
+      "calls": 48,
+      "prompt_tokens": 17158,
+      "completion_tokens": 1005
+    }
+  },
+  "HPC": {
+    "queries": 76,
+    "post_process_calls": 76,
+    "add_calls": 76,
+    "add_insert=True": 76,
+    "add_with_relevant": 75,
+    "llm": {
+      "calls": 65,
+      "prompt_tokens": 13884,
+      "completion_tokens": 1145
+    }
+  },
+  "Zookeeper": {
+    "queries": 88,
+    "post_process_calls": 88,
+    "add_calls": 88,
+    "add_insert=True": 88,
+    "add_with_relevant": 30,
+    "llm": {
+      "calls": 85,
+      "prompt_tokens": 19970,
+      "completion_tokens": 1357
+    }
+  },
+  "HealthApp": {
+    "queries": 160,
+    "post_process_calls": 160,
+    "add_calls": 160,
+    "add_insert=True": 160,
+    "add_with_relevant": 30,
+    "llm": {
+      "calls": 122,
+      "prompt_tokens": 28351,
+      "completion_tokens": 2162
+    }
+  }
+}
+  Dataset  parse_time  identified_templates  ground_templates    GA    PA   FGA   PTA   RTA   FTA
+  OpenSSH        -1.0                    35                38 0.748 0.999 0.877 0.914 0.842 0.877
+   Hadoop        -1.0                   238               236 0.921 0.834 0.954 0.828 0.835 0.831
+    Linux        -1.0                   365               338 0.968 0.877 0.902 0.732 0.790 0.760
+      BGL        -1.0                   328               320 0.921 0.969 0.923 0.762 0.781 0.772
+      Mac        -1.0                   648               626 0.896 0.712 0.915 0.668 0.692 0.680
+Proxifier        -1.0                    11                11 1.000 1.000 1.000 1.000 1.000 1.000
+   Apache        -1.0                    29                29 1.000 0.998 1.000 0.862 0.862 0.862
+OpenStack        -1.0                    48                48 1.000 1.000 1.000 0.958 0.958 0.958
+      HPC        -1.0                    76                74 0.871 0.996 0.960 0.908 0.932 0.920
+Zookeeper        -1.0                    88                89 0.998 0.825 0.983 0.898 0.888 0.893
+HealthApp        -1.0                   160               156 1.000 0.618 0.981 0.825 0.846 0.835

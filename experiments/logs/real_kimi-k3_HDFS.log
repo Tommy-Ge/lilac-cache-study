@@ -1,0 +1,448 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/HDFS/HDFS_full.log
+===========================================
+Line-0/11167740: No match. Receiving block blk_-1608999687919862906 src: /10.250.19.102:54106 dest: /10.250.19.102:50010
+queried_new_template:  Receiving block <*> src: <*> dest: <*>
+===========================================
+Query times:  1
+===========================================
+Line-1/11167740: No match. BLOCK* NameSystem.allocateBlock: /mnt/hadoop/mapred/system/job_200811092030_0001/job.jar. blk_-1608999687919862906
+queried_new_template:  BLOCK* NameSystem.allocateBlock: <*> <*>
+===========================================
+Query times:  2
+===========================================
+Line-4/11167740: No match. PacketResponder 1 for block blk_-1608999687919862906 terminating
+queried_new_template:  PacketResponder <*> for block <*> terminating
+===========================================
+Query times:  3
+===========================================
+Line-6/11167740: No match. Received block blk_-1608999687919862906 of size 91178 from /10.250.10.6
+queried_new_template:  Received block <*> of size <*> from <*>
+===========================================
+Query times:  4
+===========================================
+Line-10/11167740: No match. BLOCK* NameSystem.addStoredBlock: blockMap updated: 10.250.10.6:50010 is added to blk_-1608999687919862906 size 91178
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+queried_new_template:  BLOCK* NameSystem.addStoredBlock: blockMap updated: <*> is added to <*> size <*>
+===========================================
+Query times:  5
+===========================================
+Line-16/11167740: No match. Received block blk_-1608999687919862906 src: /10.251.215.16:52002 dest: /10.251.215.16:50010 of size 91178
+queried_new_template:  Received block <*> src: <*> dest: <*> of size <*>
+===========================================
+Query times:  6
+===========================================
+Line-24/11167740: No match. 10.250.14.224:50010:Transmitted block blk_-1608999687919862906 to /10.251.215.16:50010
+queried_new_template:  <*>:Transmitted block <*> to <*>
+===========================================
+Query times:  7
+===========================================
+Line-29/11167740: No match. 10.250.14.224:50010 Starting thread to transfer block blk_-1608999687919862906 to 10.251.215.16:50010, 10.251.71.193:50010
+queried_new_template:  <*> Starting thread to transfer block <*> to <*>, <*>
+===========================================
+Query times:  8
+===========================================
+Line-30/11167740: No match. BLOCK* ask 10.250.14.224:50010 to replicate blk_-1608999687919862906 to datanode(s) 10.251.215.16:50010 10.251.71.193:50010
+queried_new_template:  BLOCK* ask <*> to replicate <*> to datanode(s) <*> <*>
+===========================================
+Query times:  9
+===========================================
+Line-46/11167740: No match. 10.250.11.100:50010 Served block blk_-3544583377289625738 to /10.250.19.102
+queried_new_template:  <*> Served block <*> to <*>
+===========================================
+Query times:  10
+===========================================
+Line-2080/11167740: No match. Verification succeeded for blk_-9073992586687739851
+queried_new_template:  Verification succeeded for <*>
+===========================================
+Query times:  11
+===========================================
+Line-6490/11167740: No match. PacketResponder blk_-3102267849859399193 2 Exception java.io.EOFException
+queried_new_template:  PacketResponder <*> <*> Exception java.io.EOFException
+===========================================
+Query times:  12
+===========================================
+Line-28752/11167740: No match. writeBlock blk_7648436334209344608 received exception java.io.IOException: Could not read from stream
+queried_new_template:  writeBlock <*> received exception java.io.IOException: Could not read from stream
+===========================================
+Query times:  13
+===========================================
+Line-72690/11167740: No match. Deleting block blk_-8213344449220111733 file /mnt/hadoop/dfs/data/current/subdir39/blk_-8213344449220111733
+queried_new_template:  Deleting block <*> file <*>
+===========================================
+Query times:  14
+===========================================
+Line-73502/11167740: No match. Receiving empty packet for block blk_-3842070622043972712
+queried_new_template:  Receiving empty packet for block <*>
+===========================================
+Query times:  15
+===========================================
+Line-91130/11167740: No match. Exception in receiveBlock for block blk_-3102267849859399193 java.io.IOException: Connection reset by peer
+queried_new_template:  Exception in receiveBlock for block <*> java.io.IOException: Connection reset by peer
+===========================================
+Query times:  16
+===========================================
+Line-91131/11167740: No match. writeBlock blk_-3102267849859399193 received exception java.io.IOException: Connection reset by peer
+queried_new_template:  writeBlock <*> received exception java.io.IOException: Connection reset by peer
+===========================================
+Query times:  17
+===========================================
+Line-118651/11167740: No match. PacketResponder blk_4241467193520768333 2 Exception java.net.SocketTimeoutException: 120000 millis timeout while waiting for channel to be ready for read. ch : java.nio.channels.SocketChannel[connected local=/10.251.107.242:58971 remote=/10.251.123.33:50010]
+queried_new_template:  PacketResponder <*> <*> Exception java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for read. ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]
+===========================================
+Query times:  18
+===========================================
+Line-123939/11167740: No match. PacketResponder blk_4241467193520768333 1 Exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=/10.251.123.33:39066 remote=/10.250.7.32:50010]. 59942 millis timeout left.
+queried_new_template:  PacketResponder <*> <*> Exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=<*> remote=<*>]. <*> millis timeout left.
+===========================================
+Query times:  19
+===========================================
+Line-124052/11167740: No match. Exception in receiveBlock for block blk_4241467193520768333 java.io.EOFException
+queried_new_template:  Exception in receiveBlock for block <*> java.io.EOFException
+===========================================
+Query times:  20
+===========================================
+Line-124053/11167740: No match. writeBlock blk_4241467193520768333 received exception java.io.EOFException
+queried_new_template:  writeBlock <*> received exception java.io.EOFException
+===========================================
+Query times:  21
+===========================================
+Line-124087/11167740: No match. Changing block file offset of block blk_4241467193520768333 from 0 to 30867456 meta file offset to 241159
+queried_new_template:  Changing block file offset of block <*> from <*> to <*> meta file offset to <*>
+===========================================
+Query times:  22
+===========================================
+Line-248092/11167740: No match. 10.250.13.188:50010:Exception writing block blk_3858821904894294369 to mirror 10.251.39.160:50010
+queried_new_template:  <*>:Exception writing block <*> to mirror <*>
+===========================================
+Query times:  23
+===========================================
+Line-248093/11167740: No match. Exception in receiveBlock for block blk_3858821904894294369 java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=/10.250.13.188:58401 remote=/10.251.39.160:50010]. 489996 millis timeout left.
+queried_new_template:  Exception in receiveBlock for block <*> java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=<*> remote=<*>]. <*> millis timeout left.
+===========================================
+Query times:  24
+===========================================
+Line-248094/11167740: No match. writeBlock blk_3858821904894294369 received exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=/10.250.13.188:58401 remote=/10.251.39.160:50010]. 489996 millis timeout left.
+queried_new_template:  writeBlock <*> received exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[connected local=<*> remote=<*>]. <*> millis timeout left.
+===========================================
+Query times:  25
+===========================================
+Line-248253/11167740: No match. PacketResponder blk_3858821904894294369 0 Exception java.io.IOException: Broken pipe
+queried_new_template:  PacketResponder <*> <*> Exception java.io.IOException: Broken pipe
+===========================================
+Query times:  26
+===========================================
+Line-282795/11167740: No match. writeBlock blk_992101295951175683 received exception java.io.IOException: Block blk_992101295951175683 is valid, and cannot be written to.
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+LLM call failed (RateLimitError), retry 5
+queried_new_template:  writeBlock <*> received exception java.io.IOException: Block <*> is valid, and cannot be written to.
+===========================================
+Query times:  27
+===========================================
+Line-282829/11167740: No match. 10.251.194.147:50010:Failed to transfer blk_992101295951175683 to 10.251.214.112:50010 got java.io.IOException: Connection reset by peer
+queried_new_template:  <*>:Failed to transfer <*> to <*> got java.io.IOException: Connection reset by peer
+===========================================
+Query times:  28
+===========================================
+Line-472646/11167740: No match. BLOCK* NameSystem.delete: blk_-1608999687919862906 is added to invalidSet of 10.250.10.6:50010
+queried_new_template:  BLOCK* NameSystem.delete: <*> is added to invalidSet of <*>
+===========================================
+Query times:  29
+===========================================
+Line-474549/11167740: No match. Unexpected error trying to delete block blk_-1067131609371010449. BlockInfo not found in volumeMap.
+queried_new_template:  Unexpected error trying to delete block <*>. BlockInfo not found in volumeMap.
+===========================================
+Query times:  30
+===========================================
+Line-478015/11167740: No match. BLOCK* NameSystem.addStoredBlock: addStoredBlock request received for blk_5398314277015661293 on 10.251.199.86:50010 size 67108864 But it does not belong to any file.
+queried_new_template:  BLOCK* NameSystem.addStoredBlock: addStoredBlock request received for <*> on <*> size <*> But it does not belong to any file.
+===========================================
+Query times:  31
+===========================================
+Line-481216/11167740: No match. 10.251.71.68:50010:Got exception while serving blk_-8781759536960110370 to /10.250.17.225:
+queried_new_template:  <*>:Got exception while serving <*> to <*>:
+===========================================
+Query times:  32
+===========================================
+Line-790829/11167740: No match. PacketResponder blk_-4567777441263358151 1 Exception java.io.IOException: Connection reset by peer
+queried_new_template:  PacketResponder <*> <*> Exception java.io.IOException: Connection reset by peer
+===========================================
+Query times:  33
+===========================================
+Line-1372607/11167740: No match. Exception in receiveBlock for block blk_7008279672769077211 java.net.SocketTimeoutException: 490000 millis timeout while waiting for channel to be ready for write. ch : java.nio.channels.SocketChannel[connected local=/10.251.42.191:43873 remote=/10.251.123.33:50010]
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+queried_new_template:  Exception in receiveBlock for block <*> java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for write. ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]
+===========================================
+Query times:  34
+===========================================
+Line-1372761/11167740: No match. writeBlock blk_7008279672769077211 received exception java.net.SocketTimeoutException: 490000 millis timeout while waiting for channel to be ready for write. ch : java.nio.channels.SocketChannel[connected local=/10.251.42.191:43873 remote=/10.251.123.33:50010]
+queried_new_template:  writeBlock <*> received exception java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for write. ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]
+===========================================
+Query times:  35
+===========================================
+Line-1389055/11167740: No match. Reopen Block blk_7008279672769077211
+queried_new_template:  Reopen Block <*>
+===========================================
+Query times:  36
+===========================================
+Line-1496265/11167740: No match. PacketResponder blk_8085135783040518166 1 Exception java.nio.channels.ClosedByInterruptException
+queried_new_template:  PacketResponder <*> <*> Exception java.nio.channels.ClosedByInterruptException
+===========================================
+Query times:  37
+Finished processing line:  2233548
+===========================================
+Line-2619858/11167740: No match. BLOCK* Removing block blk_-3530301067936445915 from neededReplications as it does not belong to any file.
+queried_new_template:  BLOCK* Removing block <*> from neededReplications as it does not belong to any file.
+===========================================
+Query times:  38
+===========================================
+Line-2663132/11167740: No match. PendingReplicationMonitor timed out block blk_-5057834626410636236
+queried_new_template:  PendingReplicationMonitor timed out block <*>
+===========================================
+Query times:  39
+Finished processing line:  4467096
+===========================================
+Line-4662101/11167740: No match. writeBlock blk_-516029862489211143 received exception java.net.SocketTimeoutException: 60000 millis timeout while waiting for channel to be ready for read. ch : java.nio.channels.SocketChannel[connected local=/10.251.197.161:44245 remote=/10.251.123.33:50010]
+queried_new_template:  writeBlock <*> received exception java.net.SocketTimeoutException: <*> millis timeout while waiting for channel to be ready for read. ch : java.nio.channels.SocketChannel[connected local=<*> remote=<*>]
+===========================================
+Query times:  40
+===========================================
+Line-4672515/11167740: No match. writeBlock blk_-4250706752040073149 received exception java.io.IOException: Interrupted receiveBlock
+queried_new_template:  writeBlock <*> received exception java.io.IOException: Interrupted receiveBlock
+===========================================
+Query times:  41
+===========================================
+Line-4672517/11167740: No match. PacketResponder blk_-4250706752040073149 1 Exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[closed]. 59985 millis timeout left.
+queried_new_template:  PacketResponder <*> <*> Exception java.io.InterruptedIOException: Interruped while waiting for IO on channel java.nio.channels.SocketChannel[closed]. <*> millis timeout left.
+===========================================
+Query times:  42
+===========================================
+Line-6527066/11167740: No match. writeBlock blk_1684134505299265593 received exception java.net.NoRouteToHostException: No route to host
+queried_new_template:  writeBlock <*> received exception java.net.NoRouteToHostException: No route to host
+===========================================
+Query times:  43
+===========================================
+Line-6545559/11167740: No match. writeBlock blk_6189089042276997489 received exception java.io.IOException: Broken pipe
+queried_new_template:  writeBlock <*> received exception java.io.IOException: Broken pipe
+===========================================
+Query times:  44
+Finished processing line:  6700644
+===========================================
+Line-7020173/11167740: No match. Adding an already existing block blk_-2074647664485597823
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+queried_new_template:  Adding an already existing block <*>
+===========================================
+Query times:  45
+===========================================
+Line-8723290/11167740: No match. Exception in receiveBlock for block blk_-6994808880344424033 java.io.IOException: Broken pipe
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+queried_new_template:  Exception in receiveBlock for block <*> java.io.IOException: Broken pipe
+===========================================
+Query times:  46
+===========================================
+Line-8752053/11167740: No match. PacketResponder blk_8006271611835981128 1 Exception java.io.IOException: The stream is closed
+queried_new_template:  PacketResponder <*> <*> Exception java.io.IOException: The stream is closed
+===========================================
+Query times:  47
+Finished processing line:  8934192
+Finished processing line:  11167740
+Total query:  47
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:08:12.549461]
+
+=== Evaluation on HDFS ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_kimi-k3/HDFS_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/46 [00:00<?, ?it/s]  2%|▏         | 1/46 [00:00<00:18,  2.44it/s]  4%|▍         | 2/46 [00:00<00:12,  3.67it/s]  7%|▋         | 3/46 [00:00<00:10,  4.25it/s]  9%|▊         | 4/46 [00:00<00:08,  4.70it/s] 11%|█         | 5/46 [00:01<00:08,  4.89it/s] 13%|█▎        | 6/46 [00:01<00:07,  5.13it/s] 15%|█▌        | 7/46 [00:01<00:07,  5.30it/s] 17%|█▋        | 8/46 [00:01<00:07,  5.42it/s] 20%|█▉        | 9/46 [00:01<00:07,  4.96it/s] 22%|██▏       | 10/46 [00:02<00:07,  4.93it/s] 24%|██▍       | 11/46 [00:02<00:07,  4.87it/s] 26%|██▌       | 12/46 [00:02<00:06,  5.10it/s] 28%|██▊       | 13/46 [00:02<00:06,  5.26it/s] 30%|███       | 14/46 [00:02<00:05,  5.38it/s] 33%|███▎      | 15/46 [00:03<00:06,  5.12it/s] 35%|███▍      | 16/46 [00:03<00:05,  5.28it/s] 37%|███▋      | 17/46 [00:03<00:05,  5.40it/s] 39%|███▉      | 18/46 [00:03<00:05,  5.49it/s] 41%|████▏     | 19/46 [00:03<00:04,  5.55it/s] 43%|████▎     | 20/46 [00:03<00:04,  5.59it/s] 46%|████▌     | 21/46 [00:04<00:04,  5.62it/s] 48%|████▊     | 22/46 [00:04<00:04,  5.65it/s] 50%|█████     | 23/46 [00:04<00:04,  5.66it/s] 52%|█████▏    | 24/46 [00:04<00:03,  5.66it/s] 54%|█████▍    | 25/46 [00:04<00:03,  5.67it/s] 57%|█████▋    | 26/46 [00:05<00:03,  5.68it/s] 59%|█████▊    | 27/46 [00:05<00:03,  5.65it/s] 61%|██████    | 28/46 [00:05<00:03,  5.53it/s] 63%|██████▎   | 29/46 [00:05<00:03,  4.81it/s] 65%|██████▌   | 30/46 [00:05<00:03,  4.91it/s] 67%|██████▋   | 31/46 [00:06<00:03,  4.53it/s] 70%|██████▉   | 32/46 [00:06<00:02,  4.79it/s] 72%|███████▏  | 33/46 [00:06<00:02,  4.48it/s] 74%|███████▍  | 34/46 [00:06<00:02,  4.77it/s] 76%|███████▌  | 35/46 [00:06<00:02,  5.01it/s] 78%|███████▊  | 36/46 [00:07<00:01,  5.19it/s] 80%|████████  | 37/46 [00:07<00:01,  5.26it/s] 83%|████████▎ | 38/46 [00:07<00:01,  5.38it/s] 85%|████████▍ | 39/46 [00:07<00:01,  5.47it/s] 87%|████████▋ | 40/46 [00:07<00:01,  5.53it/s] 89%|████████▉ | 41/46 [00:07<00:00,  5.58it/s] 91%|█████████▏| 42/46 [00:08<00:00,  5.61it/s] 93%|█████████▎| 43/46 [00:08<00:00,  5.64it/s] 96%|█████████▌| 44/46 [00:08<00:00,  5.66it/s] 98%|█████████▊| 45/46 [00:08<00:00,  5.67it/s]100%|██████████| 46/46 [00:08<00:00,  5.31it/s]
+Grouping_Accuracy (GA): 1.0000, FGA: 0.9677,
+Grouping Accuracy calculation done. [Time taken: 11.856]
+Parsing_Accuracy (PA): 0.9994
+Parsing Accuracy calculation done. [Time taken: 0.533]
+  0%|          | 0/47 [00:00<?, ?it/s]  2%|▏         | 1/47 [00:00<00:08,  5.75it/s] 32%|███▏      | 15/47 [00:00<00:00, 59.92it/s] 70%|███████   | 33/47 [00:00<00:00, 98.38it/s]100%|██████████| 47/47 [00:00<00:00, 112.82it/s]
+PTA: 0.9362, RTA: 0.9565 FTA: 0.9462
+Identify : 47, Groundtruth : 46
+Template-level accuracy calculation done. [Time taken: 2.183]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 13909,
+      "completion_tokens": 983
+    }
+  },
+  "Hadoop": {
+    "queries": 240,
+    "post_process_calls": 240,
+    "add_calls": 240,
+    "add_insert=True": 240,
+    "add_with_relevant": 212,
+    "llm": {
+      "calls": 238,
+      "prompt_tokens": 101734,
+      "completion_tokens": 6323,
+      "retries": 1
+    }
+  },
+  "BGL": {
+    "queries": 333,
+    "post_process_calls": 334,
+    "add_calls": 333,
+    "add_insert=True": 333,
+    "add_with_relevant": 329,
+    "llm": {
+      "calls": 325,
+      "prompt_tokens": 114893,
+      "completion_tokens": 9171,
+      "retries": 2
+    }
+  },
+  "Linux": {
+    "queries": 360,
+    "post_process_calls": 360,
+    "add_calls": 360,
+    "add_insert=True": 360,
+    "add_with_relevant": 358,
+    "llm": {
+      "calls": 353,
+      "prompt_tokens": 116152,
+      "completion_tokens": 8291
+    }
+  },
+  "Mac": {
+    "queries": 681,
+    "post_process_calls": 683,
+    "add_calls": 681,
+    "add_insert=True": 681,
+    "add_with_relevant": 675,
+    "llm": {
+      "cache_hits": 117,
+      "calls": 552,
+      "prompt_tokens": 227346,
+      "completion_tokens": 20347,
+      "retries": 19
+    }
+  },
+  "Apache": {
+    "queries": 29,
+    "post_process_calls": 29,
+    "add_calls": 29,
+    "add_insert=True": 29,
+    "add_with_relevant": 16,
+    "llm": {
+      "calls": 29,
+      "prompt_tokens": 10107,
+      "completion_tokens": 705,
+      "retries": 5
+    }
+  },
+  "HPC": {
+    "queries": 75,
+    "post_process_calls": 75,
+    "add_calls": 75,
+    "add_insert=True": 75,
+    "add_with_relevant": 74,
+    "llm": {
+      "calls": 64,
+      "prompt_tokens": 21072,
+      "completion_tokens": 1520,
+      "retries": 14
+    }
+  },
+  "HealthApp": {
+    "queries": 160,
+    "post_process_calls": 160,
+    "add_calls": 160,
+    "add_insert=True": 160,
+    "add_with_relevant": 102,
+    "llm": {
+      "retries": 32,
+      "calls": 122,
+      "prompt_tokens": 42196,
+      "completion_tokens": 2972
+    }
+  },
+  "OpenStack": {
+    "queries": 48,
+    "post_process_calls": 48,
+    "add_calls": 48,
+    "add_insert=True": 48,
+    "add_with_relevant": 47,
+    "llm": {
+      "calls": 48,
+      "prompt_tokens": 22380,
+      "completion_tokens": 1284,
+      "retries": 9
+    }
+  },
+  "Proxifier": {
+    "queries": 11,
+    "post_process_calls": 11,
+    "add_calls": 11,
+    "add_insert=True": 11,
+    "add_with_relevant": 10,
+    "llm": {
+      "calls": 11,
+      "prompt_tokens": 4761,
+      "completion_tokens": 338,
+      "retries": 4
+    }
+  },
+  "Zookeeper": {
+    "queries": 89,
+    "post_process_calls": 90,
+    "add_calls": 89,
+    "add_insert=True": 89,
+    "add_with_relevant": 31,
+    "llm": {
+      "calls": 86,
+      "prompt_tokens": 29748,
+      "completion_tokens": 1918,
+      "retries": 19
+    }
+  },
+  "HDFS": {
+    "queries": 47,
+    "post_process_calls": 47,
+    "add_calls": 47,
+    "add_insert=True": 47,
+    "add_with_relevant": 42,
+    "llm": {
+      "calls": 47,
+      "prompt_tokens": 20482,
+      "completion_tokens": 1506,
+      "retries": 18
+    }
+  }
+}
+  Dataset  parse_time  identified_templates  ground_templates    GA    PA   FGA   PTA   RTA   FTA
+  OpenSSH        -1.0                    35                38 0.748 1.000 0.877 0.943 0.868 0.904
+   Hadoop        -1.0                   240               236 0.915 0.897 0.954 0.842 0.856 0.849
+      BGL        -1.0                   333               320 0.920 0.978 0.922 0.802 0.834 0.818
+    Linux        -1.0                   360               338 0.410 0.181 0.914 0.756 0.805 0.779
+      Mac        -1.0                   681               626 0.881 0.699 0.883 0.620 0.674 0.646
+   Apache        -1.0                    29                29 1.000 0.999 1.000 0.897 0.897 0.897
+      HPC        -1.0                    75                74 0.873 0.998 0.980 0.920 0.932 0.926
+HealthApp        -1.0                   160               156 1.000 0.619 0.981 0.838 0.859 0.848
+OpenStack        -1.0                    48                48 1.000 1.000 1.000 0.958 0.958 0.958
+Proxifier        -1.0                    11                11 1.000 1.000 1.000 1.000 1.000 1.000
+Zookeeper        -1.0                    89                89 0.998 0.833 0.966 0.910 0.910 0.910
+     HDFS        -1.0                    47                46 1.000 0.999 0.968 0.936 0.957 0.946

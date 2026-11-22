@@ -1,0 +1,1353 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/Spark/Spark_full.log
+===========================================
+Line-0/16075117: No match. Registered signal handlers for [TERM, HUP, INT]
+queried_new_template:  Registered signal handlers for [<*>]
+===========================================
+Query times:  1
+===========================================
+Line-1/16075117: No match. Changing view acls to: yarn,curi
+queried_new_template:  Changing view acls to: <*>
+===========================================
+Query times:  2
+===========================================
+Line-2/16075117: No match. Changing modify acls to: yarn,curi
+queried_new_template:  Changing modify acls to: <*>
+===========================================
+Query times:  3
+===========================================
+Line-3/16075117: No match. SecurityManager: authentication disabled; ui acls disabled; users with view permissions: Set(yarn, curi); users with modify permissions: Set(yarn, curi)
+queried_new_template:  SecurityManager: authentication disabled; ui acls disabled; users with view permissions: Set(<*>); users with modify permissions: Set(<*>)
+===========================================
+Query times:  4
+===========================================
+Line-7/16075117: No match. Slf4jLogger started
+queried_new_template:  Slf4jLogger started
+===========================================
+Query times:  5
+===========================================
+Line-8/16075117: No match. Starting remoting
+queried_new_template:  Starting remoting
+===========================================
+Query times:  6
+===========================================
+Line-9/16075117: No match. Remoting started; listening on addresses :[akka.tcp://sparkExecutorActorSystem@mesos-master-1:40424]
+queried_new_template:  Remoting started; listening on addresses :[<*>]
+===========================================
+Query times:  7
+===========================================
+Line-10/16075117: No match. Successfully started service 'sparkExecutorActorSystem' on port 40424.
+queried_new_template:  Successfully started service <*> on port <*>.
+===========================================
+Query times:  8
+===========================================
+Line-11/16075117: No match. Created local directory at /opt/hdfs/nodemanager/usercache/curi/appcache/application_1485248649253_0020/blockmgr-416b8a6f-4ed7-49bb-b2f3-71d51930d48d
+queried_new_template:  Created local directory at <*>
+===========================================
+Query times:  9
+===========================================
+Line-12/16075117: No match. MemoryStore started with capacity 14.2 GB
+queried_new_template:  MemoryStore started with capacity <*>
+===========================================
+Query times:  10
+===========================================
+Line-13/16075117: No match. Connecting to driver: spark://CoarseGrainedScheduler@10.10.34.23:47891
+queried_new_template:  Connecting to driver: spark://<*>
+===========================================
+Query times:  11
+===========================================
+Line-14/16075117: No match. Successfully registered with driver
+queried_new_template:  Successfully registered with driver
+===========================================
+Query times:  12
+===========================================
+Line-15/16075117: No match. Starting executor ID 6 on host mesos-master-1
+queried_new_template:  Starting executor ID <*> on host <*>
+===========================================
+Query times:  13
+===========================================
+Line-17/16075117: No match. Server created on 48869
+queried_new_template:  Server created on <*>
+===========================================
+Query times:  14
+===========================================
+Line-18/16075117: No match. Trying to register BlockManager
+queried_new_template:  Trying to register BlockManager
+===========================================
+Query times:  15
+===========================================
+Line-19/16075117: No match. Registered BlockManager
+queried_new_template:  Registered BlockManager
+===========================================
+Query times:  16
+===========================================
+Line-20/16075117: No match. Got assigned task 0
+queried_new_template:  Got assigned task <*>
+===========================================
+Query times:  17
+===========================================
+Line-22/16075117: No match. Running task 0.0 in stage 0.0 (TID 0)
+queried_new_template:  Running task <*> in stage <*> (TID <*>)
+===========================================
+Query times:  18
+===========================================
+Line-24/16075117: No match. Started reading broadcast variable 1
+queried_new_template:  Started reading broadcast variable <*>
+===========================================
+Query times:  19
+===========================================
+Line-25/16075117: No match. Block broadcast_1_piece0 stored as bytes in memory (estimated size 3.7 KB, free 3.7 KB)
+queried_new_template:  Block <*> stored as bytes in memory (estimated size <*>, free <*>)
+===========================================
+Query times:  20
+===========================================
+Line-26/16075117: No match. Reading broadcast variable 1 took 120 ms
+queried_new_template:  Reading broadcast variable <*> took <*> ms
+===========================================
+Query times:  21
+===========================================
+Line-27/16075117: No match. Block broadcast_1 stored as values in memory (estimated size 6.0 KB, free 9.7 KB)
+queried_new_template:  Block <*> stored as values in memory (estimated size <*>, free <*>)
+===========================================
+Query times:  22
+===========================================
+Line-28/16075117: No match. Input split: hdfs://10.10.34.11:9000/user/niuxy/com-amazon.ungraph.txt:0+6292942
+queried_new_template:  Input split: <*>
+===========================================
+Query times:  23
+===========================================
+Line-34/16075117: No match. mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+queried_new_template:  mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+===========================================
+Query times:  24
+===========================================
+Line-35/16075117: No match. mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+queried_new_template:  mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+===========================================
+Query times:  25
+===========================================
+Line-36/16075117: No match. mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+queried_new_template:  mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+===========================================
+Query times:  26
+===========================================
+Line-37/16075117: No match. mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+queried_new_template:  mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+===========================================
+Query times:  27
+===========================================
+Line-38/16075117: No match. mapred.job.id is deprecated. Instead, use mapreduce.job.id
+queried_new_template:  mapred.job.id is deprecated. Instead, use mapreduce.job.id
+===========================================
+Query times:  28
+===========================================
+Line-39/16075117: No match. Times: total = 4458, boot = 536, init = 83, finish = 3839
+queried_new_template:  Times: total = <*>, boot = <*>, init = <*>, finish = <*>
+===========================================
+Query times:  29
+===========================================
+Line-40/16075117: No match. Finished task 1.0 in stage 0.0 (TID 1). 14372091 bytes result sent to driver
+queried_new_template:  Finished task <*> in stage <*> (TID <*>). <*> bytes result sent to driver
+===========================================
+Query times:  30
+===========================================
+Line-43/16075117: No match. Driver commanded a shutdown
+queried_new_template:  Driver commanded a shutdown
+===========================================
+Query times:  31
+===========================================
+Line-44/16075117: No match. MemoryStore cleared
+queried_new_template:  MemoryStore cleared
+===========================================
+Query times:  32
+===========================================
+Line-45/16075117: No match. BlockManager stopped
+queried_new_template:  BlockManager stopped
+===========================================
+Query times:  33
+===========================================
+Line-46/16075117: No match. An unknown (mesos-slave-13:47891) driver disconnected.
+queried_new_template:  An unknown (<*>) driver disconnected.
+===========================================
+Query times:  34
+===========================================
+Line-47/16075117: No match. Driver 10.10.34.23:47891 disassociated! Shutting down.
+queried_new_template:  Driver <*> disassociated! Shutting down.
+===========================================
+Query times:  35
+===========================================
+Line-48/16075117: No match. Shutdown hook called
+queried_new_template:  Shutdown hook called
+===========================================
+Query times:  36
+===========================================
+Line-49/16075117: No match. Shutting down remote daemon.
+queried_new_template:  Shutting down remote daemon.
+===========================================
+Query times:  37
+===========================================
+Line-103/16075117: No match. ApplicationAttemptId: appattempt_1485248649253_0020_000002
+queried_new_template:  ApplicationAttemptId: <*>
+===========================================
+Query times:  38
+===========================================
+Line-107/16075117: No match. Starting the user application in a separate Thread
+queried_new_template:  Starting the user application in a separate Thread
+===========================================
+Query times:  39
+===========================================
+Line-108/16075117: No match. Waiting for spark context initialization
+queried_new_template:  Waiting for spark context initialization
+===========================================
+Query times:  40
+===========================================
+Line-110/16075117: No match. Running Spark version 1.6.0
+queried_new_template:  Running Spark version <*>
+===========================================
+Query times:  41
+===========================================
+Line-119/16075117: No match. Registering MapOutputTracker
+queried_new_template:  Registering MapOutputTracker
+===========================================
+Query times:  42
+===========================================
+Line-122/16075117: No match. Adding filter: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+queried_new_template:  Adding filter: <*>
+===========================================
+Query times:  43
+===========================================
+Line-123/16075117: No match. Started SelectChannelConnector@0.0.0.0:33134
+queried_new_template:  Started SelectChannelConnector@<*>
+===========================================
+Query times:  44
+===========================================
+Line-125/16075117: No match. Started SparkUI at http://10.10.34.23:33134
+queried_new_template:  Started SparkUI at <*>
+===========================================
+Query times:  45
+===========================================
+Line-129/16075117: No match. Registering block manager 10.10.34.23:48030 with 26.4 GB RAM, BlockManagerId(driver, 10.10.34.23, 48030)
+queried_new_template:  Registering block manager <*> with <*> RAM, BlockManagerId(<*>, <*>, <*>)
+===========================================
+Query times:  46
+===========================================
+Line-131/16075117: No match. ApplicationMaster registered as NettyRpcEndpointRef(spark://YarnAM@10.10.34.23:47891)
+queried_new_template:  ApplicationMaster registered as NettyRpcEndpointRef(<*>)
+===========================================
+Query times:  47
+===========================================
+Line-132/16075117: No match. Connecting to ResourceManager at mesos-master-1/10.10.34.11:8030
+queried_new_template:  Connecting to ResourceManager at <*>
+===========================================
+Query times:  48
+===========================================
+Line-133/16075117: No match. Registering the ApplicationMaster
+queried_new_template:  Registering the ApplicationMaster
+===========================================
+Query times:  49
+===========================================
+Line-134/16075117: No match. Will request 6 executor containers, each with 8 cores and 22528 MB memory including 2048 MB overhead
+queried_new_template:  Will request <*> executor containers, each with <*> cores and <*> MB memory including <*> MB overhead
+===========================================
+Query times:  50
+===========================================
+Line-135/16075117: No match. Container request (host: Any, capability: <memory:22528, vCores:8>)
+queried_new_template:  Container request (host: <*>, capability: <memory:<*>, vCores:<*>)
+===========================================
+Query times:  51
+===========================================
+Line-141/16075117: No match. Started progress reporter thread with (heartbeat : 3000, initial allocation : 200) intervals
+queried_new_template:  Started progress reporter thread with (heartbeat : <*>, initial allocation : <*>) intervals
+===========================================
+Query times:  52
+===========================================
+Line-142/16075117: No match. Received new token for : mesos-slave-19:35680
+queried_new_template:  Received new token for : <*>
+===========================================
+Query times:  53
+===========================================
+Line-146/16075117: No match. Launching container container_1485248649253_0020_02_000002 for on host mesos-slave-19
+queried_new_template:  Launching container <*> for on host <*>
+===========================================
+Query times:  54
+===========================================
+Line-147/16075117: No match. Launching ExecutorRunnable. driverUrl: spark://CoarseGrainedScheduler@10.10.34.23:47891, executorHostname: mesos-slave-19
+queried_new_template:  Launching ExecutorRunnable. driverUrl: <*>, executorHostname: <*>
+===========================================
+Query times:  55
+===========================================
+Line-149/16075117: No match. Starting Executor Container
+queried_new_template:  Starting Executor Container
+===========================================
+Query times:  56
+===========================================
+Line-158/16075117: No match. Received 4 containers from YARN, launching executors on 4 of them.
+queried_new_template:  Received <*> containers from YARN, launching executors on <*> of them.
+===========================================
+Query times:  57
+===========================================
+Line-159/16075117: No match. Setting up ContainerLaunchContext
+queried_new_template:  Setting up ContainerLaunchContext
+===========================================
+Query times:  58
+===========================================
+Line-163/16075117: No match. Preparing Local resources
+queried_new_template:  Preparing Local resources
+===========================================
+Query times:  59
+===========================================
+Line-167/16075117: No match. Prepared Local resources Map(__spark__.jar -> resource { scheme: "hdfs" host: "10.10.34.11" port: 9000 file: "/user/curi/.sparkStaging/application_1485248649253_0020/spark-assembly-1.6.0-hadoop2.2.0.jar" } size: 109525492 timestamp: 1489498812773 type: FILE visibility: PRIVATE, pyspark.zip -> resource { scheme: "hdfs" host: "10.10.34.11" port: 9000 file: "/user/curi/.sparkStaging/application_1485248649253_0020/pyspark.zip" } size: 355358 timestamp: 1489498812856 type: FILE visibility: PRIVATE, py4j-0.9-src.zip -> resource { scheme: "hdfs" host: "10.10.34.11" port: 9000 file: "/user/curi/.sparkStaging/application_1485248649253_0020/py4j-0.9-src.zip" } size: 44846 timestamp: 1489498812874 type: FILE visibility: PRIVATE)
+queried_new_template:  Prepared Local resources Map(<*> -> resource { scheme: <*> host: <*> port: <*> file: <*> } size: <*> timestamp: <*> type: <*> visibility: <*>, <*> -> resource { scheme: <*> host: <*> port: <*> file: <*> } size: <*> timestamp: <*> type: <*> visibility: <*>, <*> -> resource { scheme: <*> host: <*> port: <*> file: <*> } size: <*> timestamp: <*> type: <*> visibility: <*>)
+===========================================
+Query times:  60
+===========================================
+Line-171/16075117: No match. Opening proxy : mesos-slave-18:56143
+queried_new_template:  Opening proxy : <*>
+===========================================
+Query times:  61
+===========================================
+Line-192/16075117: No match. Registered executor NettyRpcEndpointRef(null) (mesos-slave-19:57937) with ID 1
+queried_new_template:  Registered executor NettyRpcEndpointRef(<*>) (<*>) with ID <*>
+===========================================
+Query times:  62
+===========================================
+Line-205/16075117: No match. SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+queried_new_template:  SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: <*>
+===========================================
+Query times:  63
+===========================================
+Line-206/16075117: No match. YarnClusterScheduler.postStartHook done
+queried_new_template:  YarnClusterScheduler.postStartHook done
+===========================================
+Query times:  64
+===========================================
+Line-211/16075117: No match. Added broadcast_0_piece0 in memory on 10.10.34.23:48030 (size: 21.4 KB, free: 26.4 GB)
+queried_new_template:  Added <*> in memory on <*> (size: <*>, free: <*>)
+===========================================
+Query times:  65
+===========================================
+Line-212/16075117: No match. Created broadcast 0 from textFile at NativeMethodAccessorImpl.java:-2
+queried_new_template:  Created broadcast <*> from textFile at NativeMethodAccessorImpl.java:<*>
+===========================================
+Query times:  66
+===========================================
+Line-213/16075117: No match. Total input paths to process : 1
+queried_new_template:  Total input paths to process : <*>
+===========================================
+Query times:  67
+===========================================
+Line-214/16075117: No match. Starting job: collect at pnmf4.py:225
+queried_new_template:  Starting job: <*> at <*>
+===========================================
+Query times:  68
+===========================================
+Line-215/16075117: No match. Got job 0 (collect at pnmf4.py:225) with 2 output partitions
+queried_new_template:  Got job <*> (collect at <*>) with <*> output partitions
+===========================================
+Query times:  69
+===========================================
+Line-216/16075117: No match. Final stage: ResultStage 0 (collect at pnmf4.py:225)
+queried_new_template:  Final stage: ResultStage <*> (collect at <*>)
+===========================================
+Query times:  70
+===========================================
+Line-217/16075117: No match. Missing parents: List()
+queried_new_template:  Missing parents: <*>
+===========================================
+Query times:  71
+===========================================
+Line-218/16075117: No match. Submitting ResultStage 0 (PythonRDD[2] at collect at pnmf4.py:225), which has no missing parents
+queried_new_template:  Submitting ResultStage <*> (<*> at collect at <*>), which has no missing parents
+===========================================
+Query times:  72
+===========================================
+Line-222/16075117: No match. Submitting 2 missing tasks from ResultStage 0 (PythonRDD[2] at collect at pnmf4.py:225)
+queried_new_template:  Submitting <*> missing tasks from ResultStage <*> (<*> at collect at <*>)
+===========================================
+Query times:  73
+===========================================
+Line-223/16075117: No match. Adding task set 0.0 with 2 tasks
+queried_new_template:  Adding task set <*> with <*> tasks
+===========================================
+Query times:  74
+===========================================
+Line-224/16075117: No match. Starting task 0.0 in stage 0.0 (TID 0, mesos-master-1, partition 0,NODE_LOCAL, 2159 bytes)
+queried_new_template:  Starting task <*> in stage <*> (TID <*>, <*>, partition <*>,<*>, <*> bytes)
+===========================================
+Query times:  75
+===========================================
+Line-228/16075117: No match. Finished task 1.0 in stage 0.0 (TID 1) in 5931 ms on mesos-master-1 (1/2)
+queried_new_template:  Finished task <*> in stage <*> (TID <*>) in <*> ms on <*> (<*>)
+===========================================
+Query times:  76
+===========================================
+Line-230/16075117: No match. ResultStage 0 (collect at pnmf4.py:225) finished in 6.049 s
+queried_new_template:  ResultStage <*> (collect at <*>) finished in <*> s
+===========================================
+Query times:  77
+===========================================
+Line-231/16075117: No match. Removed TaskSet 0.0, whose tasks have all completed, from pool
+queried_new_template:  Removed TaskSet <*>, whose tasks have all completed, from pool
+===========================================
+Query times:  78
+===========================================
+Line-232/16075117: No match. Job 0 finished: collect at pnmf4.py:225, took 6.458519 s
+queried_new_template:  Job <*> finished: collect at <*>, took <*> s
+===========================================
+Query times:  79
+===========================================
+Line-233/16075117: No match. Invoking stop() from shutdown hook
+queried_new_template:  Invoking stop() from shutdown hook
+===========================================
+Query times:  80
+===========================================
+Line-234/16075117: No match. stopped o.s.j.s.ServletContextHandler{/metrics/json,null}
+queried_new_template:  stopped o.s.j.s.ServletContextHandler{<*>,<*>}
+===========================================
+Query times:  81
+===========================================
+Line-259/16075117: No match. Stopped Spark web UI at http://10.10.34.23:33134
+queried_new_template:  Stopped Spark web UI at <*>
+===========================================
+Query times:  82
+===========================================
+Line-260/16075117: No match. Asking each executor to shut down
+queried_new_template:  Asking each executor to shut down
+===========================================
+Query times:  83
+===========================================
+Line-261/16075117: No match. MapOutputTrackerMasterEndpoint stopped!
+queried_new_template:  MapOutputTrackerMasterEndpoint stopped!
+===========================================
+Query times:  84
+===========================================
+Line-264/16075117: No match. BlockManagerMaster stopped
+queried_new_template:  BlockManagerMaster stopped
+===========================================
+Query times:  85
+===========================================
+Line-265/16075117: No match. OutputCommitCoordinator stopped!
+queried_new_template:  OutputCommitCoordinator stopped!
+===========================================
+Query times:  86
+===========================================
+Line-266/16075117: No match. Successfully stopped SparkContext
+queried_new_template:  Successfully stopped SparkContext
+===========================================
+Query times:  87
+===========================================
+Line-267/16075117: No match. Unregistering ApplicationMaster with SUCCEEDED
+queried_new_template:  Unregistering ApplicationMaster with <*>
+===========================================
+Query times:  88
+===========================================
+Line-269/16075117: No match. Remote daemon shut down; proceeding with flushing remote transports.
+queried_new_template:  Remote daemon shut down; proceeding with flushing remote transports.
+===========================================
+Query times:  89
+===========================================
+Line-270/16075117: No match. Waiting for application to be successfully unregistered.
+queried_new_template:  Waiting for application to be successfully unregistered.
+===========================================
+Query times:  90
+===========================================
+Line-271/16075117: No match. Remoting shut down.
+queried_new_template:  Remoting shut down.
+===========================================
+Query times:  91
+===========================================
+Line-272/16075117: No match. Deleting staging directory .sparkStaging/application_1485248649253_0020
+queried_new_template:  Deleting staging directory <*>
+===========================================
+Query times:  92
+===========================================
+Line-274/16075117: No match. Deleting directory /opt/hdfs/nodemanager/usercache/curi/appcache/application_1485248649253_0020/spark-d820458f-e3bb-471c-af2c-6395418161b0/pyspark-11c108f1-169b-4205-983c-752295e704c0
+queried_new_template:  Deleting directory <*>
+===========================================
+Query times:  93
+===========================================
+Line-1047/16075117: No match. Exception in connection from mesos-slave-20/10.10.34.30:33900
+queried_new_template:  Exception in connection from <*>
+===========================================
+Query times:  94
+===========================================
+Line-1048/16075117: No match. Still have 1 requests outstanding when connection from mesos-slave-20/10.10.34.30:33900 is closed
+queried_new_template:  Still have <*> requests outstanding when connection from <*> is closed
+===========================================
+Query times:  95
+===========================================
+Line-1049/16075117: No match. Failed while starting block fetches
+queried_new_template:  Failed while starting block fetches
+===========================================
+Query times:  96
+===========================================
+Line-1050/16075117: No match. Retrying fetch (1/3) for 1 outstanding blocks after 5000 ms
+queried_new_template:  Retrying fetch (<*>) for <*> outstanding blocks after <*> ms
+===========================================
+Query times:  97
+===========================================
+Line-1051/16075117: No match. Found inactive connection to mesos-slave-20/10.10.34.30:33900, creating a new one.
+queried_new_template:  Found inactive connection to <*>, creating a new one.
+===========================================
+Query times:  98
+===========================================
+Line-1052/16075117: No match. Exception while beginning fetch of 1 outstanding blocks (after 1 retries)
+queried_new_template:  Exception while beginning fetch of <*> outstanding blocks (after <*> retries)
+===========================================
+Query times:  99
+===========================================
+Line-1059/16075117: No match. Failed to fetch remote block broadcast_6_piece283 from BlockManagerId(4, mesos-slave-20, 33900) (failed attempt 1)
+queried_new_template:  Failed to fetch remote block <*> from BlockManagerId(<*>, <*>, <*>) (failed attempt <*>)
+===========================================
+Query times:  100
+===========================================
+Line-1937/16075117: No match. RECEIVED SIGNAL 15: SIGTERM
+queried_new_template:  RECEIVED SIGNAL <*>: <*>
+===========================================
+Query times:  101
+===========================================
+Line-3050/16075117: No match. Executor is trying to kill task 28.0 in stage 1.0 (TID 30)
+queried_new_template:  Executor is trying to kill task <*> in stage <*> (TID <*>)
+===========================================
+Query times:  102
+===========================================
+Line-3059/16075117: No match. Executor killed task 46.0 in stage 1.0 (TID 48)
+queried_new_template:  Executor killed task <*> in stage <*> (TID <*>)
+===========================================
+Query times:  103
+===========================================
+Line-7635/16075117: No match. Exception while beginning fetch of 1 outstanding blocks
+queried_new_template:  Exception while beginning fetch of <*> outstanding blocks
+===========================================
+Query times:  104
+===========================================
+Line-8018/16075117: No match. Incomplete task interrupted: Attempting to kill Python Worker
+queried_new_template:  Incomplete task interrupted: Attempting to kill Python Worker
+===========================================
+Query times:  105
+===========================================
+Line-8056/16075117: No match. Failed to send RPC 7566235838710499706 to mesos-slave-06/10.10.34.16:33023: java.nio.channels.ClosedChannelException
+queried_new_template:  Failed to send RPC <*> to <*>: <*>
+===========================================
+Query times:  106
+===========================================
+Line-8066/16075117: No match. Error sending message [message = GetLocations(broadcast_5_piece265)] in 1 attempts
+queried_new_template:  Error sending message [message = GetLocations(<*>)] in <*> attempts
+===========================================
+Query times:  107
+===========================================
+Line-11315/16075117: No match. org.apache.spark.SparkException: Exception while starting container container_1485248649253_0037_01_000002 on host mesos-slave-16
+queried_new_template:  org.apache.spark.SparkException: Exception while starting container <*> on host <*>
+===========================================
+Query times:  108
+===========================================
+Line-11352/16075117: No match. Completed container container_1485248649253_0037_01_000002 on host: mesos-slave-16 (state: COMPLETE, exit status: -100)
+queried_new_template:  Completed container <*> on host: <*> (state: <*>, exit status: <*>)
+===========================================
+Query times:  109
+===========================================
+Line-11353/16075117: No match. Container marked as failed: container_1485248649253_0037_01_000002 on host: mesos-slave-16. Exit status: -100. Diagnostics: Container expired since it was unused
+queried_new_template:  Container marked as failed: <*> on host: <*>. Exit status: <*>. Diagnostics: <*>
+===========================================
+Query times:  110
+===========================================
+Line-11355/16075117: No match. Asked to remove non-existent executor 1
+queried_new_template:  Asked to remove non-existent executor <*>
+===========================================
+Query times:  111
+===========================================
+Line-11374/16075117: No match. Removed broadcast_1_piece0 on 10.10.34.16:42124 in memory (size: 3.7 KB, free: 36.4 GB)
+queried_new_template:  Removed <*> on <*> in memory (size: <*>, free: <*>)
+===========================================
+Query times:  112
+===========================================
+Line-11376/16075117: No match. Cleaned accumulator 2
+queried_new_template:  Cleaned accumulator <*>
+===========================================
+Query times:  113
+===========================================
+Line-13487/16075117: No match. Registering RDD 5 (reduceByKey at pnmf4.py:332)
+queried_new_template:  Registering RDD <*> (<*> at <*>)
+===========================================
+Query times:  114
+===========================================
+Line-13488/16075117: No match. Parents of final stage: List(ShuffleMapStage 1)
+queried_new_template:  Parents of final stage: List(ShuffleMapStage <*>)
+===========================================
+Query times:  115
+===========================================
+Line-13494/16075117: No match. Stage 1 contains a task of very large size (1181 KB). The maximum recommended task size is 100 KB.
+queried_new_template:  Stage <*> contains a task of very large size (<*> KB). The maximum recommended task size is <*> KB.
+===========================================
+Query times:  116
+===========================================
+Line-19334/16075117: No match. Lost task 25.0 in stage 1.0 (TID 27, mesos-slave-27): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+queried_new_template:  Lost task <*> in stage <*> (TID <*>, <*>): <*>: Traceback (most recent call last):
+===========================================
+Query times:  117
+===========================================
+Line-19361/16075117: No match. Disabling executor 6.
+queried_new_template:  Disabling executor <*>.
+===========================================
+Query times:  118
+===========================================
+Line-19362/16075117: No match. Executor lost: 6 (epoch 0)
+queried_new_template:  Executor lost: <*> (epoch <*>)
+===========================================
+Query times:  119
+===========================================
+Line-19363/16075117: No match. Trying to remove executor 6 from BlockManagerMaster.
+queried_new_template:  Trying to remove executor <*> from BlockManagerMaster.
+===========================================
+Query times:  120
+===========================================
+Line-19365/16075117: No match. Container killed by YARN for exceeding memory limits. 54.7 GB of 46.2 GB virtual memory used. Consider boosting spark.yarn.executor.memoryOverhead.
+queried_new_template:  Container killed by <*> for exceeding memory limits. <*> of <*> <*> memory used. Consider boosting <*>.
+===========================================
+Query times:  121
+===========================================
+Line-19367/16075117: No match. Lost executor 6 on mesos-slave-27: Container killed by YARN for exceeding memory limits. 54.7 GB of 46.2 GB virtual memory used. Consider boosting spark.yarn.executor.memoryOverhead.
+queried_new_template:  Lost executor <*> on <*>: Container killed by <*> for exceeding memory limits. <*> of <*> <*> memory used. Consider boosting <*>.
+===========================================
+Query times:  122
+===========================================
+Line-19368/16075117: No match. Removing block manager BlockManagerId(6, mesos-slave-27, 54380)
+queried_new_template:  Removing block manager BlockManagerId(<*>, <*>, <*>)
+===========================================
+Query times:  123
+===========================================
+Line-19369/16075117: No match. Removed 6 successfully in removeExecutor
+queried_new_template:  Removed <*> successfully in removeExecutor
+===========================================
+Query times:  124
+===========================================
+Line-19370/16075117: No match. Lost task 7.2 in stage 1.0 (TID 53, mesos-slave-27): ExecutorLostFailure (executor 6 exited caused by one of the running tasks) Reason: Container killed by YARN for exceeding memory limits. 54.7 GB of 46.2 GB virtual memory used. Consider boosting spark.yarn.executor.memoryOverhead.
+queried_new_template:  Lost task <*> in stage <*> (TID <*>, <*>): ExecutorLostFailure (executor <*> exited caused by one of the running tasks) Reason: Container killed by <*> for exceeding memory limits. <*> of <*> <*> memory used. Consider boosting <*>.
+===========================================
+Query times:  125
+===========================================
+Line-19372/16075117: No match. Task 25 in stage 1.0 failed 4 times; aborting job
+queried_new_template:  Task <*> in stage <*> failed <*> times; aborting job
+===========================================
+Query times:  126
+===========================================
+Line-19380/16075117: No match. Cancelling stage 1
+queried_new_template:  Cancelling stage <*>
+===========================================
+Query times:  127
+===========================================
+Line-19381/16075117: No match. Stage 1 was cancelled
+queried_new_template:  Stage <*> was cancelled
+===========================================
+Query times:  128
+===========================================
+Line-19382/16075117: No match. ShuffleMapStage 1 (reduceByKey at pnmf4.py:332) failed in 76.251 s
+queried_new_template:  ShuffleMapStage <*> (reduceByKey at <*>) failed in <*> s
+===========================================
+Query times:  129
+===========================================
+Line-19383/16075117: No match. Job 1 failed: count at pnmf4.py:333, took 76.277073 s
+queried_new_template:  Job <*> failed: count at <*>, took <*> s
+===========================================
+Query times:  130
+===========================================
+Line-19384/16075117: No match. Lost task 9.0 in stage 1.0 (TID 11, mesos-slave-13): TaskKilled (killed intentionally)
+queried_new_template:  Lost task <*> in stage <*> (TID <*>, <*>): TaskKilled (killed intentionally)
+===========================================
+Query times:  131
+===========================================
+Line-19387/16075117: No match. User application exited with status 1
+queried_new_template:  User application exited with status <*>
+===========================================
+Query times:  132
+===========================================
+Line-19388/16075117: No match. Final app status: FAILED, exitCode: 1, (reason: User application exited with status 1)
+queried_new_template:  Final app status: <*>, exitCode: <*>, (reason: User application exited with status <*>)
+===========================================
+Query times:  133
+===========================================
+Line-19418/16075117: No match. Error while invoking RpcHandler#receive() for one-way message.
+queried_new_template:  Error while invoking RpcHandler#receive() for one-way message.
+===========================================
+Query times:  134
+===========================================
+Line-22831/16075117: No match. Exception in task 2.0 in stage 1.0 (TID 4)
+queried_new_template:  Exception in task <*> in stage <*> (TID <*>)
+===========================================
+Query times:  135
+===========================================
+Line-49690/16075117: No match. Error sending result RpcResponse{requestId=8054183328166237564, body=NioManagedBuffer{buf=java.nio.HeapByteBuffer[pos=0 lim=274 cap=274]}} to mesos-slave-05/10.10.34.15:34469; closing connection
+queried_new_template:  Error sending result RpcResponse{requestId=<*>, body=NioManagedBuffer{buf=java.nio.HeapByteBuffer[pos=<*> lim=<*> cap=<*>]}} to <*>; closing connection
+===========================================
+Query times:  136
+===========================================
+Line-49704/16075117: No match. Message RemoteProcessDisconnected(mesos-slave-11:45333) dropped.
+queried_new_template:  Message RemoteProcessDisconnected(<*>) dropped.
+===========================================
+Query times:  137
+===========================================
+Line-72285/16075117: No match. Error sending message [message = Heartbeat(14,[Lscala.Tuple2;@12236bdc,BlockManagerId(14, mesos-master-1, 42483))] in 1 attempts
+queried_new_template:  Error sending message [message = Heartbeat(<*>,[Lscala.Tuple2;@<*>,BlockManagerId(<*>, <*>, <*>))] in <*> attempts
+===========================================
+Query times:  138
+===========================================
+Line-81427/16075117: No match. Submitting ResultStage 1 (PythonRDD[4] at count at pnmf4.py:353), which has no missing parents
+queried_new_template:  Submitting ResultStage <*> (<*> at <*>), which has no missing parents
+===========================================
+Query times:  139
+===========================================
+Line-81431/16075117: No match. Submitting 48 missing tasks from ResultStage 1 (PythonRDD[4] at count at pnmf4.py:353)
+queried_new_template:  Submitting <*> missing tasks from ResultStage <*> (<*> at <*>)
+===========================================
+Query times:  140
+===========================================
+Line-114287/16075117: No match. Removing RDD 456
+queried_new_template:  Removing RDD <*>
+===========================================
+Query times:  141
+===========================================
+Line-114383/16075117: No match. Partition rdd_2_3 not found, computing it
+queried_new_template:  Partition <*> not found, computing it
+===========================================
+Query times:  142
+===========================================
+Line-114452/16075117: No match. Found block rdd_2_9 locally
+queried_new_template:  Found block <*> locally
+===========================================
+Query times:  143
+===========================================
+Line-114619/16075117: No match. File Output Committer Algorithm version is 1
+queried_new_template:  File Output Committer Algorithm version is <*>
+===========================================
+Query times:  144
+===========================================
+Line-114627/16075117: No match. Saved output of task 'attempt_201706101524_0006_m_000001_120' to hdfs://10.10.34.11:9000/pjhe/test/1/_temporary/0/task_201706101524_0006_m_000001
+queried_new_template:  Saved output of task <*> to <*>
+===========================================
+Query times:  145
+===========================================
+Line-114630/16075117: No match. attempt_201706101524_0006_m_000009_128: Committed
+queried_new_template:  <*>: Committed
+===========================================
+Query times:  146
+===========================================
+Line-125414/16075117: No match. Waiting for Spark driver to be reachable.
+queried_new_template:  Waiting for Spark driver to be reachable.
+===========================================
+Query times:  147
+===========================================
+Line-125415/16075117: No match. Driver now available: 10.10.34.11:35910
+queried_new_template:  Driver now available: <*>
+===========================================
+Query times:  148
+===========================================
+Line-125416/16075117: No match. Add WebUI Filter. AddWebUIFilter(org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter,Map(PROXY_HOSTS -> mesos-master-1, PROXY_URI_BASES -> http://mesos-master-1:8088/proxy/application_1485248649253_0166),/proxy/application_1485248649253_0166)
+queried_new_template:  Add WebUI Filter. AddWebUIFilter(<*>,<*>,<*>)
+===========================================
+Query times:  149
+===========================================
+Line-125579/16075117: No match. Driver terminated or disconnected! Shutting down. mesos-master-1:35910
+queried_new_template:  Driver terminated or disconnected! Shutting down. <*>
+===========================================
+Query times:  150
+===========================================
+Line-156835/16075117: No match. Updating epoch to 1 and clearing cache
+queried_new_template:  Updating epoch to <*> and clearing cache
+===========================================
+Query times:  151
+===========================================
+Line-156840/16075117: No match. Don't have map outputs for shuffle 0, fetching them
+queried_new_template:  Don't have map outputs for shuffle <*>, fetching them
+===========================================
+Query times:  152
+===========================================
+Line-156842/16075117: No match. Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@10.10.34.11:43537)
+queried_new_template:  Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@<*>)
+===========================================
+Query times:  153
+===========================================
+Line-156843/16075117: No match. Got the output locations
+queried_new_template:  Got the output locations
+===========================================
+Query times:  154
+===========================================
+Line-156844/16075117: No match. Getting 2 non-empty blocks out of 2 blocks
+queried_new_template:  Getting <*> non-empty blocks out of <*> blocks
+===========================================
+Query times:  155
+===========================================
+Line-156846/16075117: No match. Started 0 remote fetches in 7 ms
+queried_new_template:  Started <*> remote fetches in <*> ms
+===========================================
+Query times:  156
+===========================================
+Line-162624/16075117: No match. Exception while deleting local spark dir: /opt/hdfs/nodemanager/usercache/curi/appcache/application_1448006111297_0137/blockmgr-6b9f7dbf-6753-44ec-aef0-44a90e30f5bf
+queried_new_template:  Exception while deleting local spark dir: <*>
+===========================================
+Query times:  157
+===========================================
+Line-189414/16075117: No match. ShuffleMapStage 0 (reduceByKey at IPLoM.py:121) finished in 33.787 s
+queried_new_template:  ShuffleMapStage <*> (reduceByKey at <*>) finished in <*> s
+===========================================
+Query times:  158
+===========================================
+Line-189416/16075117: No match. looking for newly runnable stages
+queried_new_template:  looking for newly runnable stages
+===========================================
+Query times:  159
+===========================================
+Line-189417/16075117: No match. running: Set()
+queried_new_template:  running: <*>
+===========================================
+Query times:  160
+===========================================
+Line-189418/16075117: No match. waiting: Set(ResultStage 1)
+queried_new_template:  waiting: Set(ResultStage <*>)
+===========================================
+Query times:  161
+===========================================
+Line-189419/16075117: No match. failed: Set()
+queried_new_template:  failed: Set()
+===========================================
+Query times:  162
+===========================================
+Line-189441/16075117: No match. Asked to send map output locations for shuffle 0 to mesos-slave-19:44974
+queried_new_template:  Asked to send map output locations for shuffle <*> to <*>
+===========================================
+Query times:  163
+===========================================
+Line-189444/16075117: No match. Size of output statuses for shuffle 0 is 342 bytes
+queried_new_template:  Size of output statuses for shuffle <*> is <*> bytes
+===========================================
+Query times:  164
+===========================================
+Line-189609/16075117: No match. ShuffleMapStage 2 (aggregateByKey at IPLoM.py:140) finished in 32.076 s
+queried_new_template:  ShuffleMapStage <*> (<*> at <*>) finished in <*> s
+===========================================
+Query times:  165
+===========================================
+Line-203045/16075117: No match. Cleaned shuffle 8
+queried_new_template:  Cleaned shuffle <*>
+===========================================
+Query times:  166
+===========================================
+Line-203047/16075117: No match. Cleaned RDD 72
+queried_new_template:  Cleaned RDD <*>
+===========================================
+Query times:  167
+===========================================
+Line-246725/16075117: No match. Connection to mesos-master-1/10.10.34.11:51096 has been quiet for 120000 ms while there are outstanding requests. Assuming connection is dead; please adjust spark.network.timeout if this is wrong.
+queried_new_template:  Connection to <*> has been quiet for <*> ms while there are outstanding requests. Assuming connection is dead; please adjust spark.network.timeout if this is wrong.
+===========================================
+Query times:  168
+===========================================
+Line-246764/16075117: No match. Error sending message [message = RetrieveSparkProps] in 1 attempts
+queried_new_template:  Error sending message [message = <*>] in <*> attempts
+===========================================
+Query times:  169
+===========================================
+Line-288175/16075117: No match. Ignoring response for RPC 6373440704166081624 from mesos-master-1/10.10.34.11:51096 (81 bytes) since it is not outstanding
+queried_new_template:  Ignoring response for RPC <*> from <*> (<*> bytes) since it is not outstanding
+===========================================
+Query times:  170
+===========================================
+Line-1006618/16075117: No match. Exception in createBlockOutputStream
+queried_new_template:  Exception in createBlockOutputStream
+===========================================
+Query times:  171
+===========================================
+Line-1006619/16075117: No match. Abandoning BP-108841162-10.10.34.11-1440074360971:blk_1076204381_2463557
+queried_new_template:  Abandoning <*>
+===========================================
+Query times:  172
+===========================================
+Line-1006620/16075117: No match. Excluding datanode DatanodeInfoWithStorage[10.10.34.15:50010,DS-8de4ae37-fac2-404a-a8e3-dcecd440f907,DISK]
+queried_new_template:  Excluding datanode DatanodeInfoWithStorage[<*>]
+===========================================
+Query times:  173
+===========================================
+Line-2042082/16075117: No match. Using REPL class URI: http://10.10.18.32:65475
+queried_new_template:  Using REPL class URI: <*>
+===========================================
+Query times:  174
+===========================================
+Line-2042086/16075117: No match. ensureFreeSpace(1097) called with curMem=0, maxMem=556038881
+queried_new_template:  ensureFreeSpace(<*>) called with curMem=<*>, maxMem=<*>
+===========================================
+Query times:  175
+===========================================
+Line-2076512/16075117: No match. Lost an executor 7 (already removed): Pending loss reason.
+queried_new_template:  Lost an executor <*> (already removed): Pending loss reason.
+===========================================
+Query times:  176
+===========================================
+Line-2083227/16075117: No match. SparkListenerBus has already stopped! Dropping event SparkListenerBlockUpdated(BlockUpdatedInfo(BlockManagerId(21, mesos-slave-13, 57719),broadcast_5_piece323,StorageLevel(false, true, false, false, 1),4194304,0,0))
+queried_new_template:  SparkListenerBus has already stopped! Dropping event SparkListenerBlockUpdated(BlockUpdatedInfo(BlockManagerId(<*>),<*>,StorageLevel(<*>),<*>))
+===========================================
+Query times:  177
+===========================================
+Line-2097717/16075117: No match. Error sending result ChunkFetchSuccess{streamChunkId=StreamChunkId{streamId=1003843761537, chunkIndex=0}, buffer=FileSegmentManagedBuffer{file=/opt/hdfs/nodemanager/usercache/curi/appcache/application_1485248649253_0076/blockmgr-dc037334-5e92-45ae-b7b7-642e0abd235d/0c/shuffle_0_0_0.data, offset=0, length=2045089323}} to /10.10.34.27:58087; closing connection
+queried_new_template:  Error sending result ChunkFetchSuccess{streamChunkId=StreamChunkId{streamId=<*>, chunkIndex=<*>}, buffer=FileSegmentManagedBuffer{file=<*>, offset=<*>, length=<*>}} to <*>; closing connection
+===========================================
+Query times:  178
+===========================================
+Line-2097720/16075117: No match. Uncaught exception in thread Thread[Executor task launch worker-1,5,main]
+queried_new_template:  Uncaught exception in thread Thread[<*>]
+===========================================
+Query times:  179
+===========================================
+Line-2098874/16075117: No match. [Container in shutdown] Uncaught exception in thread Thread[Executor task launch worker-2,5,main]
+queried_new_template:  [Container in shutdown] Uncaught exception in thread Thread[Executor task launch <*>,<*>]
+===========================================
+Query times:  180
+===========================================
+Line-2098879/16075117: No match. Python worker exited unexpectedly (crashed)
+queried_new_template:  Python worker exited unexpectedly (crashed)
+===========================================
+Query times:  181
+===========================================
+Line-2098880/16075117: No match. This may have been caused by a prior exception:
+queried_new_template:  This may have been caused by a prior exception:
+===========================================
+Query times:  182
+===========================================
+Line-2098883/16075117: No match. Told to re-register on heartbeat
+queried_new_template:  Told to re-register on heartbeat
+===========================================
+Query times:  183
+===========================================
+Line-2098884/16075117: No match. BlockManager re-registering with master
+queried_new_template:  BlockManager re-registering with master
+===========================================
+Query times:  184
+===========================================
+Line-2098887/16075117: No match. Reporting 1066 blocks to the master.
+queried_new_template:  Reporting <*> blocks to the master.
+===========================================
+Query times:  185
+===========================================
+Line-2100078/16075117: No match. Missing an output location for shuffle 0
+queried_new_template:  Missing an output location for shuffle <*>
+===========================================
+Query times:  186
+===========================================
+Line-2101182/16075117: No match. Error occurred while fetching local blocks
+queried_new_template:  Error occurred while fetching local blocks
+===========================================
+Query times:  187
+===========================================
+Line-2101190/16075117: No match. Got told to re-register updating block broadcast_16_piece0
+queried_new_template:  Got told to re-register updating block <*>
+===========================================
+Query times:  188
+===========================================
+Line-2105835/16075117: No match. Failed to get block(s) from mesos-master-1:45950
+queried_new_template:  Failed to get block(s) from <*>
+===========================================
+Query times:  189
+===========================================
+Line-2110241/16075117: No match. Lost task 1.0 in stage 5.0 (TID 9, mesos-slave-08): java.lang.OutOfMemoryError: Requested array size exceeds VM limit
+queried_new_template:  Lost task <*> in stage <*> (TID <*>, <*>): <*>
+===========================================
+Query times:  190
+===========================================
+Line-2110243/16075117: No match. Marking ResultStage 5 (collect at pnmf4.py:377) as failed due to a fetch failure from ShuffleMapStage 4 (reduceByKey at pnmf4.py:371)
+queried_new_template:  Marking ResultStage <*> (<*> at <*>) as failed due to a fetch failure from ShuffleMapStage <*> (<*> at <*>)
+===========================================
+Query times:  191
+===========================================
+Line-2110244/16075117: No match. ResultStage 5 (collect at pnmf4.py:377) failed in 1052.368 s
+queried_new_template:  ResultStage <*> (<*> at <*>) failed in <*> s
+===========================================
+Query times:  192
+===========================================
+Line-2110245/16075117: No match. Resubmitting ShuffleMapStage 4 (reduceByKey at pnmf4.py:371) and ResultStage 5 (collect at pnmf4.py:377) due to fetch failure
+queried_new_template:  Resubmitting ShuffleMapStage <*> (reduceByKey at <*>) and ResultStage <*> (collect at <*>) due to fetch failure
+===========================================
+Query times:  193
+===========================================
+Line-2110250/16075117: No match. Resubmitting failed stages
+queried_new_template:  Resubmitting failed stages
+===========================================
+Query times:  194
+===========================================
+Line-2110362/16075117: No match. Lost executor 1 on mesos-slave-08: Container marked as failed: container_1485248649253_0076_02_000002 on host: mesos-slave-08. Exit status: 143. Diagnostics: Container killed on request. Exit code is 143
+queried_new_template:  Lost executor <*> on <*>: Container marked as failed: <*> on host: <*>. Exit status: <*>. Diagnostics: <*>. Exit code is <*>
+===========================================
+Query times:  195
+===========================================
+Line-2111441/16075117: No match. ShuffleMapStage 4 is now unavailable on executor 2 (0/2, false)
+queried_new_template:  ShuffleMapStage <*> is now unavailable on executor <*> (<*>, <*>)
+===========================================
+Query times:  196
+===========================================
+Line-2111470/16075117: No match. Resubmitting ShuffleMapStage 4 (reduceByKey at pnmf4.py:371) because some of its tasks had failed: 0
+queried_new_template:  Resubmitting ShuffleMapStage <*> (reduceByKey at <*>) because some of its tasks had failed: <*>
+===========================================
+Query times:  197
+===========================================
+Line-2113032/16075117: No match. Final app status: FAILED, exitCode: 11, (reason: Max number of executor failures (4) reached)
+queried_new_template:  Final app status: <*>, exitCode: <*>, (reason: Max number of executor failures (<*>) reached)
+===========================================
+Query times:  198
+===========================================
+Line-2778625/16075117: No match. Issue communicating with driver in heartbeater
+queried_new_template:  Issue communicating with driver in heartbeater
+===========================================
+Query times:  199
+===========================================
+Line-2778741/16075117: No match. Ignored failure: java.io.IOException: Connection from mesos-master-1/10.10.34.11:34641 closed
+queried_new_template:  Ignored failure: java.io.IOException: Connection from <*> closed
+===========================================
+Query times:  200
+===========================================
+Line-2779100/16075117: No match. Uncaught exception:
+queried_new_template:  Uncaught exception:
+===========================================
+Query times:  201
+===========================================
+Line-2779101/16075117: No match. Final app status: FAILED, exitCode: 10, (reason: Uncaught exception: org.apache.spark.rpc.RpcTimeoutException: Cannot receive any reply in 120 seconds. This timeout is controlled by spark.rpc.askTimeout)
+queried_new_template:  Final app status: <*>, exitCode: <*>, (reason: Uncaught exception: <*>: Cannot receive any reply in <*> seconds. This timeout is controlled by <*>)
+===========================================
+Query times:  202
+===========================================
+Line-3167107/16075117: No match. error=2, No such file or directory
+queried_new_template:  error=<*>, No such file or directory
+===========================================
+Query times:  203
+Finished processing line:  3215023
+===========================================
+Line-3248088/16075117: No match. Retrying connect to server: mesos-master-1/10.10.34.11:8030. Already tried 0 time(s); maxRetries=45
+queried_new_template:  Retrying connect to server: <*>. Already tried <*> time(s); maxRetries=<*>
+===========================================
+Query times:  204
+===========================================
+Line-3252847/16075117: No match. Attempted to get executor loss reason for executor id 8 at RPC address mesos-master-1:58336, but got no response. Marking as slave lost.
+queried_new_template:  Attempted to get executor loss reason for executor id <*> at RPC address <*>, but got no response. Marking as slave lost.
+===========================================
+Query times:  205
+===========================================
+Line-3252848/16075117: No match. Lost executor 8 on mesos-master-1: Slave lost
+queried_new_template:  Lost executor <*> on <*>: <*>
+===========================================
+Query times:  206
+===========================================
+Line-3274813/16075117: No match. Interrupted while trying for connection
+queried_new_template:  Interrupted while trying for connection
+===========================================
+Query times:  207
+===========================================
+Line-3274814/16075117: No match. Reporter thread fails 1 time(s) in a row.
+queried_new_template:  Reporter thread fails <*> time(s) in a row.
+===========================================
+Query times:  208
+===========================================
+Line-3274815/16075117: No match. java.io.InterruptedIOException: Interrupted while waiting for IO on channel java.nio.channels.SocketChannel[connection-pending remote=mesos-master-1/10.10.34.11:8030]. 20000 millis timeout left.; Host Details : local host is: "mesos-slave-08/10.10.34.18"; destination host is: "mesos-master-1":8030;
+queried_new_template:  java.io.InterruptedIOException: Interrupted while waiting for IO on channel <*>. <*> millis timeout left.; Host Details : local host is: <*>; destination host is: <*>;
+===========================================
+Query times:  209
+===========================================
+Line-3563283/16075117: No match. Removing executor 8 with no recent heartbeats: 167979 ms exceeds timeout 120000 ms
+queried_new_template:  Removing executor <*> with no recent heartbeats: <*> ms exceeds timeout <*> ms
+===========================================
+Query times:  210
+===========================================
+Line-3563295/16075117: No match. Requesting to kill executor(s) 8
+queried_new_template:  Requesting to kill executor(s) <*>
+===========================================
+Query times:  211
+===========================================
+Line-3563298/16075117: No match. Driver requested to kill executor(s) 8.
+queried_new_template:  Driver requested to kill executor(s) <*>.
+===========================================
+Query times:  212
+===========================================
+Line-3728448/16075117: No match. Host added was in lost list earlier: mesos-slave-10
+queried_new_template:  Host added was in lost list earlier: <*>
+===========================================
+Query times:  213
+===========================================
+Line-3729257/16075117: No match. Ignoring task-finished event for 3.0 in stage 3.0 because task 3 has already completed successfully
+queried_new_template:  Ignoring task-finished event for <*> in stage <*> because task <*> has already completed successfully
+===========================================
+Query times:  214
+===========================================
+Line-3730706/16075117: No match. Total size of serialized results of 4 tasks (4.1 GB) is bigger than spark.driver.maxResultSize (4.0 GB)
+queried_new_template:  Total size of serialized results of <*> tasks (<*>) is bigger than spark.driver.maxResultSize (<*>)
+===========================================
+Query times:  215
+===========================================
+Line-3824768/16075117: No match. Putting block broadcast_6 failed
+queried_new_template:  Putting block <*> failed
+===========================================
+Query times:  216
+Finished processing line:  6430046
+===========================================
+Line-6603080/16075117: No match. Error cleaning broadcast 8
+queried_new_template:  Error cleaning broadcast <*>
+===========================================
+Query times:  217
+===========================================
+Line-6603081/16075117: No match. Failed to remove broadcast 8 with removeFromMaster = true - Cannot receive any reply in 120 seconds. This timeout is controlled by spark.rpc.askTimeout
+queried_new_template:  Failed to remove broadcast <*> with removeFromMaster = <*> - Cannot receive any reply in <*> seconds. This timeout is controlled by spark.rpc.askTimeout
+===========================================
+Query times:  218
+===========================================
+Line-6615550/16075117: No match. Failed to connect to driver at 10.10.34.11:49939, retrying ...
+queried_new_template:  Failed to connect to driver at <*>, retrying ...
+===========================================
+Query times:  219
+===========================================
+Line-6616533/16075117: No match. Final app status: FAILED, exitCode: 10, (reason: Uncaught exception: org.apache.spark.SparkException: Failed to connect to driver!)
+queried_new_template:  Final app status: <*>, exitCode: <*>, (reason: Uncaught exception: <*>)
+===========================================
+Query times:  220
+Finished processing line:  9645069
+===========================================
+Line-11863830/16075117: No match. 'float' and 'NoneType'
+queried_new_template:  '<*>' and '<*>'
+===========================================
+Query times:  221
+Finished processing line:  12860092
+===========================================
+Line-13263857/16075117: No match. Finished task 2.0 in stage 3.0 (TID 12). Result is larger than maxResultSize (1044.8 MB > 1024.0 MB), dropping it.
+queried_new_template:  Finished task <*> in stage <*> (TID <*>). Result is larger than maxResultSize (<*> > <*>), dropping it.
+===========================================
+Query times:  222
+===========================================
+Line-14209071/16075117: No match. Another thread is loading rdd_27_39, waiting for it to finish...
+queried_new_template:  Another thread is loading <*>, waiting for it to finish...
+===========================================
+Query times:  223
+===========================================
+Line-14209126/16075117: No match. Finished waiting for rdd_27_39
+queried_new_template:  Finished waiting for <*>
+===========================================
+Query times:  224
+===========================================
+Line-14209319/16075117: No match. Error while invoking RpcHandler#receive() on RPC id 8192611242310115905
+queried_new_template:  Error while invoking RpcHandler#receive() on RPC id <*>
+===========================================
+Query times:  225
+===========================================
+Line-14220753/16075117: No match. waiting: Set(ShuffleMapStage 2, ResultStage 3)
+queried_new_template:  waiting: Set(ShuffleMapStage <*>, ResultStage <*>)
+===========================================
+Query times:  226
+===========================================
+Line-14224195/16075117: No match. Resubmitted ShuffleMapTask(11, 1), so marking it as still running
+queried_new_template:  Resubmitted <*>, so marking it as still running
+===========================================
+Query times:  227
+===========================================
+Line-14227693/16075117: No match. Failed to remove broadcast 20 with removeFromMaster = true - Connection reset by peer
+queried_new_template:  Failed to remove broadcast <*> with removeFromMaster = <*> - <*>
+===========================================
+Query times:  228
+===========================================
+Line-14232666/16075117: No match. java.io.IOException: Broken pipe
+queried_new_template:  java.io.IOException: Broken pipe
+===========================================
+Query times:  229
+===========================================
+Line-14835911/16075117: No match. Ignored failure: java.io.IOException: Failed to send RPC 8212686680769530402 to mesos-slave-05/10.10.34.15:59498: java.nio.channels.ClosedChannelException
+queried_new_template:  Ignored failure: java.io.IOException: Failed to send RPC <*> to <*>: java.nio.channels.ClosedChannelException
+===========================================
+Query times:  230
+===========================================
+Line-14935680/16075117: No match. Task 1662 failed because while it was being computed, its executorexited for a reason unrelated to the task. Not counting this failure towards the maximum number of failures for the task.
+queried_new_template:  Task <*> failed because while it was being computed, its executorexited for a reason unrelated to the task. Not counting this failure towards the maximum number of failures for the task.
+===========================================
+Query times:  231
+Finished processing line:  16075115
+Total query:  231
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:08:53.494644]
+
+=== Evaluation on Spark ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_deepseek-chat/Spark_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/236 [00:00<?, ?it/s]  0%|          | 1/236 [00:00<02:36,  1.50it/s]  1%|▏         | 3/236 [00:00<01:04,  3.61it/s]  2%|▏         | 4/236 [00:01<01:02,  3.69it/s]  2%|▏         | 5/236 [00:01<01:01,  3.76it/s]  3%|▎         | 6/236 [00:01<01:01,  3.75it/s]  3%|▎         | 7/236 [00:01<01:00,  3.80it/s]  3%|▎         | 8/236 [00:02<00:59,  3.81it/s]  4%|▍         | 9/236 [00:02<01:03,  3.59it/s]  4%|▍         | 10/236 [00:02<01:01,  3.66it/s]  5%|▍         | 11/236 [00:03<01:00,  3.72it/s]  5%|▌         | 12/236 [00:03<01:00,  3.70it/s]  6%|▌         | 13/236 [00:03<00:59,  3.74it/s]  6%|▌         | 14/236 [00:03<00:58,  3.77it/s]  6%|▋         | 15/236 [00:04<00:57,  3.81it/s]  7%|▋         | 16/236 [00:04<00:57,  3.84it/s]  7%|▋         | 17/236 [00:04<00:59,  3.67it/s]  8%|▊         | 18/236 [00:04<00:59,  3.64it/s]  8%|▊         | 19/236 [00:05<00:59,  3.64it/s]  8%|▊         | 20/236 [00:05<00:58,  3.71it/s]  9%|▉         | 21/236 [00:05<00:57,  3.75it/s]  9%|▉         | 22/236 [00:06<00:56,  3.80it/s] 10%|▉         | 23/236 [00:06<00:55,  3.82it/s] 10%|█         | 24/236 [00:06<00:55,  3.83it/s] 11%|█         | 25/236 [00:06<00:55,  3.83it/s] 11%|█         | 26/236 [00:07<00:55,  3.80it/s] 11%|█▏        | 27/236 [00:07<00:54,  3.82it/s] 12%|█▏        | 28/236 [00:07<00:54,  3.81it/s] 12%|█▏        | 29/236 [00:07<00:54,  3.82it/s] 13%|█▎        | 30/236 [00:08<00:53,  3.84it/s] 13%|█▎        | 31/236 [00:08<00:53,  3.86it/s] 14%|█▎        | 32/236 [00:08<00:52,  3.87it/s] 14%|█▍        | 33/236 [00:08<00:52,  3.86it/s] 14%|█▍        | 34/236 [00:09<00:52,  3.86it/s] 15%|█▍        | 35/236 [00:09<00:51,  3.87it/s] 15%|█▌        | 36/236 [00:09<00:52,  3.83it/s] 16%|█▌        | 37/236 [00:09<00:51,  3.85it/s] 16%|█▌        | 38/236 [00:10<00:51,  3.86it/s] 17%|█▋        | 39/236 [00:10<00:51,  3.85it/s] 17%|█▋        | 40/236 [00:10<00:50,  3.85it/s] 17%|█▋        | 41/236 [00:10<00:51,  3.81it/s] 18%|█▊        | 42/236 [00:11<00:50,  3.83it/s] 18%|█▊        | 43/236 [00:11<00:50,  3.82it/s] 19%|█▊        | 44/236 [00:11<00:50,  3.83it/s] 19%|█▉        | 45/236 [00:12<00:49,  3.84it/s] 19%|█▉        | 46/236 [00:12<00:49,  3.85it/s] 20%|█▉        | 47/236 [00:12<00:49,  3.85it/s] 20%|██        | 48/236 [00:12<00:48,  3.84it/s] 21%|██        | 49/236 [00:13<00:48,  3.85it/s] 21%|██        | 50/236 [00:13<00:48,  3.85it/s] 22%|██▏       | 52/236 [00:13<00:36,  5.00it/s] 22%|██▏       | 53/236 [00:13<00:39,  4.65it/s] 23%|██▎       | 54/236 [00:14<00:41,  4.42it/s] 23%|██▎       | 55/236 [00:14<00:42,  4.25it/s] 24%|██▎       | 56/236 [00:14<00:43,  4.12it/s] 24%|██▍       | 57/236 [00:14<00:44,  4.03it/s] 25%|██▍       | 58/236 [00:15<00:44,  3.98it/s] 25%|██▌       | 59/236 [00:15<00:44,  3.95it/s] 25%|██▌       | 60/236 [00:15<00:44,  3.94it/s] 26%|██▌       | 61/236 [00:15<00:44,  3.93it/s] 26%|██▋       | 62/236 [00:16<00:44,  3.92it/s] 27%|██▋       | 63/236 [00:16<00:44,  3.89it/s] 27%|██▋       | 64/236 [00:16<00:44,  3.89it/s] 28%|██▊       | 65/236 [00:16<00:43,  3.89it/s] 28%|██▊       | 66/236 [00:17<00:43,  3.90it/s] 28%|██▊       | 67/236 [00:17<00:43,  3.90it/s] 29%|██▉       | 68/236 [00:17<00:43,  3.88it/s] 29%|██▉       | 69/236 [00:17<00:43,  3.86it/s] 30%|██▉       | 70/236 [00:18<00:42,  3.87it/s] 30%|███       | 71/236 [00:18<00:42,  3.88it/s] 31%|███       | 72/236 [00:18<00:42,  3.89it/s] 31%|███       | 73/236 [00:18<00:41,  3.90it/s] 31%|███▏      | 74/236 [00:19<00:42,  3.81it/s] 32%|███▏      | 76/236 [00:19<00:32,  4.99it/s] 33%|███▎      | 77/236 [00:19<00:34,  4.64it/s] 33%|███▎      | 78/236 [00:20<00:39,  3.99it/s] 33%|███▎      | 79/236 [00:20<00:39,  3.97it/s] 34%|███▍      | 80/236 [00:20<00:39,  3.95it/s] 34%|███▍      | 81/236 [00:20<00:42,  3.68it/s] 35%|███▍      | 82/236 [00:21<00:41,  3.73it/s] 35%|███▌      | 83/236 [00:21<00:41,  3.72it/s] 36%|███▌      | 84/236 [00:21<00:44,  3.43it/s] 36%|███▌      | 85/236 [00:22<00:42,  3.56it/s] 36%|███▋      | 86/236 [00:22<00:41,  3.66it/s] 37%|███▋      | 87/236 [00:22<00:40,  3.70it/s] 37%|███▋      | 88/236 [00:22<00:39,  3.76it/s] 38%|███▊      | 89/236 [00:23<00:38,  3.80it/s] 38%|███▊      | 90/236 [00:23<00:38,  3.84it/s] 39%|███▊      | 91/236 [00:23<00:37,  3.86it/s] 39%|███▉      | 92/236 [00:23<00:37,  3.86it/s] 39%|███▉      | 93/236 [00:24<00:36,  3.87it/s] 40%|███▉      | 94/236 [00:24<00:36,  3.87it/s] 40%|████      | 95/236 [00:24<00:36,  3.81it/s] 41%|████      | 96/236 [00:24<00:36,  3.84it/s] 41%|████      | 97/236 [00:25<00:36,  3.84it/s] 42%|████▏     | 98/236 [00:25<00:35,  3.86it/s] 42%|████▏     | 99/236 [00:25<00:35,  3.87it/s] 42%|████▏     | 100/236 [00:25<00:35,  3.88it/s] 43%|████▎     | 101/236 [00:26<00:35,  3.81it/s] 43%|████▎     | 102/236 [00:26<00:34,  3.84it/s] 44%|████▎     | 103/236 [00:26<00:34,  3.86it/s] 44%|████▍     | 104/236 [00:27<00:34,  3.87it/s] 44%|████▍     | 105/236 [00:27<00:33,  3.88it/s] 45%|████▍     | 106/236 [00:27<00:33,  3.89it/s] 45%|████▌     | 107/236 [00:27<00:33,  3.90it/s] 46%|████▌     | 108/236 [00:28<00:33,  3.88it/s] 46%|████▌     | 109/236 [00:28<00:32,  3.89it/s] 47%|████▋     | 110/236 [00:28<00:32,  3.89it/s] 47%|████▋     | 111/236 [00:28<00:32,  3.87it/s] 47%|████▋     | 112/236 [00:29<00:32,  3.86it/s] 48%|████▊     | 113/236 [00:29<00:31,  3.85it/s] 48%|████▊     | 114/236 [00:29<00:31,  3.85it/s] 49%|████▊     | 115/236 [00:29<00:31,  3.87it/s] 49%|████▉     | 116/236 [00:30<00:31,  3.86it/s] 50%|████▉     | 117/236 [00:30<00:30,  3.85it/s] 50%|█████     | 118/236 [00:30<00:30,  3.87it/s] 50%|█████     | 119/236 [00:30<00:30,  3.81it/s] 51%|█████     | 120/236 [00:31<00:30,  3.84it/s] 51%|█████▏    | 121/236 [00:31<00:29,  3.86it/s] 52%|█████▏    | 122/236 [00:31<00:29,  3.86it/s] 52%|█████▏    | 123/236 [00:31<00:29,  3.88it/s] 53%|█████▎    | 124/236 [00:32<00:28,  3.88it/s] 53%|█████▎    | 125/236 [00:32<00:28,  3.89it/s] 53%|█████▎    | 126/236 [00:32<00:28,  3.90it/s] 54%|█████▍    | 127/236 [00:32<00:27,  3.90it/s] 54%|█████▍    | 128/236 [00:33<00:27,  3.88it/s] 55%|█████▍    | 129/236 [00:33<00:28,  3.79it/s] 55%|█████▌    | 130/236 [00:33<00:27,  3.82it/s] 56%|█████▌    | 131/236 [00:33<00:27,  3.82it/s] 56%|█████▌    | 132/236 [00:34<00:27,  3.83it/s] 56%|█████▋    | 133/236 [00:34<00:26,  3.85it/s] 57%|█████▋    | 134/236 [00:34<00:26,  3.87it/s] 57%|█████▋    | 135/236 [00:35<00:26,  3.79it/s] 58%|█████▊    | 136/236 [00:35<00:26,  3.82it/s] 58%|█████▊    | 137/236 [00:35<00:25,  3.85it/s] 58%|█████▊    | 138/236 [00:35<00:25,  3.81it/s] 59%|█████▉    | 139/236 [00:36<00:25,  3.84it/s] 59%|█████▉    | 140/236 [00:36<00:25,  3.84it/s] 60%|█████▉    | 141/236 [00:36<00:24,  3.86it/s] 60%|██████    | 142/236 [00:36<00:24,  3.86it/s] 61%|██████    | 143/236 [00:37<00:24,  3.80it/s] 61%|██████    | 144/236 [00:37<00:24,  3.76it/s] 61%|██████▏   | 145/236 [00:37<00:23,  3.80it/s] 62%|██████▏   | 146/236 [00:37<00:23,  3.83it/s] 62%|██████▏   | 147/236 [00:38<00:23,  3.85it/s] 63%|██████▎   | 148/236 [00:38<00:22,  3.85it/s] 63%|██████▎   | 149/236 [00:38<00:22,  3.86it/s] 64%|██████▎   | 150/236 [00:38<00:22,  3.86it/s] 64%|██████▍   | 151/236 [00:39<00:21,  3.87it/s] 64%|██████▍   | 152/236 [00:39<00:21,  3.84it/s] 65%|██████▍   | 153/236 [00:39<00:21,  3.86it/s] 65%|██████▌   | 154/236 [00:39<00:21,  3.87it/s] 66%|██████▌   | 155/236 [00:40<00:20,  3.88it/s] 66%|██████▌   | 156/236 [00:40<00:20,  3.87it/s] 67%|██████▋   | 157/236 [00:40<00:20,  3.87it/s] 67%|██████▋   | 158/236 [00:41<00:20,  3.89it/s] 67%|██████▋   | 159/236 [00:41<00:19,  3.89it/s] 68%|██████▊   | 160/236 [00:41<00:19,  3.88it/s] 68%|██████▊   | 161/236 [00:41<00:19,  3.88it/s] 69%|██████▊   | 162/236 [00:42<00:19,  3.87it/s] 69%|██████▉   | 163/236 [00:42<00:18,  3.86it/s] 69%|██████▉   | 164/236 [00:42<00:18,  3.88it/s] 70%|██████▉   | 165/236 [00:42<00:18,  3.88it/s] 70%|███████   | 166/236 [00:43<00:18,  3.88it/s] 71%|███████   | 167/236 [00:43<00:17,  3.89it/s] 71%|███████   | 168/236 [00:43<00:19,  3.51it/s] 72%|███████▏  | 169/236 [00:43<00:18,  3.54it/s] 72%|███████▏  | 170/236 [00:44<00:18,  3.63it/s] 72%|███████▏  | 171/236 [00:44<00:17,  3.68it/s] 73%|███████▎  | 172/236 [00:44<00:17,  3.57it/s] 73%|███████▎  | 173/236 [00:45<00:17,  3.64it/s] 74%|███████▎  | 174/236 [00:45<00:17,  3.64it/s] 75%|███████▍  | 176/236 [00:45<00:12,  4.84it/s] 75%|███████▌  | 177/236 [00:45<00:12,  4.55it/s] 75%|███████▌  | 178/236 [00:46<00:13,  4.33it/s] 76%|███████▌  | 179/236 [00:46<00:13,  4.20it/s] 76%|███████▋  | 180/236 [00:46<00:13,  4.09it/s] 77%|███████▋  | 181/236 [00:46<00:13,  4.04it/s] 77%|███████▋  | 182/236 [00:47<00:13,  4.00it/s] 78%|███████▊  | 183/236 [00:47<00:13,  3.92it/s] 78%|███████▊  | 184/236 [00:47<00:13,  3.85it/s] 78%|███████▊  | 185/236 [00:47<00:13,  3.86it/s] 79%|███████▉  | 186/236 [00:48<00:12,  3.86it/s] 79%|███████▉  | 187/236 [00:48<00:12,  3.86it/s] 80%|███████▉  | 188/236 [00:48<00:12,  3.77it/s] 80%|████████  | 189/236 [00:48<00:12,  3.79it/s] 81%|████████  | 190/236 [00:49<00:12,  3.81it/s] 81%|████████  | 191/236 [00:49<00:11,  3.83it/s] 81%|████████▏ | 192/236 [00:49<00:11,  3.83it/s] 82%|████████▏ | 193/236 [00:50<00:11,  3.84it/s] 82%|████████▏ | 194/236 [00:50<00:10,  3.85it/s] 83%|████████▎ | 195/236 [00:50<00:10,  3.84it/s] 83%|████████▎ | 196/236 [00:50<00:10,  3.86it/s] 83%|████████▎ | 197/236 [00:51<00:10,  3.86it/s] 84%|████████▍ | 198/236 [00:51<00:09,  3.86it/s] 85%|████████▌ | 201/236 [00:51<00:05,  6.16it/s] 86%|████████▌ | 202/236 [00:51<00:06,  5.46it/s] 86%|████████▌ | 203/236 [00:52<00:06,  4.99it/s] 86%|████████▋ | 204/236 [00:52<00:06,  4.66it/s] 87%|████████▋ | 205/236 [00:52<00:07,  4.41it/s] 87%|████████▋ | 206/236 [00:52<00:07,  4.24it/s] 88%|████████▊ | 207/236 [00:53<00:07,  3.69it/s] 88%|████████▊ | 208/236 [00:53<00:07,  3.74it/s] 89%|████████▊ | 209/236 [00:53<00:07,  3.78it/s] 89%|████████▉ | 210/236 [00:53<00:06,  3.81it/s] 89%|████████▉ | 211/236 [00:54<00:06,  3.81it/s] 90%|████████▉ | 212/236 [00:54<00:06,  3.83it/s] 90%|█████████ | 213/236 [00:54<00:05,  3.84it/s] 91%|█████████ | 214/236 [00:55<00:05,  3.84it/s] 91%|█████████ | 215/236 [00:55<00:05,  3.85it/s] 92%|█████████▏| 216/236 [00:55<00:05,  3.84it/s] 92%|█████████▏| 217/236 [00:55<00:05,  3.79it/s] 92%|█████████▏| 218/236 [00:56<00:04,  3.82it/s] 93%|█████████▎| 219/236 [00:56<00:04,  3.84it/s] 93%|█████████▎| 220/236 [00:56<00:04,  3.78it/s] 94%|█████████▎| 221/236 [00:56<00:03,  3.80it/s] 94%|█████████▍| 222/236 [00:57<00:03,  3.83it/s] 94%|█████████▍| 223/236 [00:57<00:03,  3.84it/s] 95%|█████████▍| 224/236 [00:57<00:03,  3.78it/s] 95%|█████████▌| 225/236 [00:57<00:02,  3.82it/s] 96%|█████████▌| 226/236 [00:58<00:02,  3.83it/s] 96%|█████████▌| 227/236 [00:58<00:02,  3.84it/s] 97%|█████████▋| 228/236 [00:58<00:02,  3.86it/s] 97%|█████████▋| 229/236 [00:58<00:01,  3.86it/s] 97%|█████████▋| 230/236 [00:59<00:01,  3.85it/s] 98%|█████████▊| 231/236 [00:59<00:01,  3.87it/s] 98%|█████████▊| 232/236 [00:59<00:01,  3.88it/s] 99%|█████████▊| 233/236 [00:59<00:00,  3.89it/s] 99%|█████████▉| 234/236 [01:00<00:00,  3.86it/s]100%|█████████▉| 235/236 [01:00<00:00,  3.85it/s]100%|██████████| 236/236 [01:00<00:00,  3.86it/s]100%|██████████| 236/236 [01:00<00:00,  3.88it/s]
+Grouping_Accuracy (GA): 0.9996, FGA: 0.8737,
+Grouping Accuracy calculation done. [Time taken: 64.962]
+Parsing_Accuracy (PA): 0.9972
+Parsing Accuracy calculation done. [Time taken: 0.738]
+  0%|          | 0/231 [00:00<?, ?it/s]  0%|          | 1/231 [00:00<00:53,  4.26it/s] 34%|███▍      | 79/231 [00:00<00:00, 279.49it/s] 52%|█████▏    | 121/231 [00:00<00:00, 316.66it/s] 86%|████████▌ | 198/231 [00:00<00:00, 395.10it/s]100%|██████████| 231/231 [00:00<00:00, 375.82it/s]
+PTA: 0.7792, RTA: 0.7627 FTA: 0.7709
+Identify : 231, Groundtruth : 236
+Template-level accuracy calculation done. [Time taken: 2.958]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 10075,
+      "completion_tokens": 807
+    }
+  },
+  "Hadoop": {
+    "queries": 238,
+    "post_process_calls": 238,
+    "add_calls": 238,
+    "add_insert=True": 238,
+    "add_with_relevant": 230,
+    "llm": {
+      "calls": 271,
+      "prompt_tokens": 85498,
+      "completion_tokens": 5556,
+      "retries": 1
+    }
+  },
+  "Linux": {
+    "queries": 365,
+    "post_process_calls": 378,
+    "add_calls": 365,
+    "add_insert=True": 365,
+    "add_with_relevant": 363,
+    "llm": {
+      "calls": 358,
+      "prompt_tokens": 78893,
+      "completion_tokens": 7057
+    }
+  },
+  "BGL": {
+    "queries": 328,
+    "post_process_calls": 328,
+    "add_calls": 328,
+    "add_insert=True": 328,
+    "add_with_relevant": 324,
+    "llm": {
+      "calls": 320,
+      "prompt_tokens": 75950,
+      "completion_tokens": 6721
+    }
+  },
+  "Mac": {
+    "queries": 648,
+    "post_process_calls": 649,
+    "add_calls": 648,
+    "add_insert=True": 648,
+    "add_with_relevant": 642,
+    "llm": {
+      "calls": 636,
+      "prompt_tokens": 185239,
+      "completion_tokens": 19624
+    }
+  },
+  "Proxifier": {
+    "queries": 11,
+    "post_process_calls": 11,
+    "add_calls": 11,
+    "add_insert=True": 11,
+    "add_with_relevant": 10,
+    "llm": {
+      "calls": 11,
+      "prompt_tokens": 3634,
+      "completion_tokens": 275
+    }
+  },
+  "Apache": {
+    "queries": 29,
+    "post_process_calls": 29,
+    "add_calls": 29,
+    "add_insert=True": 29,
+    "add_with_relevant": 16,
+    "llm": {
+      "calls": 29,
+      "prompt_tokens": 6949,
+      "completion_tokens": 536
+    }
+  },
+  "OpenStack": {
+    "queries": 48,
+    "post_process_calls": 48,
+    "add_calls": 48,
+    "add_insert=True": 48,
+    "add_with_relevant": 47,
+    "llm": {
+      "calls": 48,
+      "prompt_tokens": 17158,
+      "completion_tokens": 1005
+    }
+  },
+  "HPC": {
+    "queries": 76,
+    "post_process_calls": 76,
+    "add_calls": 76,
+    "add_insert=True": 76,
+    "add_with_relevant": 75,
+    "llm": {
+      "calls": 65,
+      "prompt_tokens": 13884,
+      "completion_tokens": 1145
+    }
+  },
+  "Zookeeper": {
+    "queries": 88,
+    "post_process_calls": 88,
+    "add_calls": 88,
+    "add_insert=True": 88,
+    "add_with_relevant": 30,
+    "llm": {
+      "calls": 85,
+      "prompt_tokens": 19970,
+      "completion_tokens": 1357
+    }
+  },
+  "HealthApp": {
+    "queries": 160,
+    "post_process_calls": 160,
+    "add_calls": 160,
+    "add_insert=True": 160,
+    "add_with_relevant": 30,
+    "llm": {
+      "calls": 122,
+      "prompt_tokens": 28351,
+      "completion_tokens": 2162
+    }
+  },
+  "HDFS": {
+    "queries": 47,
+    "post_process_calls": 47,
+    "add_calls": 47,
+    "add_insert=True": 47,
+    "add_with_relevant": 42,
+    "llm": {
+      "calls": 47,
+      "prompt_tokens": 15513,
+      "completion_tokens": 1252
+    }
+  },
+  "Spark": {
+    "queries": 231,
+    "post_process_calls": 231,
+    "add_calls": 231,
+    "add_insert=True": 231,
+    "add_with_relevant": 145,
+    "llm": {
+      "calls": 231,
+      "prompt_tokens": 68734,
+      "completion_tokens": 4629
+    }
+  }
+}
+  Dataset  parse_time  identified_templates  ground_templates    GA    PA   FGA   PTA   RTA   FTA
+  OpenSSH        -1.0                    35                38 0.748 0.999 0.877 0.914 0.842 0.877
+   Hadoop        -1.0                   238               236 0.921 0.834 0.954 0.828 0.835 0.831
+    Linux        -1.0                   365               338 0.968 0.877 0.902 0.732 0.790 0.760
+      BGL        -1.0                   328               320 0.921 0.969 0.923 0.762 0.781 0.772
+      Mac        -1.0                   648               626 0.896 0.712 0.915 0.668 0.692 0.680
+Proxifier        -1.0                    11                11 1.000 1.000 1.000 1.000 1.000 1.000
+   Apache        -1.0                    29                29 1.000 0.998 1.000 0.862 0.862 0.862
+OpenStack        -1.0                    48                48 1.000 1.000 1.000 0.958 0.958 0.958
+      HPC        -1.0                    76                74 0.871 0.996 0.960 0.908 0.932 0.920
+Zookeeper        -1.0                    88                89 0.998 0.825 0.983 0.898 0.888 0.893
+HealthApp        -1.0                   160               156 1.000 0.618 0.981 0.825 0.846 0.835
+     HDFS        -1.0                    47                46 1.000 1.000 0.968 0.936 0.957 0.946
+    Spark        -1.0                   231               236 1.000 0.997 0.874 0.779 0.763 0.771

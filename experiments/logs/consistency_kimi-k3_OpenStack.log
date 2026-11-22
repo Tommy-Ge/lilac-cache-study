@@ -1,0 +1,7 @@
+https://api.deepseek.com/v1
+OpenStack: 48 queries scored, 0 with agreement < 1
+{
+  "calls": 240,
+  "prompt_tokens": 111900,
+  "completion_tokens": 6420
+}

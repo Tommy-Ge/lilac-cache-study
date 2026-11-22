@@ -1,0 +1,4 @@
+Dataset,parse_time,identified_templates,ground_templates,GA,PA,FGA,PTA,RTA,FTA
+Zookeeper,-1.00,89,89,1.000,1.000,1.000,1.000,1.000,1.000
+HPC,-1.00,74,74,1.000,1.000,1.000,1.000,1.000,1.000
+HealthApp,-1.00,156,156,1.000,1.000,1.000,1.000,1.000,1.000

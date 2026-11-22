@@ -1,0 +1,14 @@
+OpenSSH: 35 templates, 237 misplaced, 10 with swallow lines
+Hadoop: 238 templates, 1856 misplaced, 12 with swallow lines
+BGL: 328 templates, 15884 misplaced, 31 with swallow lines
+Linux: 365 templates, 131 misplaced, 21 with swallow lines
+Mac: 648 templates, 3519 misplaced, 43 with swallow lines
+Apache: 29 templates, 0 misplaced, 1 with swallow lines
+HPC: 76 templates, 344 misplaced, 6 with swallow lines
+HealthApp: 160 templates, 4 misplaced, 3 with swallow lines
+OpenStack: 48 templates, 0 misplaced, 26 with swallow lines
+Proxifier: 11 templates, 0 misplaced, 11 with swallow lines
+Zookeeper: 88 templates, 8 misplaced, 2 with swallow lines
+HDFS: 47 templates, 5 misplaced, 29 with swallow lines
+Spark: 231 templates, 2886 misplaced, 27 with swallow lines
+Thunderbird: 1341 templates, 323203 misplaced, 58 with swallow lines

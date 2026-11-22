@@ -1,0 +1,36 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+Accepted password for <*> from <*> port <*> ssh2,182,0,1.0,True,0,0,9,63
+Address <*> maps to <*> but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!,497,0,0.8,False,37,3,12,326
+Bad packet length <*>. [preauth],1,0,1.0,False,0,0,1,1
+Bad protocol version identification <*> from <*> port <*>,22,0,1.0,False,14,4,5,8
+Connection closed by <*> [preauth],68958,0,1.0,False,0,0,1,68958
+Corrupted MAC on input. [preauth],1,0,1.0,False,0,0,1,1
+Did not receive identification string from <*>,838,0,1.0,False,0,0,1,838
+Disconnecting: Packet corrupt [preauth],1,0,1.0,False,0,0,1,1
+Disconnecting: Too many authentication failures for <*> [preauth],37298,0,1.0,False,0,0,11,36569
+Failed password for <*> from <*> port <*> ssh2,140768,0,1.0,False,46,1,28,139818
+Failed password for invalid user <*> from <*> port <*> ssh2,19852,4,1.0,False,43,19,1575,8073
+Invalid user <*> from <*>,14581,0,1.0,False,43,19,1578,3041
+PAM <*> more authentication failures; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>,36966,0,1.0,False,45,41,42,36921
+PAM service(sshd) ignoring max retries; <*> > <*>,37963,0,1.0,False,0,0,1,37963
+Received disconnect from <*>: <*>: Bye Bye [preauth],46593,0,1.0,False,0,0,1,46593
+Received disconnect from <*>: <*>: Closed due to user request. [preauth],592,0,1.0,False,0,0,1,592
+Received disconnect from <*>: <*>: Disconnect requested by Windows SSH Client.,3,0,1.0,False,0,0,1,3
+Received disconnect from <*>: <*>: [preauth],341,233,1.0,False,173,2,3,168
+Received disconnect from <*>: <*>: disconnected by user,34,0,1.0,False,0,0,1,34
+error: Received disconnect from <*>: <*>: <*>: Auth fail [preauth],176,0,1.0,False,0,0,1,176
+error: Received disconnect from <*>: <*>: <*>: User authentication canceled by user [preauth],2,0,1.0,False,0,0,1,2
+error: Received disconnect from <*>: <*>: <*>: timeout in waiting for rekeying process. [preauth],3,0,1.0,False,0,0,1,3
+error: Received disconnect from <*>: <*>: Authentication cancelled by user. [preauth],4,0,1.0,False,0,0,1,4
+error: Received disconnect from <*>: <*>: No more user authentication methods available. [preauth],930,0,1.0,False,0,0,1,930
+error: connect_to <*> port <*>: failed.,6,0,1.0,False,0,0,1,6
+fatal: Read from socket failed: Connection reset by peer [preauth],952,0,1.0,False,0,0,1,952
+fatal: Write failed: Connection reset by peer [preauth],3,0,1.0,False,0,0,1,3
+fatal: no hostkey alg [preauth],6,0,1.0,False,0,0,1,6
+input_userauth_request: invalid user <*> [preauth],14581,0,1.0,False,43,19,1578,3041
+message repeated <*> times: [ Failed password for <*> from <*> port <*> ssh2],36967,0,1.0,False,0,0,2,36966
+pam_unix(sshd:auth): authentication failure; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>,140701,0,1.0,False,282,75,102,139572
+pam_unix(sshd:auth): check pass; user unknown,19852,0,1.0,False,0,0,1,19852
+pam_unix(sshd:session): session closed for user <*>,182,0,1.0,False,0,0,9,67
+pam_unix(sshd:session): session opened for user <*> by (uid=<*>),182,0,1.0,False,0,0,9,63
+reverse mapping checking getaddrinfo for <*> [<*>] failed - POSSIBLE BREAK-IN ATTEMPT!,18909,0,1.0,False,9538,123,124,9371

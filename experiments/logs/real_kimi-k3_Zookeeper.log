@@ -1,0 +1,653 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/Zookeeper/Zookeeper_full.log
+===========================================
+Line-0/74273: No match. Reading configuration from: /etc/zookeeper/conf/zoo.cfg
+queried_new_template:  Reading configuration from: <*>
+===========================================
+Query times:  1
+===========================================
+Line-1/74273: No match. Defaulting to majority quorums
+queried_new_template:  Defaulting to majority quorums
+===========================================
+Query times:  2
+===========================================
+Line-2/74273: No match. autopurge.snapRetainCount set to 3
+queried_new_template:  autopurge.snapRetainCount set to <*>
+===========================================
+Query times:  3
+===========================================
+Line-3/74273: No match. autopurge.purgeInterval set to 0
+queried_new_template:  autopurge.purgeInterval set to <*>
+===========================================
+Query times:  4
+===========================================
+Line-4/74273: No match. Purge task is not scheduled.
+queried_new_template:  Purge task is not scheduled.
+===========================================
+Query times:  5
+===========================================
+Line-5/74273: No match. Starting quorum peer
+queried_new_template:  Starting quorum peer
+===========================================
+Query times:  6
+===========================================
+Line-6/74273: No match. binding to port 0.0.0.0/0.0.0.0:2181
+queried_new_template:  binding to port <*>
+===========================================
+Query times:  7
+===========================================
+Line-7/74273: No match. tickTime set to 2000
+queried_new_template:  tickTime set to <*>
+===========================================
+Query times:  8
+===========================================
+Line-8/74273: No match. minSessionTimeout set to -1
+queried_new_template:  minSessionTimeout set to <*>
+===========================================
+Query times:  9
+===========================================
+Line-9/74273: No match. maxSessionTimeout set to -1
+queried_new_template:  maxSessionTimeout set to <*>
+===========================================
+Query times:  10
+===========================================
+Line-10/74273: No match. initLimit set to 10
+queried_new_template:  initLimit set to <*>
+===========================================
+Query times:  11
+===========================================
+Line-11/74273: No match. currentEpoch not found! Creating with a reasonable default of 0. This should only happen when you are upgrading your installation
+queried_new_template:  currentEpoch not found! Creating with a reasonable default of <*>. This should only happen when you are upgrading your installation
+===========================================
+Query times:  12
+===========================================
+Line-12/74273: No match. acceptedEpoch not found! Creating with a reasonable default of 0. This should only happen when you are upgrading your installation
+queried_new_template:  acceptedEpoch not found! Creating with a reasonable default of <*>. This should only happen when you are upgrading your installation
+===========================================
+Query times:  13
+===========================================
+Line-13/74273: No match. My election bind port: 0.0.0.0/0.0.0.0:3888
+queried_new_template:  My election bind port: <*>
+===========================================
+Query times:  14
+===========================================
+Line-14/74273: No match. LOOKING
+ChatGPT error
+queried_new_template:  LOOKING
+===========================================
+Query times:  15
+===========================================
+Line-15/74273: No match. New election. My id = 1, proposed zxid=0x0
+queried_new_template:  New election. My id = <*>, proposed <*>
+===========================================
+Query times:  16
+===========================================
+Line-16/74273: No match. Notification: 1 (n.leader), 0x0 (n.zxid), 0x1 (n.round), LOOKING (n.state), 1 (n.sid), 0x0 (n.peerEPoch), LOOKING (my state)
+queried_new_template:  Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)
+===========================================
+Query times:  17
+===========================================
+Line-17/74273: No match. Cannot open channel to 2 at election address /10.10.34.12:3888
+queried_new_template:  Cannot open channel to <*> at election address <*>
+===========================================
+Query times:  18
+===========================================
+Line-21/74273: No match. Notification time out: 400
+queried_new_template:  Notification time out: <*>
+===========================================
+Query times:  19
+===========================================
+Line-40/74273: No match. Received connection request /10.10.34.12:47478
+queried_new_template:  Received connection request <*>
+===========================================
+Query times:  20
+===========================================
+Line-44/74273: No match. FOLLOWING
+ChatGPT error
+queried_new_template:  FOLLOWING
+===========================================
+Query times:  21
+===========================================
+Line-45/74273: No match. TCP NoDelay set to: true
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+LLM call failed (RateLimitError), retry 5
+queried_new_template:  TCP NoDelay set to: <*>
+===========================================
+Query times:  22
+===========================================
+Line-46/74273: No match. Server environment:zookeeper.version=3.4.5--1, built on 06/10/2013 17:26 GMT
+queried_new_template:  Server environment:zookeeper.version=<*>, built on <*> GMT
+===========================================
+Query times:  23
+===========================================
+Line-47/74273: No match. Server environment:host.name=node1
+queried_new_template:  Server environment:host.name=<*>
+===========================================
+Query times:  24
+===========================================
+Line-48/74273: No match. Server environment:java.version=1.7.0_79
+queried_new_template:  Server environment:java.version=<*>
+===========================================
+Query times:  25
+===========================================
+Line-49/74273: No match. Server environment:java.vendor=Oracle Corporation
+queried_new_template:  Server environment:java.vendor=<*>
+===========================================
+Query times:  26
+===========================================
+Line-50/74273: No match. Server environment:java.home=/usr/lib/jvm/java-7-openjdk-amd64/jre
+queried_new_template:  Server environment:java.home=<*>
+===========================================
+Query times:  27
+===========================================
+Line-51/74273: No match. Server environment:java.class.path=/etc/zookeeper/conf:/usr/share/java/jline.jar:/usr/share/java/log4j-1.2.jar:/usr/share/java/xercesImpl.jar:/usr/share/java/xmlParserAPIs.jar:/usr/share/java/netty.jar:/usr/share/java/slf4j-api.jar:/usr/share/java/slf4j-log4j12.jar:/usr/share/java/zookeeper.jar
+queried_new_template:  Server environment:java.class.path=<*>
+===========================================
+Query times:  28
+===========================================
+Line-52/74273: No match. Server environment:java.io.tmpdir=/tmp
+queried_new_template:  Server environment:java.io.tmpdir=<*>
+===========================================
+Query times:  29
+===========================================
+Line-53/74273: No match. Server environment:java.compiler=<NA>
+queried_new_template:  Server environment:java.compiler=<*>
+===========================================
+Query times:  30
+===========================================
+Line-54/74273: No match. Server environment:os.name=Linux
+queried_new_template:  Server environment:os.name=<*>
+===========================================
+Query times:  31
+===========================================
+Line-55/74273: No match. Server environment:os.arch=amd64
+queried_new_template:  Server environment:os.arch=<*>
+===========================================
+Query times:  32
+===========================================
+Line-56/74273: No match. Server environment:os.version=3.16.0-30-generic
+queried_new_template:  Server environment:os.version=<*>
+===========================================
+Query times:  33
+===========================================
+Line-57/74273: No match. Server environment:user.name=zookeeper
+queried_new_template:  Server environment:user.name=<*>
+===========================================
+Query times:  34
+===========================================
+Line-58/74273: No match. Server environment:user.home=/var/lib/zookeeper
+queried_new_template:  Server environment:user.home=<*>
+===========================================
+Query times:  35
+===========================================
+Line-59/74273: No match. Server environment:user.dir=/
+queried_new_template:  Server environment:user.dir=<*>
+===========================================
+Query times:  36
+===========================================
+Line-60/74273: No match. Created server with tickTime 2000 minSessionTimeout 4000 maxSessionTimeout 40000 datadir /var/lib/zookeeper/version-2 snapdir /var/lib/zookeeper/version-2
+queried_new_template:  Created server with tickTime <*> minSessionTimeout <*> maxSessionTimeout <*> datadir <*> snapdir <*>
+===========================================
+Query times:  37
+===========================================
+Line-61/74273: No match. FOLLOWING - LEADER ELECTION TOOK - 46837
+queried_new_template:  FOLLOWING - LEADER ELECTION TOOK - <*>
+===========================================
+Query times:  38
+===========================================
+Line-62/74273: No match. Getting a diff from the leader 0x0
+queried_new_template:  Getting a diff from the leader <*>
+===========================================
+Query times:  39
+===========================================
+Line-63/74273: No match. Snapshotting: 0x0 to /var/lib/zookeeper/version-2/snapshot.0
+queried_new_template:  Snapshotting: <*> to <*>
+===========================================
+Query times:  40
+===========================================
+Line-78/74273: No match. Connection broken for id 188978561024, my id = 1, error =
+queried_new_template:  Connection broken for id <*>, my id = <*>, error =
+===========================================
+Query times:  41
+===========================================
+Line-79/74273: No match. Interrupting SendWorker
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+LLM call failed (RateLimitError), retry 5
+queried_new_template:  Interrupting SendWorker
+===========================================
+Query times:  42
+===========================================
+Line-80/74273: No match. Interrupted while waiting for message on queue
+queried_new_template:  Interrupted while waiting for message on queue
+===========================================
+Query times:  43
+===========================================
+Line-81/74273: No match. Send worker leaving thread
+queried_new_template:  Send worker leaving thread
+===========================================
+Query times:  44
+Finished processing line:  14854
+===========================================
+Line-17537/74273: No match. Got zxid 0x100000001 expected 0x1
+queried_new_template:  Got zxid <*> expected <*>
+===========================================
+Query times:  45
+===========================================
+Line-17538/74273: No match. Creating new log file: log.100000001
+queried_new_template:  Creating new log file: log.<*>
+===========================================
+Query times:  46
+===========================================
+Line-17539/74273: No match. Accepted socket connection from /10.10.34.12:45539
+queried_new_template:  Accepted socket connection from <*>
+===========================================
+Query times:  47
+===========================================
+Line-17540/74273: No match. Connection request from old client /10.10.34.12:45539; will be dropped if server is in r-o mode
+queried_new_template:  Connection request from old client <*>; will be dropped if server is in r-o mode
+===========================================
+Query times:  48
+===========================================
+Line-17541/74273: No match. Client attempting to establish new session at /10.10.34.12:45539
+queried_new_template:  Client attempting to establish new session at <*>
+===========================================
+Query times:  49
+===========================================
+Line-17548/74273: No match. Established session 0x14ed93111f20000 with negotiated timeout 10000 for client /10.10.34.12:45539
+queried_new_template:  Established session <*> with negotiated timeout <*> for client <*>
+===========================================
+Query times:  50
+===========================================
+Line-17579/74273: No match. caught end of stream exception
+queried_new_template:  caught end of stream exception
+===========================================
+Query times:  51
+===========================================
+Line-17580/74273: No match. Closed socket connection for client /10.10.34.15:34816 which had sessionid 0x14ed93111f20004
+queried_new_template:  Closed socket connection for client <*> which had sessionid <*>
+===========================================
+Query times:  52
+===========================================
+Line-17625/74273: No match. Revalidating client: 0x34ed9348509000b
+queried_new_template:  Revalidating client: <*>
+===========================================
+Query times:  53
+===========================================
+Line-17638/74273: No match. Exception when using channel: for id 3 my id = 1 error = java.net.SocketException: Broken pipe
+queried_new_template:  Exception when using channel: for id <*> my id = <*> error = <*>
+===========================================
+Query times:  54
+===========================================
+Line-17662/74273: No match. Unexpected Exception:
+queried_new_template:  Unexpected Exception:
+===========================================
+Query times:  55
+===========================================
+Line-17663/74273: No match. Exception causing close of session 0x24ed93119420016 due to java.io.IOException: Connection reset by peer
+queried_new_template:  Exception causing close of session <*> due to <*>
+===========================================
+Query times:  56
+===========================================
+Line-19044/74273: No match. Reading snapshot /var/lib/zookeeper/version-2/snapshot.0
+queried_new_template:  Reading snapshot <*>
+===========================================
+Query times:  57
+===========================================
+Line-19049/74273: No match. Have smaller server identifier, so dropping the connection: (2, 1)
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+queried_new_template:  Have smaller server identifier, so dropping the connection: (<*>, <*>)
+===========================================
+Query times:  58
+===========================================
+Line-19107/74273: No match. Exception when following the leader
+queried_new_template:  Exception when following the leader
+===========================================
+Query times:  59
+===========================================
+Line-19109/74273: No match. shutdown called
+queried_new_template:  shutdown called
+===========================================
+Query times:  60
+===========================================
+Line-19111/74273: No match. Shutting down
+queried_new_template:  Shutting down
+===========================================
+Query times:  61
+===========================================
+Line-19112/74273: No match. shutting down
+queried_new_template:  shutting down
+===========================================
+Query times:  62
+===========================================
+Line-19116/74273: No match. FollowerRequestProcessor exited loop!
+queried_new_template:  FollowerRequestProcessor exited loop!
+===========================================
+Query times:  63
+===========================================
+Line-19118/74273: No match. shutdown of request processor complete
+queried_new_template:  shutdown of request processor complete
+===========================================
+Query times:  64
+===========================================
+Line-19119/74273: No match. CommitProcessor exited loop!
+queried_new_template:  CommitProcessor exited loop!
+===========================================
+Query times:  65
+===========================================
+Line-19121/74273: No match. SyncRequestProcessor exited!
+queried_new_template:  SyncRequestProcessor exited!
+===========================================
+Query times:  66
+===========================================
+Line-19133/74273: No match. Unexpected exception, tries=0, connecting to /10.10.34.13:2888
+queried_new_template:  Unexpected exception, tries=<*>, connecting to <*>
+===========================================
+Query times:  67
+===========================================
+Line-19186/74273: No match. LEADING
+ChatGPT error
+queried_new_template:  LEADING
+===========================================
+Query times:  68
+===========================================
+Line-19189/74273: No match. LEADING - LEADER ELECTION TOOK - 67069
+queried_new_template:  LEADING - LEADER ELECTION TOOK - <*>
+===========================================
+Query times:  69
+===========================================
+Line-19192/74273: No match. Follower sid: 2 : info : org.apache.zookeeper.server.quorum.QuorumPeer$QuorumServer@9317ccb
+queried_new_template:  Follower sid: <*> : info : <*>
+===========================================
+Query times:  70
+===========================================
+Line-19193/74273: No match. Synchronizing with Follower sid: 2 maxCommittedLog=0x0 minCommittedLog=0x0 peerLastZxid=0x100001564
+queried_new_template:  Synchronizing with Follower sid: <*> maxCommittedLog=<*> minCommittedLog=<*> peerLastZxid=<*>
+===========================================
+Query times:  71
+===========================================
+Line-19194/74273: No match. Sending DIFF
+queried_new_template:  Sending DIFF
+===========================================
+Query times:  72
+===========================================
+Line-19195/74273: No match. Commiting zxid 0x300000000 from /10.10.34.11:2888 not first!
+queried_new_template:  Commiting zxid <*> from <*> not first!
+===========================================
+Query times:  73
+===========================================
+Line-19196/74273: No match. First is 0x0
+queried_new_template:  First is <*>
+===========================================
+Query times:  74
+===========================================
+Line-19197/74273: No match. Have quorum of supporters; starting up and setting last processed zxid: 0x300000000
+queried_new_template:  Have quorum of supporters; starting up and setting last processed zxid: <*>
+===========================================
+Query times:  75
+===========================================
+Line-19206/74273: No match. Sending SNAP
+queried_new_template:  Sending SNAP
+===========================================
+Query times:  76
+===========================================
+Line-19207/74273: No match. Sending snapshot last zxid of peer is 0x100001564 zxid of leader is 0x300000000sent zxid of db as 0x300000000
+==========================================================
+Sending snapshot last zxid of peer is 0x100001564 zxid of leader is 0x300000000sent zxid of db as 0x300000000
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Sending snapshot last zxid of peer is <*> zxid of leader is <*> sent zxid of db as <*>
+==========================================================
+queried_new_template:  Sending snapshot last zxid of peer is <*> zxid of leader is 0x300000000sent zxid of db as <*>
+===========================================
+Query times:  77
+===========================================
+Line-19238/74273: No match. Expiring session 0x34ede65503f0003, timeout of 10000ms exceeded
+queried_new_template:  Expiring session <*>, timeout of <*> exceeded
+===========================================
+Query times:  78
+===========================================
+Line-19239/74273: No match. Processed session termination for sessionid: 0x34ede65503f0003
+queried_new_template:  Processed session termination for sessionid: <*>
+===========================================
+Query times:  79
+===========================================
+Line-20372/74273: No match. Unexpected exception causing shutdown while sock still open
+queried_new_template:  Unexpected exception causing shutdown while sock still open
+===========================================
+Query times:  80
+===========================================
+Line-20374/74273: No match. ******* GOODBYE /10.10.34.12:35276 ********
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+LLM call failed (RateLimitError), retry 5
+queried_new_template:  ******* GOODBYE <*> ********
+===========================================
+Query times:  81
+===========================================
+Line-20385/74273: No match. Shutdown called
+queried_new_template:  Shutdown called
+===========================================
+Query times:  82
+===========================================
+Line-20388/74273: No match. exception while shutting down acceptor: java.net.SocketException: Socket closed
+queried_new_template:  exception while shutting down acceptor: <*>
+===========================================
+Query times:  83
+===========================================
+Line-20391/74273: No match. PrepRequestProcessor exited loop!
+queried_new_template:  PrepRequestProcessor exited loop!
+===========================================
+Query times:  84
+===========================================
+Line-20403/74273: No match. SessionTrackerImpl exited loop!
+queried_new_template:  SessionTrackerImpl exited loop!
+===========================================
+Query times:  85
+===========================================
+Line-21199/74273: No match. Getting a snapshot from leader
+queried_new_template:  Getting a snapshot from leader
+===========================================
+Query times:  86
+===========================================
+Line-22361/74273: No match. Closed socket connection for client /10.10.34.11:56471 (no session established for client)
+queried_new_template:  Closed socket connection for client <*> (no session established for client)
+===========================================
+Query times:  87
+===========================================
+Line-26563/74273: No match. Sending snapshot last zxid of peer is 0x0 zxid of leader is 0x100000000sent zxid of db as 0x100000000
+queried_new_template:  Sending snapshot last zxid of peer is <*> zxid of leader is <*> zxid of db as <*>
+===========================================
+Query times:  88
+Finished processing line:  29708
+Finished processing line:  44562
+===========================================
+Line-44897/74273: No match. Got user-level KeeperException when processing sessionid:0x24ed93119420001 type:create cxid:0x55b8baff zxid:0x100000006 txntype:-1 reqpath:n/a Error Path:/home Error:KeeperErrorCode = NodeExists for /home
+queried_new_template:  Got user-level KeeperException when processing sessionid:<*> type:create cxid:<*> zxid:<*> txntype:<*> reqpath:n/a Error Path:<*> Error:KeeperErrorCode = NodeExists for <*>
+===========================================
+Query times:  89
+Finished processing line:  59416
+Finished processing line:  74270
+Total query:  89
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:04:14.865463]
+
+=== Evaluation on Zookeeper ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_kimi-k3/Zookeeper_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/89 [00:00<?, ?it/s] 87%|████████▋ | 77/89 [00:00<00:00, 767.42it/s]100%|██████████| 89/89 [00:00<00:00, 770.33it/s]
+Grouping_Accuracy (GA): 0.9977, FGA: 0.9663,
+Grouping Accuracy calculation done. [Time taken: 0.137]
+Parsing_Accuracy (PA): 0.8335
+Parsing Accuracy calculation done. [Time taken: 0.003]
+  0%|          | 0/89 [00:00<?, ?it/s]100%|██████████| 89/89 [00:00<00:00, 24552.29it/s]
+PTA: 0.9101, RTA: 0.9101 FTA: 0.9101
+Identify : 89, Groundtruth : 89
+Template-level accuracy calculation done. [Time taken: 0.013]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 13909,
+      "completion_tokens": 983
+    }
+  },
+  "Hadoop": {
+    "queries": 240,
+    "post_process_calls": 240,
+    "add_calls": 240,
+    "add_insert=True": 240,
+    "add_with_relevant": 212,
+    "llm": {
+      "calls": 238,
+      "prompt_tokens": 101734,
+      "completion_tokens": 6323,
+      "retries": 1
+    }
+  },
+  "BGL": {
+    "queries": 333,
+    "post_process_calls": 334,
+    "add_calls": 333,
+    "add_insert=True": 333,
+    "add_with_relevant": 329,
+    "llm": {
+      "calls": 325,
+      "prompt_tokens": 114893,
+      "completion_tokens": 9171,
+      "retries": 2
+    }
+  },
+  "Linux": {
+    "queries": 360,
+    "post_process_calls": 360,
+    "add_calls": 360,
+    "add_insert=True": 360,
+    "add_with_relevant": 358,
+    "llm": {
+      "calls": 353,
+      "prompt_tokens": 116152,
+      "completion_tokens": 8291
+    }
+  },
+  "Mac": {
+    "queries": 681,
+    "post_process_calls": 683,
+    "add_calls": 681,
+    "add_insert=True": 681,
+    "add_with_relevant": 675,
+    "llm": {
+      "cache_hits": 117,
+      "calls": 552,
+      "prompt_tokens": 227346,
+      "completion_tokens": 20347,
+      "retries": 19
+    }
+  },
+  "Apache": {
+    "queries": 29,
+    "post_process_calls": 29,
+    "add_calls": 29,
+    "add_insert=True": 29,
+    "add_with_relevant": 16,
+    "llm": {
+      "calls": 29,
+      "prompt_tokens": 10107,
+      "completion_tokens": 705,
+      "retries": 5
+    }
+  },
+  "HPC": {
+    "queries": 75,
+    "post_process_calls": 75,
+    "add_calls": 75,
+    "add_insert=True": 75,
+    "add_with_relevant": 74,
+    "llm": {
+      "calls": 64,
+      "prompt_tokens": 21072,
+      "completion_tokens": 1520,
+      "retries": 14
+    }
+  },
+  "HealthApp": {
+    "queries": 160,
+    "post_process_calls": 160,
+    "add_calls": 160,
+    "add_insert=True": 160,
+    "add_with_relevant": 102,
+    "llm": {
+      "retries": 32,
+      "calls": 122,
+      "prompt_tokens": 42196,
+      "completion_tokens": 2972
+    }
+  },
+  "OpenStack": {
+    "queries": 48,
+    "post_process_calls": 48,
+    "add_calls": 48,
+    "add_insert=True": 48,
+    "add_with_relevant": 47,
+    "llm": {
+      "calls": 48,
+      "prompt_tokens": 22380,
+      "completion_tokens": 1284,
+      "retries": 9
+    }
+  },
+  "Proxifier": {
+    "queries": 11,
+    "post_process_calls": 11,
+    "add_calls": 11,
+    "add_insert=True": 11,
+    "add_with_relevant": 10,
+    "llm": {
+      "calls": 11,
+      "prompt_tokens": 4761,
+      "completion_tokens": 338,
+      "retries": 4
+    }
+  },
+  "Zookeeper": {
+    "queries": 89,
+    "post_process_calls": 90,
+    "add_calls": 89,
+    "add_insert=True": 89,
+    "add_with_relevant": 31,
+    "llm": {
+      "calls": 86,
+      "prompt_tokens": 29748,
+      "completion_tokens": 1918,
+      "retries": 19
+    }
+  }
+}
+  Dataset  parse_time  identified_templates  ground_templates    GA    PA   FGA   PTA   RTA   FTA
+  OpenSSH        -1.0                    35                38 0.748 1.000 0.877 0.943 0.868 0.904
+   Hadoop        -1.0                   240               236 0.915 0.897 0.954 0.842 0.856 0.849
+      BGL        -1.0                   333               320 0.920 0.978 0.922 0.802 0.834 0.818
+    Linux        -1.0                   360               338 0.410 0.181 0.914 0.756 0.805 0.779
+      Mac        -1.0                   681               626 0.881 0.699 0.883 0.620 0.674 0.646
+   Apache        -1.0                    29                29 1.000 0.999 1.000 0.897 0.897 0.897
+      HPC        -1.0                    75                74 0.873 0.998 0.980 0.920 0.932 0.926
+HealthApp        -1.0                   160               156 1.000 0.619 0.981 0.838 0.859 0.848
+OpenStack        -1.0                    48                48 1.000 1.000 1.000 0.958 0.958 0.958
+Proxifier        -1.0                    11                11 1.000 1.000 1.000 1.000 1.000 1.000
+Zookeeper        -1.0                    89                89 0.998 0.833 0.966 0.910 0.910 0.910

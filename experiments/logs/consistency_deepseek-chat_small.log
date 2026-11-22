@@ -1,0 +1,22 @@
+https://api.deepseek.com/v1
+Apache: 29 queries scored, 1 with agreement < 1
+==========================================================
+boot (command 3833) Error: CMF-Port This node\047s port is not connected
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+boot (command <*>) Error: CMF-Port This node's port is not connected
+==========================================================
+HPC: 65 queries scored, 4 with agreement < 1
+HealthApp: 122 queries scored, 4 with agreement < 1
+OpenStack: 48 queries scored, 1 with agreement < 1
+Proxifier: 11 queries scored, 0 with agreement < 1
+==========================================================
+Server environment:java.class.path=/etc/zookeeper/conf:/usr/share/java/jline.jar:/usr/share/java/log4j-1.2.jar:/usr/share/java/xercesImpl.jar:/usr/share/java/xmlParserAPIs.jar:/usr/share/java/netty.jar:/usr/share/java/slf4j-api.jar:/usr/share/java/slf4j-log4j12.jar:/usr/share/java/zookeeper.jar
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Server environment:java.class.path={java.class.path}
+==========================================================
+Zookeeper: 85 queries scored, 8 with agreement < 1
+{
+  "calls": 1800,
+  "prompt_tokens": 449730,
+  "completion_tokens": 32503
+}

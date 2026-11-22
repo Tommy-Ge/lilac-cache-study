@@ -1,0 +1,30 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+Apache/<*> configured -- resuming normal operations,45,0,1.0,False,0,0,1,45
+Digest: done,45,0,1.0,False,0,0,1,45
+Digest: generating secret for digest authentication ...,45,0,1.0,False,0,0,1,45
+"Graceful restart requested, doing restart",37,0,1.0,False,0,0,1,37
+LDAP: Built with OpenLDAP LDAP SDK,53,0,1.0,False,0,0,1,53
+LDAP: SSL support unavailable,53,0,1.0,False,0,0,1,53
+[client <*>] Attempt to serve directory: <*>,1,0,1.0,False,0,0,1,1
+[client <*>] Directory index forbidden by rule: <*>,6745,0,1.0,False,0,0,1,6745
+[client <*>] File does not exist: <*>,20861,0,1.0,False,2353,20,83,3359
+[client <*>] Invalid URI in request GET HTTP/<*>,27,0,0.4,False,0,0,1,27
+[client <*>] attempt to invoke directory as script: <*>,92,0,1.0,False,0,0,1,92
+[client <*>] client sent HTTP/<*> request without hostname (see RFC2616 section <*>): <*>,8,0,0.8,False,0,0,1,8
+"[client <*>] mod_security: Access denied with code <*>. Error reading POST data, error_code=<*> [hostname ""<*>""] [uri ""<*>""]",1,0,0.8,False,0,0,1,1
+[client <*>] request failed: URI too long (longer than <*>),39,0,1.0,False,0,0,1,39
+[client <*>] request failed: error reading the headers,14,0,1.0,False,0,0,1,14
+[client <*>] script not found or unable to stat: <*>,3301,0,1.0,False,0,0,12,1510
+"child process <*> still did not exit, sending a SIGTERM",168,0,1.0,False,0,0,1,168
+config.update(): Can't create <*>,180,0,1.0,False,0,0,4,45
+"env.createBean2(): Factory error creating <*> (<*>, <*>)",180,0,1.0,False,0,0,4,45
+jk2_init() Can't find child <*> in scoreboard,971,0,1.0,False,0,0,1,971
+jk2_init() Found child <*> in scoreboard slot <*>,6335,0,1.0,False,0,0,1,6335
+mod_jk child init <*> <*>,1259,0,1.0,False,0,0,1,1259
+mod_jk child workerEnv in error state <*>,4349,0,1.0,False,0,0,1,4349
+mod_jk2 Shutting down,1336,0,1.0,False,0,0,1,1336
+mod_python: Creating <*> session mutexes based on <*> max processes and <*> max threads.,45,0,1.0,False,0,0,1,45
+mod_security/<*> configured,45,0,1.0,False,0,0,1,45
+suEXEC mechanism enabled (wrapper: <*>),8,0,1.0,False,0,0,1,8
+uriMap.mapUri() uri must start with /,27,0,1.0,False,0,0,1,27
+workerEnv.init() ok <*>,5708,0,1.0,False,0,0,1,5708

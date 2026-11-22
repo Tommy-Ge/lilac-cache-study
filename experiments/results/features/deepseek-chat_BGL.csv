@@ -1,0 +1,329 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+<*> L3 EDRAM error(s) (dcr <*>) detected and corrected,4534,0,1.0,False,0,0,1,4534
+<*> L3 EDRAM error(s) (dcr <*>) detected and corrected over <*> seconds,1327,0,1.0,False,0,0,1,1327
+<*> L3 directory error(s) (dcr <*>) detected and corrected,444,444,1.0,True,0,0,1,444
+<*> L3 directory error(s) (dcr <*>) detected and corrected over <*> seconds,187,187,1.0,True,0,0,1,187
+"<*> ddr error(s) detected and corrected on rank <*>, symbol <*> over <*> seconds",10436,0,1.0,False,0,0,1,10436
+"<*> ddr errors(s) detected and corrected on rank <*>, symbol <*>, bit <*>",33939,0,1.0,False,0,0,1,33939
+<*> double-hummer alignment exceptions,295764,0,1.0,False,0,0,1,295764
+<*> floating point alignment exceptions,267725,0,1.0,False,0,0,1,267725
+<*> microseconds spent in the rbs signal handler during <*> calls. <*> microseconds was the maximum time for a single instance of a correctable ddr.,135096,4,1.0,False,4,1,2,135092
+<*> torus non-crc error(s) (dcr <*>) detected and corrected,62,0,1.0,False,0,0,1,62
+<*> torus non-crc error(s) (dcr <*>) detected and corrected over <*> seconds,1,0,1.0,False,0,0,1,1
+<*> torus processor sram injection error(s) (dcr <*>) detected and corrected over <*> seconds,1,0,1.0,False,0,0,1,1
+<*> torus processor sram reception error(s) (dcr <*>) detected and corrected,66,0,1.0,False,0,0,1,66
+<*> torus receiver <*> input pipe error(s) (dcr <*>) detected and corrected,10487,0,1.0,False,0,0,1,10487
+<*> torus receiver <*> input pipe error(s) (dcr <*>) detected and corrected over <*> seconds,3512,0,1.0,False,0,0,1,3512
+<*> torus receiver sram ecc error(s) (dcr <*>) detected and corrected,5,0,1.0,False,0,0,1,5
+<*> torus receiver sram ecc error(s) (dcr <*>) detected and corrected over <*> seconds,1,0,1.0,False,0,0,1,1
+<*> torus sender <*> retransmission error(s) (dcr <*>) detected and corrected,1145,0,1.0,False,0,0,1,1145
+<*> torus sender <*> retransmission error(s) (dcr <*>) detected and corrected over <*> seconds,1034,0,1.0,False,0,0,1,1034
+"<*> total interrupts. <*> critical input interrupts. <*> microseconds total spent on critical input interrupts, <*> microseconds max time in a critical input interrupt.",135096,4,1.0,False,4,1,2,135092
+<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected,7847,0,1.0,False,0,0,1,7847
+<*> tree receiver <*> in re-synch state event(s) (dcr <*>) detected over <*> seconds,3148,0,1.0,False,0,0,1,3148
+"<*>, max=<*>",116,0,1.0,False,0,0,1,116
+Added <*> subnets and <*> addresses to DB,1,0,1.0,False,0,0,1,1
+BGLMaster has been started: <*>,96,37,0.8,False,31,1,3,59
+Bad cable going into LinkCard (<*>) Jtag (<*>) Port (<*>) - <*> bad wires,232,0,1.0,False,0,0,1,232
+BglIdoChip table has <*> IDOs with the same IP address <*>,9,0,0.8,False,0,0,1,9
+"CE sym <*>, at <*>, mask <*>",201206,0,1.0,False,0,0,1,201206
+Can not get assembly information for node card,17305,0,1.0,False,0,0,1,17305
+Controlling BG/L rows [ <*> ],70,0,1.0,False,0,0,1,70
+DDR machine check register: <*> <*>,47,0,1.0,False,0,0,1,47
+DeclareServiceNetworkCharacteristics has been run but the DB is not empty,1,0,1.0,False,0,0,1,1
+DeclareServiceNetworkCharacteristics has been run with the force option but the DB is not empty,1,0,1.0,False,0,0,1,1
+EndServiceAction <*> performed upon <*> by <*>,237,0,1.0,False,39,11,21,140
+EndServiceAction is restarting the Link cards in Midplane <*> as part of Service Action <*>,7,7,1.0,True,0,0,1,7
+EndServiceAction is restarting the LinkCards in midplane <*> as part of Service Action <*>,199,0,1.0,True,0,0,1,199
+EndServiceAction is restarting the Node cards in Midplane <*> as part of Service Action <*>,44,0,1.0,False,0,0,1,44
+EndServiceAction is restarting the NodeCards in midplane <*> as part of Service Action <*>,338,0,1.0,False,0,0,1,338
+"Error receiving packet on tree network, expecting type <*> instead of type <*> (softheader=<*> <*> <*> <*>) PSR0=<*> PSR1=<*> PRXF=<*> PIXF=<*>",6144,0,1.0,False,0,0,1,6144
+"Error sending packet on tree network, packet at address <*> is not aligned",5,0,1.0,False,0,0,1,5
+Error: unable to mount filesystem,720,0,1.0,False,0,0,1,720
+Floating Point Registers:,68,0,1.0,False,0,0,1,68
+Floating Point Status and Control Register: <*>,68,0,1.0,False,0,0,1,68
+"Found invalid node ecid in processor card slot <*>, ecid <*>",5558,0,1.0,False,0,0,1,5558
+General Purpose Registers:,69,0,1.0,False,0,0,1,69
+Ido chip status changed: <*> ip=<*> v=<*> t=<*> status=<*> <*>,11904,0,0.8,False,7801,1469,1496,1162
+Ido packet timeout,4276,0,1.0,False,0,0,1,4276
+"Kernel detected <*> integer alignment exceptions (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*>",22175,0,0.8,False,0,0,1,22175
+L1 DCACHE summary averages: #ofDirtyLines: <*> out of <*> #ofDirtyDblWord: <*> out of <*>,3149,0,1.0,False,0,0,1,3149
+L3 correctable errors exceeds threshold (iar <*> lr <*>),20,0,1.0,False,0,0,1,20
+L3 ecc control register: <*>,48,0,1.0,False,0,0,1,48
+L3 ecc status register: <*>,47,0,1.0,True,0,0,1,47
+L3 global control register: <*>,48,0,1.0,False,0,0,1,48
+L3 major internal error,3,0,1.0,False,0,0,1,3
+Link PGOOD error latched on link card,349,0,1.0,False,0,0,1,349
+LinkCard is not fully functional,248,0,1.0,False,0,0,1,248
+LinkCard power module <*> is not accessible,319,0,1.0,False,0,0,1,319
+Lustre mount FAILED : <*> : block_id : location,5105,0,0.4,False,0,0,1,5105
+Lustre mount FAILED : <*> : point <*>,26426,0,1.0,False,0,0,1,26426
+MACHINE CHECK DCR read timeout (mc=<*> iar <*> lr <*>),14481,0,1.0,False,0,0,1,14481
+MACHINE CHECK PLB write IRQ (mc=<*> iar <*> lr <*>),1,0,1.0,False,0,0,1,1
+MailboxMonitor::serviceMailboxes() lib_ido_error: <*> socket closed,168,0,1.0,False,0,0,1,168
+Microloader Assertion,1504,0,1.0,False,0,0,1,1504
+MidplaneSwitchController performing bit sparing on <*> bit <*>,964,0,1.0,False,0,0,1,964
+MidplaneSwitchController::clearPort() bll_clear_port failed: <*>,2,0,1.0,False,0,0,1,2
+"MidplaneSwitchController::parityAlignment() pap failed: <*>, status=<*> <*>",14,0,0.8,False,6,2,3,8
+"MidplaneSwitchController::receiveTrain() iap failed: <*>, status=<*>",166,0,1.0,False,0,0,2,160
+MidplaneSwitchController::sendTrain() port disconnected: <*>,24,0,1.0,False,0,0,1,24
+Missing reverse cable: Cable <*> is present BUT the reverse cable <*> is missing,522,0,0.4,False,0,0,1,522
+"NFS Mount failed on <*>, slept <*> seconds, retrying (<*>)",2670,0,1.0,False,0,0,1,2670
+New ido chip inserted into the database: <*> ip=<*> v=<*> t=<*>,3455,0,1.0,False,2295,309,310,1160
+No power module <*> found found on link card,6,0,1.0,False,0,0,1,6
+"Node card VPD check: <*> node in processor card slot <*> do not match. VPD ecid <*>, found <*>",21356,0,1.0,False,0,0,1,21356
+"Node card VPD check: missing <*> node, VPD ecid <*> in processor card slot <*>",887,0,0.6,False,0,0,1,887
+Node card is not fully functional,17364,0,1.0,False,0,0,1,17364
+Node card status: <*> is (are) active. Clock Mode is <*>. Clock Select is <*>. Phy JTAG Reset is <*>. ASIC JTAG Reset is <*>. TEMPERATURE MASK IS ACTIVE. No temperature error. Temperature Limit Error Latch is <*>. PGOOD is <*>. PGOOD error latch is <*>. MPGOOD is <*>. MPGOOD error latch is <*>. The <*> volt rail is <*>. The <*> volt rail is <*>.,1,0,0.0,False,0,0,1,1
+"Node card status: ALERT <*>, ALERT <*>, ALERT <*>, ALERT <*> is (are) active. Clock Mode is <*>. Clock Select is <*>. Phy JTAG Reset is <*>. ASIC JTAG Reset is <*>. Temperature Mask is <*>. <*> temperature error. Temperature Limit Error Latch is <*>. PGOOD is <*>. PGOOD error latch is <*>. MPGOOD is <*>. MPGOOD error latch is <*>. The <*> volt rail is <*>. The <*> volt rail is <*>.",171,0,0.4,False,0,0,1,171
+Node card status: no ALERTs are active. Clock Mode is <*>. Clock Select is <*>. Phy JTAG Reset is <*>. ASIC JTAG Reset is <*>. Temperature Mask is <*>. No temperature error. Temperature Limit Error Latch is <*>. PGOOD IS <*>. PGOOD ERROR LATCH IS <*>. MPGOOD IS <*>. MPGOOD ERROR LATCH IS <*>. The <*> volt rail is <*>. THE <*> VOLT RAIL IS <*>.,3,0,0.6,False,0,0,1,3
+NodeCard VPD chip is not accessible,1,0,1.0,False,0,0,1,1
+NodeCard VPD is corrupt,10,0,1.0,False,0,0,1,10
+NodeCard is not fully functional,60,0,1.0,True,0,0,1,60
+NodeCard power module <*> is not accessible,230,0,1.0,True,0,0,1,230
+NodeCard temperature sensor chip <*> is not accessible,5,0,1.0,False,0,0,1,5
+Power Good signal deactivated: <*>. A service action may be required.,94,0,1.0,False,12,6,7,82
+Power deactivated: <*>,192,0,1.0,False,72,6,7,120
+"PrepareForService is being done on this Midplane (mLctn(<*>), mCardSernum(<*>), iWhichCardsToPwrOff(<*>)) by <*>",48,0,1.0,False,0,0,1,48
+"PrepareForService shutting down NodeCard(mLctn(<*>), mCardSernum(<*>), mLp(<*>), mIp(<*>), mType(<*>)) as part of Service Action <*>",1522,0,1.0,False,1050,245,246,472
+"Problem communicating with service card, ido chip: <*>. java.io.IOException: Could not find EthernetSwitch on port:address <*>",166,0,1.0,False,0,0,1,166
+"Problem reading the ethernet arl entries fro the service card: <*>: while executing I2C Operation caught <*>: Communication error: (DirectIDo for <*> object [<*> with image version <*> and card type <*>] is in state = <*>, sequenceNumberIsOk = <*>, ExpectedSequenceNumber = <*>, Reply Sequence Number = <*>, timedOut = <*>, retries = <*>, timeout = <*>, Expected Op Command = <*>, Actual Op Reply = <*>, Expected Sync Command = <*>, Actual Sync Reply = <*>)",4,0,0.6,False,0,0,1,4
+Running as background command,70,0,1.0,False,0,0,1,70
+SerialNumber(<*>) IpAddress(<*>) Status(<*>),64,0,1.0,False,0,0,1,64
+Special Purpose Registers:,68,0,1.0,True,0,0,1,68
+Starting SystemController,71,0,1.0,False,0,0,1,71
+Target=<*> Message=Pll failed to lock,3,0,0.8,False,0,0,1,3
+Target=<*>/JTAG/<*> Message=<*>,72,7,0.0,False,41,5,8,28
+Temperature Over Limit on link card,972,0,1.0,False,0,0,1,972
+Torus non-recoverable error DCRs follow.,10,0,1.0,False,0,0,1,10
+address parity error..<*>,47,0,1.0,False,0,0,1,47
+auxiliary processor.........................<*>,8419,0,1.0,False,0,0,1,8419
+ax=<*>,13,0,1.0,True,0,0,1,13
+byte ordering exception.....................<*>,8102,0,0.8,False,0,0,1,8102
+capture valid.........<*>,47,0,1.0,False,0,0,1,47
+chip select...........<*>,47,0,1.0,False,0,0,1,47
+ciod: Error creating node map from file <*>: Argument list too long,8,0,1.0,False,0,0,1,8
+ciod: Error creating node map from file <*>: Bad file descriptor,1936,0,1.0,False,912,4,5,1024
+ciod: Error creating node map from file <*>: Block device required,1016,0,1.0,False,176,2,6,536
+ciod: Error creating node map from file <*>: Device or resource busy,512,0,1.0,False,0,0,1,512
+ciod: Error creating node map from file <*>: No child processes,320,0,1.0,False,0,0,3,256
+ciod: Error creating node map from file <*>: No such file or directory,24,0,1.0,False,0,0,1,24
+ciod: Error creating node map from file <*>: Permission denied,1272,0,1.0,False,688,4,6,576
+"ciod: Error loading <*>: invalid or missing program image, Exec format error",22032,0,1.0,False,0,0,5,20480
+"ciod: Error loading <*>: invalid or missing program image, No such file or directory",47504,0,1.0,False,26416,41,111,4032
+"ciod: Error loading <*>: invalid or missing program image, Permission denied",43040,0,1.0,False,7032,8,39,5120
+"ciod: Error loading <*>: program image too big, <*> > <*>",1512,0,1.0,False,368,8,11,1024
+ciod: Error reading message prefix after LOAD_MESSAGE on CioStream socket to <*>: Link has been severed,15273,0,1.0,False,0,0,1,15273
+"ciod: Error reading message prefix on CioStream socket to <*>, Connection reset by peer",2256,0,1.0,False,0,0,1,2256
+"ciod: Error reading message prefix on CioStream socket to <*>, Connection timed out",1991,0,1.0,False,0,0,1,1991
+"ciod: Error reading message prefix on CioStream socket to <*>, Link has been severed",26546,0,1.0,False,0,0,1,26546
+"ciod: In packet from node <*> (<*>), message code <*> is not <*> or <*> (softheader=<*>)",176,0,0.8,False,75,7,8,101
+ciod: LOGIN chdir(<*>) failed: Input/output error,816,0,1.0,False,0,0,1,816
+ciod: LOGIN chdir(<*>) failed: No such file or directory,43647,0,1.0,False,7554,54,89,11088
+ciod: LOGIN chdir(<*>) failed: Permission denied,440,0,1.0,False,112,1,5,192
+ciod: Message code <*> is not <*> or <*>,2278,0,1.0,False,0,0,1,2278
+ciod: Missing or invalid fields on line <*> of node map file <*>,2048,0,1.0,False,0,0,2,1024
+"ciod: Received signal <*>, code=<*>, errno=<*>, address=<*>",39457,0,1.0,False,0,0,1,39457
+ciod: T coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>,1016,1016,1.0,True,176,2,6,536
+ciod: Unexpected eof at line <*> of node map file <*>,328,0,1.0,False,0,0,4,256
+ciod: X coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>,168,168,1.0,True,16,1,3,128
+ciod: Y coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>,1272,0,1.0,False,688,4,6,576
+ciod: Z coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>,1056,1056,1.0,True,512,1,3,512
+ciod: cpu <*> at treeaddr <*> sent unrecognized message <*>,2569,0,1.0,False,0,0,1,2569
+ciod: duplicate canonical-rank <*> to logical-rank <*> mapping at line <*> of node map file <*>,512,0,1.0,False,0,0,1,512
+"ciod: for node <*>, incomplete data written to core file <*>",38,0,1.0,False,0,0,1,38
+"ciod: for node <*>, read continuation request but ioState is <*>",395,0,1.0,False,0,0,1,395
+ciod: generated <*> core files for program <*>,62484,0,1.0,False,22296,55,104,12480
+ciod: pollControlDescriptors: Detected the debugger died.,6443,0,1.0,False,0,0,1,6443
+ciodb exited abnormally due to signal: <*>,23,0,1.0,False,0,0,1,23
+ciodb exited normally with exit code <*>,2,0,1.0,False,0,0,1,2
+ciodb has been restarted.,129,0,1.0,False,0,0,1,129
+close EDRAM pages as soon as possible....<*>,48,0,1.0,False,0,0,1,48
+"com.ibm.bgldevices.BulkPowerModule with VPD of com.ibm.bgldevices.BulkPowerModule$VpdReply: IBM Part Number: <*>, Vendor: <*>, Vendor Serial Number: <*>, Assembly Revision: <*>",4,0,0.4,False,0,0,1,4
+command manager unit summary.....................<*>,47,0,1.0,False,0,0,1,47
+core configuration register: <*>,6431,0,1.0,False,0,0,1,6431
+correctable error detected in EDRAM bank <*>.....<*>,94,0,1.0,False,0,0,1,94
+correctable error detected in directory <*>......<*>,94,0,1.0,False,0,0,1,94
+correctable error.....<*>,47,0,0.8,False,0,0,1,47
+critical input interrupt (unit=<*> bit=<*>): warning for torus <*> wire,5437,0,1.0,False,0,0,1,5437
+"critical input interrupt (unit=<*> bit=<*>): warning for torus <*> wire, suppressing further interrupts of same type",2314,0,1.0,False,0,0,1,2314
+critical input interrupt (unit=<*> bit=<*>): warning for tree <*> wire,1236,0,0.6,True,0,0,1,1236
+"critical input interrupt (unit=<*> bit=<*>): warning for tree <*> wire, suppressing further interrupts of same type",339,339,1.0,True,0,0,1,339
+"critical input interrupt (unit=<*> bit=<*>): warning for tree A1 wire, suppressing further interrupts of same type",145,145,0.4,True,0,0,1,145
+critical input interrupt (unit=<*> bit=<*>): warning for tree C1 wire,1009,1009,0.8,True,0,0,1,1009
+"critical input interrupt (unit=<*> bit=<*>): warning for tree C1 wire, suppressing further interrupts of same type",748,0,1.0,False,0,0,1,748
+critical input interrupt enable...<*>,6559,0,1.0,False,0,0,1,6559
+d-cache flush parity error.......<*>,294,0,0.6,False,0,0,1,294
+d-cache search parity error.......<*>,294,0,1.0,False,0,0,1,294
+data TLB error interrupt,152734,0,1.0,False,0,0,1,152734
+data address space................<*>,6503,0,0.8,False,0,0,1,6503
+data cache flush parity error detected. attempting to correct,65,0,1.0,True,0,0,1,65
+data cache search parity error detected. attempting to correct,13941,0,1.0,False,0,0,1,13941
+data read plb error..............<*>,297,0,1.0,False,0,0,1,297
+data storage interrupt,63493,0,1.0,False,0,0,1,63493
+data store interrupt caused by dcbf.........<*>,9823,0,1.0,False,0,0,1,9823
+data store interrupt caused by icbi.........<*>,9823,0,1.0,False,0,0,1,9823
+data write plb error.............<*>,296,0,0.8,False,0,0,1,296
+dbcr0=<*> dbsr=<*> ccr0=<*>,68,0,1.0,False,0,0,1,68
+"ddr: Unable to steer rank=<*>, symbol=<*> - rank is already steering symbol <*>. Due to multiple symbols being over the correctable",23,0,1.0,False,0,0,1,23
+"ddr: Unable to steer rank=<*>, symbol=<*> - rank is already steering symbol <*>. Due to multiple symbols being over the correctable error threshold, consider replacing the card",197,0,1.0,False,0,0,1,197
+ddr: activating redundant bit steering for next allocation: rank=<*> symbol=<*>,492,0,1.0,False,0,0,1,492
+ddr: activating redundant bit steering: rank=<*> symbol=<*>,1314,0,1.0,False,0,0,1,1314
+"ddr: excessive soft failures, consider replacing the card",41,0,1.0,False,0,0,1,41
+"dear <*> (<*> RAS KERNEL INFO Kernel detected <*> integer alignment exceptions (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*> (<*>) iar <*>, dear <*>",2,0,0.4,False,0,0,1,2
+debug interrupt enable............<*>,6521,0,1.0,False,0,0,1,6521
+debug wait enable.................<*>,6524,0,0.8,False,0,0,1,6524
+disable all access to cache directory....<*>,48,0,1.0,False,0,0,1,48
+disable apu instruction broadcast........<*>,2396,0,1.0,False,0,0,1,2396
+disable flagging of DDR UE's as major internal error.<*>,47,0,1.0,False,0,0,1,47
+disable speculative access...............<*>,48,0,1.0,False,0,0,1,48
+disable store gathering..................<*>,6495,0,1.0,False,0,0,1,6495
+disable trace broadcast..................<*>,2393,0,1.0,False,0,0,1,2393
+disable write lines <*>..................<*>,48,0,1.0,False,0,0,1,48
+divide-by-zero exception.................<*>,68,0,0.6,False,0,0,1,68
+enable divide-by-zero exceptions.........<*>,68,0,1.0,False,0,0,1,68
+enable inexact exceptions...............<*>,68,0,1.0,False,0,0,1,68
+enable invalid operation exceptions......<*>,68,0,1.0,False,0,0,1,68
+enable non-IEEE mode.....................<*>,68,0,0.8,False,0,0,1,68
+enable overflow exceptions..............<*>,68,0,1.0,False,0,0,1,68
+enable underflow exceptions.............<*>,68,0,1.0,False,0,0,1,68
+enabled exception summary...............<*>,68,0,1.0,False,0,0,1,68
+"error threshold, consider replacing the card",23,0,1.0,False,0,0,1,23
+exception summary........................<*>,68,0,0.8,False,0,0,1,68
+exception syndrome register: <*>,18013,0,1.0,False,0,0,1,18013
+external input interrupt (unit=<*> bit=<*>): <*> tree receiver <*> in resynch mode,1,0,1.0,False,0,0,1,1
+external input interrupt (unit=<*> bit=<*>): number of corrected SRAM errors has exceeded threshold,39,0,1.0,False,0,0,1,39
+"external input interrupt (unit=<*> bit=<*>): number of corrected SRAM errors has exceeded threshold, suppressing further interrupts of same type",57,0,1.0,False,0,0,1,57
+external input interrupt (unit=<*> bit=<*>): torus sender <*> retransmission error was corrected,1322,0,1.0,False,0,0,1,1322
+external input interrupt (unit=<*> bit=<*>): tree header with no target waiting,1,0,1.0,False,0,0,1,1
+external input interrupt (unit=<*> bit=<*>): uncorrectable torus error,10,0,1.0,False,0,0,1,10
+external input interrupt enable...<*>,6556,0,1.0,True,0,0,1,6556
+floating point instr. enabled.....<*>,6541,0,1.0,False,0,0,1,6541
+floating point operation....................<*>,9824,0,0.8,False,0,0,1,9824
+floating pt ex mode <*> enable......<*>,13044,0,1.0,False,0,0,1,13044
+force load/store alignment..............<*>,2389,0,1.0,False,0,0,1,2389
+fraction inexact.........................<*>,68,0,1.0,False,0,0,1,68
+fraction rounded.........................<*>,68,0,1.0,False,0,0,1,68
+general purpose registers:,2318,0,1.0,False,0,0,1,2318
+generating core.<*>,1706751,0,1.0,False,0,0,1,1706751
+guaranteed data cache block touch........<*>,2389,0,1.0,False,0,0,1,2389
+guaranteed instruction cache block touch.<*>,2390,0,1.0,False,0,0,1,2390
+i-cache parity error..............<*>,296,0,1.0,False,0,0,1,296
+iar <*> dear <*>,442966,0,1.0,False,0,0,1,442966
+icache prefetch depth....................<*>,2389,0,1.0,False,0,0,1,2389
+idoproxy communication failure: socket closed,41,0,1.0,False,0,0,1,41
+idoproxy exited normally with exit code <*>,1,0,1.0,True,0,0,1,1
+idoproxydb has been started: $Name: <*> $ Input parameters: -enableflush -loguserinfo db.properties <*>,114,0,0.0,False,0,0,1,114
+idoproxydb hit ASSERT condition: ASSERT expression=<*> Source file=<*> Source line=<*> Function=<*>,84253,0,1.0,False,85,3,4,84168
+imprecise machine check...........<*>,289,0,1.0,False,0,0,1,289
+inexact exception........................<*>,68,0,0.6,False,0,0,1,68
+instruction address: <*>,57733,6506,1.0,False,6506,1,2,51227
+instruction cache parity error corrected,105924,0,1.0,False,0,0,1,105924
+instruction plb error.............<*>,298,0,1.0,False,0,0,1,298
+interrupt threshold...<*>,94,0,1.0,False,0,0,1,94
+invalid (Inf-Inf)........................<*>,136,0,0.6,False,0,0,1,136
+invalid (SNAN)..........................<*>,68,68,0.6,True,0,0,1,68
+invalid (compare).......................<*>,68,68,1.0,True,0,0,1,68
+invalid operation exception (int cnvt)...<*>,68,0,1.0,False,0,0,1,68
+invalid operation exception (software)...<*>,68,0,1.0,False,0,0,1,68
+invalid operation exception (sqrt).......<*>,68,0,0.8,False,0,0,1,68
+invalid operation exception summary......<*>,68,0,1.0,False,0,0,1,68
+job <*> timed out. Block freed.,306,0,1.0,False,0,0,1,306
+kernel panic,18,0,1.0,False,0,0,1,18
+lr:<*> cr:<*> xer:<*> ctr:<*>,2316,0,1.0,False,0,0,1,2316
+machine check enable..............<*>,6538,0,1.0,False,0,0,1,6538
+machine check interrupt,161,0,1.0,True,0,0,1,161
+machine check interrupt (bit=<*>): L2 DCU read error,3,0,1.0,False,0,0,1,3
+machine check interrupt (bit=<*>): L2 dcache unit read return parity error,8,0,1.0,False,0,0,1,8
+machine check interrupt (bit=<*>): L3 major internal error,57,0,1.0,False,0,0,1,57
+machine check interrupt (bit=<*>): Torus/Tree/GI read error <*>,2,0,1.0,False,0,0,1,2
+machine check status register: <*>,246,0,1.0,False,0,0,1,246
+machine check: i-fetch......................<*>,18017,0,1.0,False,0,0,1,18017
+machine state register: <*>,8459,0,1.0,False,0,0,1,8459
+mask..................<*>,47,0,1.0,True,0,0,1,47
+max number of outstanding prefetches.....<*>,48,0,1.0,False,0,0,1,48
+memory and bus summary...........................<*>,47,0,1.0,False,0,0,1,47
+memory manager / command manager address parity..<*>,47,0,1.0,False,0,0,1,47
+memory manager RMW buffer parity.................<*>,47,0,1.0,False,0,0,1,47
+memory manager address error.....................<*>,47,0,1.0,False,0,0,1,47
+memory manager address parity error..............<*>,47,0,1.0,False,0,0,1,47
+memory manager miscompare........................<*>,47,0,1.0,False,0,0,1,47
+memory manager refresh contention................<*>,47,0,1.0,False,0,0,1,47
+memory manager refresh counter timeout...........<*>,47,0,1.0,False,0,0,1,47
+memory manager store buffer parity...............<*>,47,0,1.0,False,0,0,1,47
+memory manager strobe gate.......................<*>,47,0,1.0,False,0,0,1,47
+memory manager uncorrectable error...............<*>,47,0,1.0,False,0,0,1,47
+minus denormalized number...............<*>,68,0,1.0,False,0,0,1,68
+minus inf...............................<*>,68,0,1.0,False,0,0,1,68
+minus normalized number.................<*>,68,0,1.0,False,0,0,1,68
+miscompare............<*>,47,0,1.0,True,0,0,1,47
+mmcs_db_server has been started: <*>,90,0,1.0,True,18,1,3,56
+monitor caught <*>: while executing <*> caught <*>: <*> and is stopping,190,0,0.0,False,73,1,2,117
+msr=<*> dear=<*> esr=<*> fpscr=<*>,68,0,1.0,False,0,0,1,68
+no ethernet link,14,0,1.0,False,0,0,1,14
+number of correctable errors detected in L3 EDRAMs........<*>,47,0,1.0,False,0,0,1,47
+number of correctable errors detected in L3 directories...<*>,47,0,1.0,False,0,0,1,47
+number of lines with parity errors written to L3 EDRAMs...<*>,47,0,1.0,False,0,0,1,47
+parity error in bank <*>.........................<*>,94,0,1.0,False,0,0,1,94
+parity error in read queue <*>...................<*>,94,0,1.0,False,0,0,1,94
+parity error.......<*>,1,0,1.0,False,0,0,1,1
+plus denormalized number.................<*>,68,0,0.8,False,0,0,1,68
+plus infinity...........................<*>,68,0,1.0,False,0,0,1,68
+plus normalized number..................<*>,68,0,1.0,False,0,0,1,68
+plus zero...............................<*>,68,0,1.0,False,0,0,1,68
+power module status fault detected on node card. status registers are: <*>,4,0,1.0,False,0,0,1,4
+prefetch depth for core <*>...............<*>,96,0,0.8,False,0,0,1,96
+"problem state (<*>=sup,<*>=usr).......<*>",6546,0,1.0,False,0,0,1,6546
+program,1,0,1.0,True,0,0,1,1
+program interrupt,3667,0,1.0,False,0,0,1,3667
+program interrupt: fp compare..............<*>,8102,0,1.0,False,0,0,1,8102
+program interrupt: fp cr field ............<*>,8102,0,1.0,False,0,0,1,8102
+program interrupt: fp cr update............<*>,8102,0,1.0,False,0,0,1,8102
+program interrupt: illegal instruction.....<*>,13920,0,1.0,False,0,0,1,13920
+program interrupt: imprecise exception......<*>,8102,0,0.6,False,0,0,1,8102
+program interrupt: privileged instruction...<*>,9824,0,1.0,False,0,0,1,9824
+program interrupt: trap instruction.........<*>,9824,0,1.0,False,0,0,1,9824
+program interrupt: unimplemented operation.<*>,8102,0,0.6,False,0,0,1,8102
+quiet NaN...............................<*>,68,0,0.4,False,0,0,1,68
+qw trapped...........<*>,47,0,0.8,False,0,0,1,47
+regctl scancom interface.........................<*>,47,0,1.0,False,0,0,1,47
+reserved.................................<*>,68,0,1.0,True,0,0,1,68
+round nearest...........................<*>,68,0,0.8,False,0,0,1,68
+round toward +infinity..................<*>,136,68,1.0,False,0,0,1,136
+round toward zero.......................<*>,68,0,1.0,True,0,0,1,68
+"rror threshold, consider replacing the card",22,0,1.0,True,0,0,1,22
+rts internal error,2187,0,1.0,False,0,0,1,2187
+rts panic! - stopping execution,3983,0,1.0,False,0,0,1,3983
+rts tree/torus link training failed: wanted: <*> got: <*>,605,0,1.0,False,0,0,1,605
+rts: bad message header: cpu <*> invalid (softheader=<*> <*> <*> <*>) PSR0=<*> PSR1=<*> PRXF=<*> PIXF=<*>,619,0,1.0,False,13,1,2,606
+rts: bad message header: expecting type <*> instead of type <*> (softheader=<*> <*> <*> <*>) PSR0=<*> PSR1=<*> PRXF=<*> PIXF=<*>,1146,0,1.0,False,0,0,1,1146
+rts: bad message header: index <*> greater than total <*> (softheader=<*> <*> <*> <*>) PSR0=<*> PSR1=<*> PRXF=<*> PIXF=<*>,238,0,0.8,False,0,0,1,238
+rts: kernel terminated for reason <*>,18587,0,1.0,False,0,0,1,18587
+"rts: kernel terminated for reason <*>: bad message header: expecting type <*>, type=<*>, cpu=<*>, index=<*>, total=<*>",1139,1139,1.0,False,0,0,1,1139
+"rts: kernel terminated for reason <*>: bad message header: invalid cpu, type=<*>, cpu=<*>, index=<*>, total=<*>",3334,3334,1.0,False,0,0,1,3334
+"rts: kernel terminated for reason <*>: bad message header: too many packets, type=<*>, cpu=<*>, index=<*>, total=<*>,",278,278,1.0,False,8,2,3,270
+shutdown complete,99,0,1.0,False,0,0,1,99
+size of DDR we are caching...............<*> (<*>),48,0,1.0,False,0,0,1,48
+size of scratchpad portion of L3.........<*> (<*>),48,0,1.0,False,0,0,1,48
+special purpose registers:,2316,0,1.0,True,0,0,1,2316
+start flushing..........................<*>,48,0,1.0,False,0,0,1,48
+start initialization....................<*>,48,0,0.6,False,0,0,1,48
+start prefetching.......................<*>,48,0,1.0,False,0,0,1,48
+start retagging.........................<*>,48,0,0.4,False,0,0,1,48
+state machine...................................<*>,47,0,1.0,False,0,0,1,47
+store operation.............................<*>,9824,0,0.6,False,0,0,1,9824
+summary...........................<*>,244,0,1.0,False,0,0,1,244
+suppressing further interrupts of same type,7694,0,1.0,False,0,0,1,7694
+symbol................<*>,47,0,1.0,True,0,0,1,47
+this link card is not fully functional,22,0,1.0,False,0,0,1,22
+tlb error.........................<*>,296,0,1.0,False,0,0,1,296
+total of <*> ddr error(s) detected and corrected,28485,0,1.0,False,0,0,1,28485
+total of <*> ddr error(s) detected and corrected over <*> seconds,10415,0,1.0,False,0,0,1,10415
+turn on hidden refreshes.................<*>,48,0,1.0,False,0,0,1,48
+uncorrectable error detected in EDRAM bank <*>...<*>,94,0,1.0,False,0,0,1,94
+uncorrectable error detected in directory <*>....<*>,94,0,1.0,False,0,0,1,94
+uncorrectable error detected in external DDR...<*>,47,0,1.0,False,0,0,1,47
+underflow exception.....................<*>,68,0,1.0,False,0,0,1,68
+wait state enable................<*>,6745,0,0.8,False,0,0,1,6745
+write buffer commit threshold............<*>,48,0,1.0,False,0,0,1,48
+x=<*>,2,0,1.0,True,0,0,1,2

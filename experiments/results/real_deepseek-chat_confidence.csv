@@ -1,0 +1,6 @@
+dataset,variant,templates,wrong_templates,lines,wrong_lines,queries,inconsistent_queries,auroc,cache_caused_wrong,cache_caused_flagged,llm_caused_wrong,llm_caused_flagged,random@5,frequency@5,consistency@5,upper_bound@5,random@10,frequency@10,consistency@10,upper_bound@10,random@20,frequency@20,consistency@20,upper_bound@20
+OpenSSH,deepseek-chat,35,3,638947,734,35,0,0.5,237,0,497,0,105,0,0,734,210,4,4,734,419,734,734,734
+Hadoop,deepseek-chat,238,41,179993,29869,238,29,0.652,10678,0,19191,13363,628,10678,4887,21668,1255,16220,11328,26186,2510,20635,13283,29488
+BGL,deepseek-chat,328,78,4631261,142977,328,48,0.635,6741,159,136236,40689,2180,0,377,86238,4359,8,809,120227,8718,40453,9938,135437
+Linux,deepseek-chat,365,98,23921,2931,365,66,0.687,29,0,2902,261,40,1043,33,2310,80,2310,43,2427,161,2310,93,2567
+Mac,deepseek-chat,648,215,100314,28870,648,170,0.696,353,337,28517,14021,223,0,66,6283,446,1382,1357,10032,891,6283,3822,15116

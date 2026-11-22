@@ -1,0 +1,402 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/OpenStack/OpenStack_full.log
+===========================================
+Line-0/207632: No match. 10.11.10.1 "GET /v2/54fadb412c4e40cdbaed9335e4c35a9e/servers/detail HTTP/1.1" status: 200 len: 1583 time: 0.1919448
+queried_new_template:  <*> "GET <*> <*>" status: <*> len: <*> time: <*>
+===========================================
+Query times:  1
+===========================================
+Line-2/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Creating image
+queried_new_template:  [instance: <*>] Creating image
+===========================================
+Query times:  2
+===========================================
+Line-4/207632: No match. [instance: 2b590f10-49fd-4ec9-ae41-19596c2f4b25] VM Stopped (Lifecycle Event)
+queried_new_template:  [instance: <*>] VM Stopped (Lifecycle Event)
+===========================================
+Query times:  3
+===========================================
+Line-14/207632: No match. While synchronizing instance power states, found 1 instances in the database and 0 instances on the hypervisor.
+queried_new_template:  While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor.
+===========================================
+Query times:  4
+===========================================
+Line-21/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] VM Started (Lifecycle Event)
+queried_new_template:  [instance: <*>] VM Started (Lifecycle Event)
+===========================================
+Query times:  5
+===========================================
+Line-22/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] VM Paused (Lifecycle Event)
+queried_new_template:  [instance: <*>] VM Paused (Lifecycle Event)
+===========================================
+Query times:  6
+===========================================
+Line-23/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] During sync_power_state the instance has a pending task (spawning). Skip.
+queried_new_template:  [instance: <*>] During sync_power_state the instance has a pending task (spawning). Skip.
+===========================================
+Query times:  7
+===========================================
+Line-24/207632: No match. image 0673dd71-34c5-4fbb-86c4-40623fbe45b4 at (/var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742): checking
+queried_new_template:  image <*> at (<*>): checking
+===========================================
+Query times:  8
+===========================================
+Line-25/207632: No match. image 0673dd71-34c5-4fbb-86c4-40623fbe45b4 at (/var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742): in use: on this node 1 local, 0 on other nodes sharing this instance storage
+queried_new_template:  image <*> at (<*>): in use: on this node <*> local, <*> on other nodes sharing this instance storage
+===========================================
+Query times:  9
+===========================================
+Line-27/207632: No match. Active base files: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742
+queried_new_template:  Active base files: <*>
+===========================================
+Query times:  10
+===========================================
+Line-40/207632: No match. Creating event network-vif-plugged:95fcdc5e-3159-4e86-968a-13a2a06e9e89 for instance 3edec1e4-9678-4a3a-a21b-a145a4ee5e61
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+queried_new_template:  Creating event <*> for instance <*>
+===========================================
+Query times:  11
+===========================================
+Line-41/207632: No match. 10.11.10.1 "POST /v2/e9746973ac574c6b8a9e8857f56a7608/os-server-external-events HTTP/1.1" status: 200 len: 380 time: 0.0929029
+queried_new_template:  <*> "POST <*> <*>" status: <*> len: <*> time: <*>
+===========================================
+Query times:  12
+===========================================
+Line-42/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] VM Resumed (Lifecycle Event)
+queried_new_template:  [instance: <*>] VM Resumed (Lifecycle Event)
+===========================================
+Query times:  13
+===========================================
+Line-43/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Instance spawned successfully.
+queried_new_template:  [instance: <*>] Instance spawned successfully.
+===========================================
+Query times:  14
+===========================================
+Line-44/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Took 20.58 seconds to spawn the instance on the hypervisor.
+queried_new_template:  [instance: <*>] Took <*> seconds to spawn the instance on the hypervisor.
+===========================================
+Query times:  15
+===========================================
+Line-47/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Took 21.38 seconds to build instance.
+queried_new_template:  [instance: <*>] Took <*> seconds to build instance.
+===========================================
+Query times:  16
+===========================================
+Line-56/207632: No match. 10.11.10.1 "DELETE /v2/54fadb412c4e40cdbaed9335e4c35a9e/servers/3edec1e4-9678-4a3a-a21b-a145a4ee5e61 HTTP/1.1" status: 204 len: 203 time: 0.2484462
+queried_new_template:  <*> "DELETE <*> <*>" status: <*> len: <*> time: <*>
+===========================================
+Query times:  17
+===========================================
+Line-58/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Terminating instance
+queried_new_template:  [instance: <*>] Terminating instance
+===========================================
+Query times:  18
+===========================================
+Line-61/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Instance destroyed successfully.
+queried_new_template:  [instance: <*>] Instance destroyed successfully.
+===========================================
+Query times:  19
+===========================================
+Line-63/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Deleting instance files /var/lib/nova/instances/3edec1e4-9678-4a3a-a21b-a145a4ee5e61_del
+queried_new_template:  [instance: <*>] Deleting instance files <*>
+===========================================
+Query times:  20
+===========================================
+Line-64/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Deletion of /var/lib/nova/instances/3edec1e4-9678-4a3a-a21b-a145a4ee5e61_del complete
+queried_new_template:  [instance: <*>] Deletion of <*> complete
+===========================================
+Query times:  21
+===========================================
+Line-65/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Took 0.99 seconds to destroy the instance on the hypervisor.
+queried_new_template:  [instance: <*>] Took <*> seconds to destroy the instance on the hypervisor.
+===========================================
+Query times:  22
+===========================================
+Line-69/207632: No match. [instance: 3edec1e4-9678-4a3a-a21b-a145a4ee5e61] Took 0.47 seconds to deallocate network for instance.
+queried_new_template:  [instance: <*>] Took <*> seconds to deallocate network for instance.
+===========================================
+Query times:  23
+===========================================
+Line-72/207632: No match. HTTP exception thrown: No instances found for any event
+queried_new_template:  HTTP exception thrown: No instances found for any event
+===========================================
+Query times:  24
+===========================================
+Line-74/207632: No match. Unknown base file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742
+queried_new_template:  Unknown base file: <*>
+===========================================
+Query times:  25
+===========================================
+Line-75/207632: No match. Removable base files: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742
+queried_new_template:  Removable base files: <*>
+===========================================
+Query times:  26
+===========================================
+Line-76/207632: No match. Removing base or swap file: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742
+queried_new_template:  Removing base or swap file: <*>
+===========================================
+Query times:  27
+===========================================
+Line-79/207632: No match. [instance: 3416d0fa-6f0f-41ce-9c0a-59ae9a735da8] Attempting claim: memory 2048 MB, disk 20 GB, vcpus 1 CPU
+queried_new_template:  [instance: <*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU
+===========================================
+Query times:  28
+===========================================
+Line-80/207632: No match. [instance: 3416d0fa-6f0f-41ce-9c0a-59ae9a735da8] Total memory: 64172 MB, used: 512.00 MB
+queried_new_template:  [instance: <*>] Total memory: <*> MB, used: <*> MB
+===========================================
+Query times:  29
+===========================================
+Line-81/207632: No match. [instance: 3416d0fa-6f0f-41ce-9c0a-59ae9a735da8] memory limit: 96258.00 MB, free: 95746.00 MB
+queried_new_template:  [instance: <*>] memory limit: <*> MB, free: <*> MB
+===========================================
+Query times:  30
+===========================================
+Line-82/207632: No match. [instance: 3416d0fa-6f0f-41ce-9c0a-59ae9a735da8] Total disk: 15 GB, used: 0.00 GB
+queried_new_template:  [instance: <*>] Total disk: <*> GB, used: <*> GB
+===========================================
+Query times:  31
+===========================================
+Line-83/207632: No match. [instance: 3416d0fa-6f0f-41ce-9c0a-59ae9a735da8] disk limit not specified, defaulting to unlimited
+queried_new_template:  [instance: <*>] disk limit not specified, defaulting to unlimited
+===========================================
+Query times:  32
+===========================================
+Line-84/207632: No match. [instance: 3416d0fa-6f0f-41ce-9c0a-59ae9a735da8] Total vcpu: 16 VCPU, used: 0.00 VCPU
+queried_new_template:  [instance: <*>] Total vcpu: <*> VCPU, used: <*> VCPU
+===========================================
+Query times:  33
+===========================================
+Line-85/207632: No match. [instance: 3416d0fa-6f0f-41ce-9c0a-59ae9a735da8] vcpu limit not specified, defaulting to unlimited
+queried_new_template:  [instance: <*>] vcpu limit not specified, defaulting to unlimited
+===========================================
+Query times:  34
+===========================================
+Line-86/207632: No match. [instance: 3416d0fa-6f0f-41ce-9c0a-59ae9a735da8] Claim successful
+queried_new_template:  [instance: <*>] Claim successful
+===========================================
+Query times:  35
+===========================================
+Line-97/207632: No match. Auditing locally available compute resources for node cp-1.slowvm1.tcloud-pg0.utah.cloudlab.us
+queried_new_template:  Auditing locally available compute resources for node <*>
+===========================================
+Query times:  36
+===========================================
+Line-98/207632: No match. Total usable vcpus: 16, total allocated vcpus: 1
+queried_new_template:  Total usable vcpus: <*>, total allocated vcpus: <*>
+===========================================
+Query times:  37
+===========================================
+Line-99/207632: No match. Final resource view: name=cp-1.slowvm1.tcloud-pg0.utah.cloudlab.us phys_ram=64172MB used_ram=2560MB phys_disk=15GB used_disk=20GB total_vcpus=16 used_vcpus=1 pci_stats=[]
+queried_new_template:  Final resource view: name=<*> phys_ram=<*> used_ram=<*> phys_disk=<*> used_disk=<*> total_vcpus=<*> used_vcpus=<*> pci_stats=<*>
+===========================================
+Query times:  38
+===========================================
+Line-100/207632: No match. Compute_service record updated for cp-1.slowvm1.tcloud-pg0.utah.cloudlab.us:cp-1.slowvm1.tcloud-pg0.utah.cloudlab.us
+queried_new_template:  Compute_service record updated for <*>
+===========================================
+Query times:  39
+===========================================
+Line-228/207632: No match. Successfully synced instances from host 'cp-1.slowvm1.tcloud-pg0.utah.cloudlab.us'.
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+LLM call failed (RateLimitError), retry 5
+queried_new_template:  Successfully synced instances from host '<*>'.
+===========================================
+Query times:  40
+===========================================
+Line-484/207632: No match. The instance sync for host 'cp-1.slowvm1.tcloud-pg0.utah.cloudlab.us' did not match. Re-created its InstanceList.
+queried_new_template:  The instance sync for host <*> did not match. Re-created its InstanceList.
+===========================================
+Query times:  41
+===========================================
+Line-905/207632: No match. Base or swap file too young to remove: /var/lib/nova/instances/_base/a489c868f0c37da93b76227c91bb03908ac0e742
+queried_new_template:  Base or swap file too young to remove: <*>
+===========================================
+Query times:  42
+===========================================
+Line-1578/207632: No match. couldn't obtain the vcpu count from domain id: b93203d4-c79b-41fe-8090-5f2b89b0d081, exception: Requested operation is not valid: cpu affinity is not supported
+queried_new_template:  couldn't obtain the vcpu count from domain id: <*>, exception: Requested operation is not valid: cpu affinity is not supported
+===========================================
+Query times:  43
+===========================================
+Line-2814/207632: No match. Running instance usage audit for host cp-1.slowvm1.tcloud-pg0.utah.cloudlab.us from 2017-05-15 01:00:00 to 2017-05-15 02:00:00. 88 instances.
+queried_new_template:  Running instance usage audit for host <*> from <*> to <*>. <*> instances.
+===========================================
+Query times:  44
+Finished processing line:  41526
+===========================================
+Line-45611/207632: No match. Error during ComputeManager._run_image_cache_manager_pass
+queried_new_template:  Error during ComputeManager._run_image_cache_manager_pass
+===========================================
+Query times:  45
+===========================================
+Line-70717/207632: No match. Bad response code while validating token: 503
+queried_new_template:  Bad response code while validating token: <*>
+===========================================
+Query times:  46
+===========================================
+Line-70718/207632: No match. Identity response: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+queried_new_template:  Identity response: <*>
+===========================================
+Query times:  47
+===========================================
+Line-70719/207632: No match. Unable to validate token: Failed to fetch token data from identity server
+queried_new_template:  Unable to validate token: Failed to fetch token data from identity server
+===========================================
+Query times:  48
+Finished processing line:  83052
+Finished processing line:  124578
+Finished processing line:  166104
+Finished processing line:  207630
+Total query:  48
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:02:08.929477]
+
+=== Evaluation on OpenStack ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_kimi-k3/OpenStack_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/48 [00:00<?, ?it/s] 56%|█████▋    | 27/48 [00:00<00:00, 260.74it/s]100%|██████████| 48/48 [00:00<00:00, 265.68it/s]
+Grouping_Accuracy (GA): 1.0000, FGA: 1.0000,
+Grouping Accuracy calculation done. [Time taken: 0.232]
+Parsing_Accuracy (PA): 0.9999
+Parsing Accuracy calculation done. [Time taken: 0.012]
+  0%|          | 0/48 [00:00<?, ?it/s]100%|██████████| 48/48 [00:00<00:00, 5928.87it/s]
+PTA: 0.9583, RTA: 0.9583 FTA: 0.9583
+Identify : 48, Groundtruth : 48
+Template-level accuracy calculation done. [Time taken: 0.040]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 13909,
+      "completion_tokens": 983
+    }
+  },
+  "Hadoop": {
+    "queries": 240,
+    "post_process_calls": 240,
+    "add_calls": 240,
+    "add_insert=True": 240,
+    "add_with_relevant": 212,
+    "llm": {
+      "calls": 238,
+      "prompt_tokens": 101734,
+      "completion_tokens": 6323,
+      "retries": 1
+    }
+  },
+  "BGL": {
+    "queries": 333,
+    "post_process_calls": 334,
+    "add_calls": 333,
+    "add_insert=True": 333,
+    "add_with_relevant": 329,
+    "llm": {
+      "calls": 325,
+      "prompt_tokens": 114893,
+      "completion_tokens": 9171,
+      "retries": 2
+    }
+  },
+  "Linux": {
+    "queries": 360,
+    "post_process_calls": 360,
+    "add_calls": 360,
+    "add_insert=True": 360,
+    "add_with_relevant": 358,
+    "llm": {
+      "calls": 353,
+      "prompt_tokens": 116152,
+      "completion_tokens": 8291
+    }
+  },
+  "Mac": {
+    "queries": 681,
+    "post_process_calls": 683,
+    "add_calls": 681,
+    "add_insert=True": 681,
+    "add_with_relevant": 675,
+    "llm": {
+      "cache_hits": 117,
+      "calls": 552,
+      "prompt_tokens": 227346,
+      "completion_tokens": 20347,
+      "retries": 19
+    }
+  },
+  "Apache": {
+    "queries": 29,
+    "post_process_calls": 29,
+    "add_calls": 29,
+    "add_insert=True": 29,
+    "add_with_relevant": 16,
+    "llm": {
+      "calls": 29,
+      "prompt_tokens": 10107,
+      "completion_tokens": 705,
+      "retries": 5
+    }
+  },
+  "HPC": {
+    "queries": 75,
+    "post_process_calls": 75,
+    "add_calls": 75,
+    "add_insert=True": 75,
+    "add_with_relevant": 74,
+    "llm": {
+      "calls": 64,
+      "prompt_tokens": 21072,
+      "completion_tokens": 1520,
+      "retries": 14
+    }
+  },
+  "HealthApp": {
+    "queries": 160,
+    "post_process_calls": 160,
+    "add_calls": 160,
+    "add_insert=True": 160,
+    "add_with_relevant": 102,
+    "llm": {
+      "retries": 32,
+      "calls": 122,
+      "prompt_tokens": 42196,
+      "completion_tokens": 2972
+    }
+  },
+  "OpenStack": {
+    "queries": 48,
+    "post_process_calls": 48,
+    "add_calls": 48,
+    "add_insert=True": 48,
+    "add_with_relevant": 47,
+    "llm": {
+      "calls": 48,
+      "prompt_tokens": 22380,
+      "completion_tokens": 1284,
+      "retries": 9
+    }
+  }
+}
+  Dataset  parse_time  identified_templates  ground_templates    GA    PA   FGA   PTA   RTA   FTA
+  OpenSSH        -1.0                    35                38 0.748 1.000 0.877 0.943 0.868 0.904
+   Hadoop        -1.0                   240               236 0.915 0.897 0.954 0.842 0.856 0.849
+      BGL        -1.0                   333               320 0.920 0.978 0.922 0.802 0.834 0.818
+    Linux        -1.0                   360               338 0.410 0.181 0.914 0.756 0.805 0.779
+      Mac        -1.0                   681               626 0.881 0.699 0.883 0.620 0.674 0.646
+   Apache        -1.0                    29                29 1.000 0.999 1.000 0.897 0.897 0.897
+      HPC        -1.0                    75                74 0.873 0.998 0.980 0.920 0.932 0.926
+HealthApp        -1.0                   160               156 1.000 0.619 0.981 0.838 0.859 0.848
+OpenStack        -1.0                    48                48 1.000 1.000 1.000 0.958 0.958 0.958

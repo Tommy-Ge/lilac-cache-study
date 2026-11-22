@@ -1,0 +1,14 @@
+dataset,ds_mis,ds_cache,ds_llm,kimi_mis,kimi_cache,kimi_llm
+OpenSSH,237,237,0,237,237,0
+Hadoop,1856,1668,188,1909,1668,241
+BGL,15887,6514,9258,18059,6514,11539
+Linux,131,10,121,1613,10,1603
+Mac,3527,1,3417,3696,0,3586
+Apache,0,0,0,0,0,0
+HPC,344,0,344,28,0,28
+HealthApp,4,0,4,4,0,4
+OpenStack,0,0,0,0,0,0
+Proxifier,0,0,0,0,0,0
+Zookeeper,8,0,8,9,0,9
+HDFS,5,0,5,5,0,5
+Spark,2886,64,2820,2505,64,2441

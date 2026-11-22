@@ -1,0 +1,49 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+"<*> ""DELETE <*> <*>"" status: <*> len: <*> time: <*>",2064,0,1.0,True,100,95,96,1964
+"<*> ""GET <*> <*>"" status: <*> len: <*> time: <*>",90475,0,1.0,False,18696,27,124,67363
+"<*> ""POST <*> <*>"" status: <*> len: <*> time: <*>",6194,0,1.0,True,0,0,2,4129
+Active base files: <*>,12035,0,1.0,False,0,0,1,12035
+Auditing locally available compute resources for node <*>,1739,0,1.0,False,0,0,1,1739
+Bad response code while validating token: <*>,2,0,1.0,False,0,0,1,2
+Base or swap file too young to remove: <*>,995,0,1.0,False,0,0,1,995
+Compute_service record updated for <*>,1739,0,1.0,False,0,0,1,1739
+Creating event <*> for instance <*>,2065,0,0.4,False,192,176,177,1873
+Error during ComputeManager._run_image_cache_manager_pass,8,0,1.0,False,0,0,1,8
+Final resource view: name=<*> phys_ram=<*> used_ram=<*> phys_disk=<*> used_disk=<*> total_vcpus=<*> used_vcpus=<*> pci_stats=<*>,1739,0,1.0,False,0,0,1,1739
+HTTP exception thrown: No instances found for any event,2064,0,1.0,False,0,0,1,2064
+Identity response: <*>,2,0,1.0,False,0,0,1,2
+Removable base files: <*>,3059,0,1.0,True,0,0,1,3059
+Removing base or swap file: <*>,2064,0,1.0,False,0,0,1,2064
+Running instance usage audit for host <*> from <*> to <*>. <*> instances.,30,0,1.0,False,0,0,1,30
+Successfully synced instances from host '<*>'.,502,0,1.0,False,0,0,1,502
+The instance sync for host <*> did not match. Re-created its InstanceList.,364,0,1.0,False,0,0,1,364
+"Total usable vcpus: <*>, total allocated vcpus: <*>",1739,0,1.0,False,0,0,1,1739
+Unable to validate token: Failed to fetch token data from identity server,2,0,1.0,False,0,0,1,2
+Unknown base file: <*>,3059,0,1.0,False,0,0,1,3059
+"While synchronizing instance power states, found <*> instances in the database and <*> instances on the hypervisor.",45,0,1.0,False,0,0,1,45
+"[instance: <*>] Attempting claim: memory <*> MB, disk <*> GB, vcpus <*> CPU",2065,0,1.0,False,100,95,96,1965
+[instance: <*>] Claim successful,2065,0,1.0,False,100,95,96,1965
+[instance: <*>] Creating image,2066,0,1.0,False,100,95,96,1966
+[instance: <*>] Deleting instance files <*>,2064,0,1.0,False,100,95,96,1964
+[instance: <*>] Deletion of <*> complete,2064,0,1.0,False,100,95,96,1964
+[instance: <*>] During sync_power_state the instance has a pending task (spawning). Skip.,4049,0,1.0,False,194,95,96,3855
+[instance: <*>] Instance destroyed successfully.,2064,0,1.0,True,100,95,96,1964
+[instance: <*>] Instance spawned successfully.,2066,0,1.0,False,100,95,96,1966
+[instance: <*>] Terminating instance,2064,0,1.0,False,100,95,96,1964
+[instance: <*>] Took <*> seconds to build instance.,2066,0,1.0,False,100,95,96,1966
+[instance: <*>] Took <*> seconds to deallocate network for instance.,2065,0,1.0,False,100,95,96,1965
+[instance: <*>] Took <*> seconds to destroy the instance on the hypervisor.,2064,0,1.0,True,100,95,96,1964
+[instance: <*>] Took <*> seconds to spawn the instance on the hypervisor.,2066,0,1.0,False,100,95,96,1966
+"[instance: <*>] Total disk: <*> GB, used: <*> GB",2065,0,1.0,False,100,95,96,1965
+"[instance: <*>] Total memory: <*> MB, used: <*> MB",2065,0,1.0,False,100,95,96,1965
+"[instance: <*>] Total vcpu: <*> VCPU, used: <*> VCPU",2065,0,1.0,False,100,95,96,1965
+[instance: <*>] VM Paused (Lifecycle Event),2066,0,1.0,True,100,95,96,1966
+[instance: <*>] VM Resumed (Lifecycle Event),4132,0,1.0,False,200,95,96,3932
+[instance: <*>] VM Started (Lifecycle Event),2066,0,1.0,True,100,95,96,1966
+[instance: <*>] VM Stopped (Lifecycle Event),2067,0,1.0,True,100,95,96,1967
+"[instance: <*>] disk limit not specified, defaulting to unlimited",2065,0,1.0,False,100,95,96,1965
+"[instance: <*>] memory limit: <*> MB, free: <*> MB",2065,0,1.0,False,100,95,96,1965
+"[instance: <*>] vcpu limit not specified, defaulting to unlimited",2065,0,1.0,False,100,95,96,1965
+"couldn't obtain the vcpu count from domain id: <*>, exception: Requested operation is not valid: cpu affinity is not supported",12,0,1.0,False,0,0,1,12
+image <*> at (<*>): checking,12043,0,1.0,False,0,0,1,12043
+"image <*> at (<*>): in use: on this node <*> local, <*> on other nodes sharing this instance storage",12043,0,1.0,False,0,0,1,12043

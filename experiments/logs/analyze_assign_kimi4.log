@@ -1,0 +1,77 @@
+
+== OpenSSH: templates with the most wrong lines ==
+                                                                                                    lines  wrong_lines  agreement  queries
+parsed                                                                                                                                    
+Received disconnect from <*>: <*>: [preauth]                                                          341          233        1.0        1
+Failed password for invalid user <*> from <*> port <*> ssh2                                         19852            4        1.0        1
+Received disconnect from <*>: <*>: disconnected by user                                                34            0        1.0        1
+error: Received disconnect from <*>: <*>: <*>: User authentication canceled by user [preauth]           2            0        1.0        1
+error: Received disconnect from <*>: <*>: <*>: timeout in waiting for rekeying process. [preauth]       3            0        1.0        1
+error: Received disconnect from <*>: <*>: Authentication cancelled by user. [preauth]                   4            0        1.0        1
+error: Received disconnect from <*>: <*>: No more user authentication methods available. [preauth]    930            0        1.0        1
+error: connect_to <*> port <*>: failed.                                                                 6            0        1.0        1
+
+== Hadoop: templates with the most wrong lines ==
+                                                lines  wrong_lines  agreement  queries
+parsed                                                                                
+bufstart = <*>; bufvoid = <*>                    6173          834        1.0        1
+kvstart = <*>; length = <*>                      6173          834        1.0        1
+ReduceTask metrics system started                  71           71        1.0        1
+MRAppMaster metrics system started                 69           69        1.0        1
+mapred.skip.on is deprecated. Instead, use <*>     56           56        0.4        1
+Stopping ReduceTask metrics system...              15           15        1.0        1
+ReduceTask metrics system shutdown complete.       15           15        1.0        1
+ReduceTask metrics system stopped.                 15           15        1.0        1
+
+== BGL: templates with the most wrong lines ==
+                                                                                                                        lines  wrong_lines  agreement  queries
+parsed                                                                                                                                                        
+instruction address: <*>                                                                                                57733         6506        1.0        1
+rts: kernel terminated for reason <*>: bad message header: invalid cpu, type=<*>, cpu=<*>, index=<*>, total=<*>          3334         3334        1.0        1
+critical input interrupt (unit=<*> bit=<*>): warning for torus z+ wire                                                   2456         2456        0.0        1
+rts: kernel terminated for reason <*>: bad message header: expecting type <*>, type=<*>, cpu=<*>, index=<*>, total=<*>   1139         1139        1.0        1
+ciod: Z coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>                                   1056         1056        1.0        1
+ciod: T coordinate <*> exceeds physical dimension <*> at line <*> of node map file <*>                                   1016         1016        1.0        1
+critical input interrupt (unit=<*> bit=<*>): warning for tree C1 wire                                                    1009         1009        0.8        1
+<*> L3 directory error(s) (dcr <*>) detected and corrected                                                                444          444        1.0        1
+
+== Linux: templates with the most wrong lines ==
+                                               lines  wrong_lines  agreement  queries
+parsed                                                                               
+Out of Memory: Killed process <*> (python).     1153         1153        0.2        1
+Out of Memory: Killed process <*> (sendmail).    230          230        0.8        1
+Out of Memory: Killed process <*> (<*>).          91           91        0.2        1
+Out of Memory: Killed process <*> (mysqld).       25           25        0.8        1
+Starting <*>: succeeded                           33           24        0.8        1
+[<*>] __wake_up+<*>                               19            9        1.0        1
+usbcore: registered new driver hiddev              8            8        0.2        1
+Bluetooth: <*> ver <*>                             8            8        1.0        1
+
+dataset               OpenSSH   Hadoop      BGL    Linux
+variant               kimi-k3  kimi-k3  kimi-k3  kimi-k3
+label                  assign   assign   assign   assign
+templates                  35      240      333      360
+wrong_templates             2        8       21       32
+lines                  638947   179993  4631261    23921
+wrong_lines               237     1909    18059     1613
+queries                    35      240      333      360
+inconsistent_queries        1       32       71       84
+auroc                   0.485      0.5    0.615      0.7
+cache_caused_wrong        237     1668     6520       10
+cache_caused_flagged        0        0        6        1
+cache_strict_wrong        237     1668     6514       10
+cache_strict_flagged        0        0        0        1
+llm_caused_wrong            0      241    11539     1603
+llm_caused_flagged          0       56     3910     1563
+random@5                   34       40      271       22
+frequency@5                 0     1668        0     1153
+consistency@5               0        0     2456        0
+upper_bound@5             237     1864    14491     1523
+random@10                  68       80      542       45
+frequency@10                4     1668        8     1153
+consistency@10              4       56     2459        0
+upper_bound@10            237     1909    17425     1564
+random@20                 135      159     1085       90
+frequency@20              237     1668     6514     1474
+consistency@20            237       56     2532     1256
+upper_bound@20            237     1909    18056     1600

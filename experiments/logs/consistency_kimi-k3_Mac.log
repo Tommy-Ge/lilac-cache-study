@@ -1,0 +1,64 @@
+https://api.deepseek.com/v1
+==========================================================
+[09:01:01.126] <<<< CRABS >>>> crabsFlumeHostAvailable: [0x7f961cf08cf0] Byte flume reports host available again.
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+<<<< CRABS >>>> crabsFlumeHostAvailable: [<*>] Byte flume reports host available again.
+==========================================================
+==========================================================
+PBRequester failed with Error Error Domain=NSURLErrorDomain Code=-1009 "The Internet connection appears to be offline." UserInfo={NSUnderlyingError=0x7fe13370c100 {Error Domain=kCFErrorDomainCFNetwork Code=-1009 "The Internet connection appears to be offline." UserInfo={NSErrorFailingURLStringKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, NSErrorFailingURLKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, _kCFStreamErrorCodeKey=57, _kCFStreamErrorDomainKey=1, NSLocalizedDescription=The Internet connection appears to be offline.}}, NSErrorFailingURLStringKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, NSErrorFailingURLKey=https://gsp-ssl.ls.apple.com/dispatcher.arpc, _kCFStreamErrorDomainKey=1, _kCFStreamErrorCodeKey=57, NSLocalizedDescription=The Internet connection appears to be offline.}
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+PBRequester failed with Error Error Domain=<*> Code=<*> "(<*>)" UserInfo=<*>
+==========================================================
+==========================================================
+Triggering diganostics messages cleanup
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Triggering diagnostics messages cleanup
+==========================================================
+==========================================================
+Triggering diganostics messages cleanup
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Triggering diagnostics messages cleanup
+==========================================================
+Get a too general template. Error.
+==========================================================
+[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller principalPropertiesAtURL:https://xpcben%40gmail.com@www.googleapis.com/carddav/v1/principals/xpcben%40gmail.com/] Error Domain=NSURLErrorDomain Code=-1005 "The network connection was lost." UserInfo={NSUnderlyingError=0x7fdb40f77050 {Error Domain=kCFErrorDomainCFNetwork Code=-1005 "The network connection was lost." UserInfo={NSErrorFailingURLStringKey=https://xpcben%40gmail.com@www.googleapis.com/carddav/v1/principals/xpcben%40gmail.com/, NSErrorFailingURLKey=https://xpcben%40gmail.com@www.googleapis.com/carddav/v1/principals/xpcben%40gmail.com/, _kCFStreamErrorCodeKey=-4, _kCFStreamErrorDomainKey=4, NSLocalizedDescription=The network connection was lost.}}, NSErrorFailingURLStringKey=https://xpcben%40gmail.com@www.googleapis.com/carddav/v1/principals/xpcben%40gmail.com/, NSErrorFailingURLKey=https://xpcben%40gmail.com@www.googleapis.com/carddav/v1/principals/xpcben%40gmail.com/, _kCFStreamErrorDomainKey=4, _kCFStreamErrorCodeKey=-4, NSLocalizedDescription=The network connection was lost.}
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+[CardDAVPlugin-ERROR] -getPrincipalInfo:[_controller <*> Error Domain=<*> Code=<*> "(<*>)" UserInfo=<*>
+==========================================================
+==========================================================
+2017-07-03 16:25:51.742, 30311, 35422b00, [CountryConfiguration]: Could not determine current country code: Error Domain=NSURLErrorDomain Code=-1003 "A server with the specified hostname could not be found." UserInfo={NSUnderlyingError=0x7fe135304730 {Error Domain=kCFErrorDomainCFNetwork Code=-1003 "A server with the specified hostname could not be found." UserInfo={NSErrorFailingURLStringKey=https://gspe1-ssl.ls.apple.com/pep/gcc, NSErrorFailingURLKey=https://gspe1-ssl.ls.apple.com/pep/gcc, _kCFStreamErrorCodeKey=8, _kCFStreamErrorDomainKey=12, NSLocalizedDescription=A server with the specified hostname could not be found.}}, NSErrorFailingURLStringKey=https://gspe1-ssl.ls.apple.com/pep/gcc, NSErrorFailingURLKey=https://gspe1-ssl.ls.apple.com/pep/gcc, _kCFStreamErrorDomainKey=12, _kCFStreamErrorCodeKey=8, NSLocalizedDescription=A server with the specified hostname could not be found.}
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+<*> [CountryConfiguration]: Could not determine current country code: Error Domain=<*> Code=<*> "(<*>)" UserInfo=<*>
+==========================================================
+==========================================================
+SSaandbox:ndb ox: ccomom.apple.a.WpebKplei.Wte(bKit(99858454) ) ddeennyy((11)) fifleile-re-raedad--ddaattaa /p/pririvavatte/ee/ettcc/h/hostosts
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Sandbox: com.apple.WebKit(<*>) deny(<*>) file-read-data /private/etc/hosts
+==========================================================
+==========================================================
+SSaandbox:ndb ox: ccomom.apple.a.WpebKplei.Wte(bKit(99858454) ) ddeennyy((11)) fifleile-re-raedad--ddaattaa /p/pririvavatte/ee/ettcc/h/hostosts
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Sandbox: com.apple.WebKit(<*>) deny(<*>) file-read-data /private/etc/hosts
+==========================================================
+==========================================================
+Sandbox: com.apple.Sandbox: WebKit(co98m.ap54) plede.WebKny(1)i file-reat(d-data98 /priv54) ate/etc/hosts
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+Sandbox: com.apple.Sandbox: WebKit(<*>) plede.WebKny(<*>)i file-reat(<*>)d-data98 <*>
+==========================================================
+==========================================================
+QLStephen: Could not determine attribtues of file file:///private/var/log/SleepWakeStacks.bin
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+QLStephen: Could not determine attributes of file <*>
+==========================================================
+==========================================================
+[00:17:47.821] HTTPRequest figHttpRequestDidFailCallback: Network error: domain=kCFErrorDomainCFNetwork, code=-1009, Error Domain=kCFErrorDomainCFNetwork Code=-1009 "?????????????" UserInfo={NSErrorFailingURLStringKey=http://183.91.33.51/gslb.miaopai.com/stream/5wPghFxoaDQBdZdgIHMvgaFw2huL8GeX.mp4?yx=&refer=weibo_app&Expires=1499242621&ssig=aibi0PZbJO&KID=unistore,video, NSErrorFailingURLKey=http://183.91.33.51/gslb.miaopai.com/stream/5wPghFxoaDQBdZdgIHMvgaFw2huL8GeX.mp4?yx=&refer=weibo_app&Expires=1499242621&ssig=aibi0PZbJO&KID=unistore,video, _kCFStreamErrorCodeKey=57, _kCFStreamErrorDomainKey=1, NSLocalizedDescription=?????????????} for http://183.91.33.51/gslb.miaopai.com/stream/5wPghFxoaDQBdZdgIHMvgaFw2huL8GeX.mp4?yx=&refer=weibo_app&Expires=1499242621&ssig=aibi0PZbJO&KID=unistore,video
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+[<*>] HTTPRequest figHttpRequestDidFailCallback: Network error: domain=<*>, code=<*>, Error Domain=<*> Code=<*> "(<*>)" UserInfo={NSErrorFailingURLStringKey=<*>, NSErrorFailingURLKey=<*>, _kCFStreamErrorCodeKey=<*>, _kCFStreamErrorDomainKey=<*>, NSLocalizedDescription=<*>} for <*>
+==========================================================
+Mac: 669 queries scored, 243 with agreement < 1
+{
+  "cache_hits": 2905,
+  "calls": 440,
+  "prompt_tokens": 181445,
+  "completion_tokens": 18574
+}

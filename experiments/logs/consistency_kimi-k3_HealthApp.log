@@ -1,0 +1,7 @@
+https://api.deepseek.com/v1
+HealthApp: 122 queries scored, 13 with agreement < 1
+{
+  "calls": 610,
+  "prompt_tokens": 210980,
+  "completion_tokens": 14770
+}

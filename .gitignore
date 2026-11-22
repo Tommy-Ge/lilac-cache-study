@@ -1,0 +1,14 @@
+# API keys (line 1 base URL, line 2 key) — never commit
+*_key.txt
+*.key
+.env
+
+# Patched upstream checkout made by setup.sh, datasets, parser outputs
+LILAC/
+full_dataset/
+result/
+temp/
+
+.venv/
+__pycache__/
+.DS_Store

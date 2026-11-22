@@ -1,0 +1,10 @@
+https://api.deepseek.com/v1
+OpenSSH: 35 queries scored, 0 with agreement < 1
+Get a too general template. Error.
+Get a too general template. Error.
+Hadoop: 236 queries scored, 29 with agreement < 1
+{
+  "calls": 1355,
+  "prompt_tokens": 427490,
+  "completion_tokens": 27751
+}

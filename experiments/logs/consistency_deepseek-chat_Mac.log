@@ -1,0 +1,10 @@
+https://api.deepseek.com/v1
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Mac: 636 queries scored, 170 with agreement < 1
+{
+  "calls": 3180,
+  "prompt_tokens": 926195,
+  "completion_tokens": 98118
+}

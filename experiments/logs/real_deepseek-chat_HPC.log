@@ -1,0 +1,537 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/HPC/HPC_full.log
+===========================================
+Line-0/429988: No match. 1 failed to configure resourcemgmt subsystem err = 10
+queried_new_template:  <*> failed to configure resourcemgmt subsystem err = <*>
+===========================================
+Query times:  1
+===========================================
+Line-50/429988: No match. wait (command 1894)
+queried_new_template:  wait (command <*>)
+===========================================
+Query times:  2
+===========================================
+Line-51/429988: No match. boot (command 1894)
+queried_new_template:  boot (command <*>)
+===========================================
+Query times:  3
+===========================================
+Line-82/429988: No match. halt (command 1889)
+queried_new_template:  halt (command <*>)
+===========================================
+Query times:  4
+===========================================
+Line-226/429988: No match. clusterAddMember (command 1899)
+queried_new_template:  clusterAddMember (command <*>)
+===========================================
+Query times:  5
+===========================================
+Line-259/429988: No match. risBoot (command 1899)
+queried_new_template:  risBoot (command <*>)
+===========================================
+Query times:  6
+===========================================
+Line-266/429988: No match. bootGenvmunix (command 1899)
+queried_new_template:  bootGenvmunix (command <*>)
+===========================================
+Query times:  7
+===========================================
+Line-879/429988: No match. member_delete (command 1908)
+queried_new_template:  member_delete (command <*>)
+===========================================
+Query times:  8
+===========================================
+Line-1626/429988: No match. haltcluster (command 1947)
+queried_new_template:  haltcluster (command <*>)
+===========================================
+Query times:  9
+===========================================
+Line-27868/429988: No match. Command has completed successfully
+queried_new_template:  Command has completed successfully
+===========================================
+Query times:  10
+===========================================
+Line-29609/429988: No match. Targeting domains:node-D3 and nodes:node-127
+queried_new_template:  Targeting domains:<*> and nodes:<*>
+===========================================
+Query times:  11
+===========================================
+Line-31717/429988: No match. psu failure\ ambient=26
+queried_new_template:  psu failure\ ambient=<*>
+===========================================
+Query times:  12
+===========================================
+Line-31768/429988: No match. PSU status ( on off )
+queried_new_template:  PSU status ( <*> )
+===========================================
+Query times:  13
+===========================================
+Line-32281/429988: No match. ambient=40 threshold exceeded
+queried_new_template:  ambient=<*> threshold exceeded
+===========================================
+Query times:  14
+===========================================
+Line-32283/429988: No match. Temperature (41C) exceeds warning threshold
+queried_new_template:  Temperature (<*>) exceeds warning threshold
+===========================================
+Query times:  15
+===========================================
+Line-33250/429988: No match. ClusterFileSystem: There is no server for ServerFileSystem domain storage1034
+queried_new_template:  ClusterFileSystem: There is no server for ServerFileSystem domain <*>
+===========================================
+Query times:  16
+===========================================
+Line-38376/429988: No match. NIFF: node node-157 detected a failed network connection on network 5.5.226.0 via interface alt0
+queried_new_template:  NIFF: node <*> detected a failed network connection on network <*> via interface <*>
+===========================================
+Query times:  17
+===========================================
+Line-39503/429988: No match. ServerFileSystem: An ServerFileSystem domain panic has occurred on storage1241
+queried_new_template:  ServerFileSystem: An ServerFileSystem domain panic has occurred on <*>
+===========================================
+Query times:  18
+===========================================
+Line-39573/429988: No match. Fan speeds ( 3552 3552 3391 4245 3515 3497 )
+queried_new_template:  Fan speeds ( <*> )
+===========================================
+Query times:  19
+===========================================
+Line-39574/429988: No match. fan failure\ ambient=26
+queried_new_template:  fan failure\ ambient=<*>
+===========================================
+Query times:  20
+===========================================
+Line-61347/429988: No match. Command has been aborted
+queried_new_template:  Command has been aborted
+===========================================
+Query times:  21
+===========================================
+Line-61412/429988: No match. Command Failed on: node-D4
+queried_new_template:  Command Failed on: <*>
+===========================================
+Query times:  22
+===========================================
+Line-61580/429988: No match. Failed subcommands 3503
+queried_new_template:  Failed subcommands <*>
+===========================================
+Query times:  23
+===========================================
+Line-61679/429988: No match. power/control ok
+queried_new_template:  power/control ok
+===========================================
+Query times:  24
+===========================================
+Line-61680/429988: No match. power/control problem
+queried_new_template:  power/control problem
+===========================================
+Query times:  25
+===========================================
+Line-62115/429988: No match. no recent update
+queried_new_template:  no recent update
+===========================================
+Query times:  26
+===========================================
+Line-62117/429988: No match. update received
+queried_new_template:  update received
+===========================================
+Query times:  27
+===========================================
+Line-62210/429988: No match. Link error
+queried_new_template:  Link error
+===========================================
+Query times:  28
+===========================================
+Line-62224/429988: No match. Link in reset
+queried_new_template:  Link in reset
+===========================================
+Query times:  29
+===========================================
+Line-62225/429988: No match. Link ok
+queried_new_template:  Link ok
+===========================================
+Query times:  30
+===========================================
+Line-64761/429988: No match. Link error on broadcast tree Interconnect-0T00:00:2:1
+queried_new_template:  Link error on broadcast tree <*>
+===========================================
+Query times:  31
+===========================================
+Line-65928/429988: No match. ServerFileSystem: ServerFileSystem domain storage232 is full
+queried_new_template:  ServerFileSystem: ServerFileSystem domain <*> is full
+===========================================
+Query times:  32
+===========================================
+Line-65942/429988: No match. ServerFileSystem domain root_domain is full
+queried_new_template:  ServerFileSystem domain <*> is full
+===========================================
+Query times:  33
+===========================================
+Line-68527/429988: No match. ClusterFileSystem: ServerFileSystem domain cluster_var_backup is no longer served by node node-224
+queried_new_template:  ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>
+===========================================
+Query times:  34
+===========================================
+Line-76679/429988: No match. running
+ChatGPT error
+queried_new_template:  running
+===========================================
+Query times:  35
+===========================================
+Line-77089/429988: No match. configured out
+queried_new_template:  configured out
+===========================================
+Query times:  36
+===========================================
+Line-77163/429988: No match. blocked
+ChatGPT error
+queried_new_template:  blocked
+===========================================
+Query times:  37
+===========================================
+Line-77192/429988: No match. not responding
+queried_new_template:  not responding
+===========================================
+Query times:  38
+===========================================
+Line-78188/429988: No match. starting
+ChatGPT error
+queried_new_template:  starting
+===========================================
+Query times:  39
+===========================================
+Line-78329/429988: No match. closing
+ChatGPT error
+queried_new_template:  closing
+===========================================
+Query times:  40
+===========================================
+Line-79469/429988: No match. inconsistent nodesets node-128 0x00000002 <ok> node-131 0x0000003e <ok> node-130 0x0000003e <ok> node-129 0x0000003e <ok> node-132 0x0000003e <ok>
+queried_new_template:  inconsistent nodesets node-<*> <*> <ok> node-<*> <*> <ok> node-<*> <*> <ok> node-<*> <*> <ok> node-<*> <*> <ok>
+===========================================
+Query times:  41
+===========================================
+Line-79473/429988: No match. inconsistent nodesets node-0 0x00000002 <ok> node-2 0x0000001e <ok> node-3 0x0000001e <ok>
+queried_new_template:  inconsistent nodesets <*>
+===========================================
+Query times:  42
+===========================================
+Line-80248/429988: No match. active
+ChatGPT error
+queried_new_template:  active
+===========================================
+Query times:  43
+===========================================
+Line-81950/429988: No match. responding
+ChatGPT error
+queried_new_template:  responding
+===========================================
+Query times:  44
+Finished processing line:  85997
+===========================================
+Line-99693/429988: No match. unknown
+ChatGPT error
+queried_new_template:  unknown
+===========================================
+Query times:  45
+===========================================
+Line-143749/429988: No match. warning
+ChatGPT error
+queried_new_template:  warning
+===========================================
+Query times:  46
+===========================================
+Line-143750/429988: No match. critical
+ChatGPT error
+queried_new_template:  critical
+===========================================
+Query times:  47
+===========================================
+Line-143752/429988: No match. normal
+ChatGPT error
+queried_new_template:  normal
+===========================================
+Query times:  48
+===========================================
+Line-143768/429988: No match. ambient=36
+ChatGPT error
+queried_new_template:  ambient=<*>
+===========================================
+Query times:  49
+Finished processing line:  171994
+Finished processing line:  257991
+===========================================
+Line-300914/429988: No match. boot (command 1890) Error: Unknown We failed to determine the state of this node
+queried_new_template:  boot (command <*>) Error: Unknown We failed to determine the state of this node
+===========================================
+Query times:  50
+===========================================
+Line-300920/429988: No match. halt (command 1887) Error: timeout waiting for SRM prompt
+queried_new_template:  halt (command <*>) Error: timeout waiting for SRM prompt
+===========================================
+Query times:  51
+===========================================
+Line-301565/429988: No match. boot (command 1880) Error: Console-Busy Port already in use
+queried_new_template:  boot (command <*>) Error: Console-Busy Port already in use
+===========================================
+Query times:  52
+===========================================
+Line-304744/429988: No match. Linkerror event interval expired
+queried_new_template:  Linkerror event interval expired
+===========================================
+Query times:  53
+===========================================
+Line-305123/429988: No match. clusterAddMember (command 1900) Error: cluster_add_member failed unexpectedly\ check /cluster/admin/cluster_add_member.log: <ABORT code errored: kill: 601373: no such process>
+queried_new_template:  clusterAddMember (command <*>) Error: cluster_add_member failed unexpectedly\ check /cluster/admin/cluster_add_member.log: <ABORT code errored: kill: <*>: no such process>
+===========================================
+Query times:  54
+===========================================
+Line-305172/429988: No match. risBoot (command 1903) Error: Timed out while waiting for SRM prompt: <ABORT code completed>
+queried_new_template:  risBoot (command <*>) Error: Timed out while waiting for SRM prompt: <ABORT code completed>
+===========================================
+Query times:  55
+===========================================
+Line-305257/429988: No match. risBoot (command 1900) Error: failed to RIS boot: <ABORT code completed>
+queried_new_template:  risBoot (command <*>) Error: failed to RIS boot: <ABORT code completed>
+===========================================
+Query times:  56
+===========================================
+Line-305448/429988: No match. bootGenvmunix (command 1903) Error: Timeout waiting for system to come up: <ABORT code completed>
+queried_new_template:  bootGenvmunix (command <*>) Error: Timeout waiting for system to come up: <ABORT code completed>
+===========================================
+Query times:  57
+===========================================
+Line-306743/429988: No match. member_delete (command 1908) Error: node-108 is NOT a member of cluster node-D3
+queried_new_template:  member_delete (command <*>) Error: <*> is NOT a member of cluster <*>
+===========================================
+Query times:  58
+===========================================
+Line-307494/429988: No match. bootGenvmunix (command 1918) Error: node returned to srm while booting: <ABORT code completed>
+queried_new_template:  bootGenvmunix (command <*>) Error: node returned to srm while booting: <ABORT code completed>
+===========================================
+Query times:  59
+===========================================
+Line-322337/429988: No match. boot (command 2095) Error: HALT asserted\ cannot continue
+queried_new_template:  boot (command <*>) Error: HALT asserted\ cannot continue
+===========================================
+Query times:  60
+===========================================
+Line-322595/429988: No match. boot (command 2092) Error: timeout waiting for Loading LMF licenses
+queried_new_template:  boot (command <*>) Error: timeout waiting for Loading LMF licenses
+===========================================
+Query times:  61
+===========================================
+Line-323990/429988: No match. boot (command 2146) Error: timeout while booting.
+queried_new_template:  boot (command <*>) Error: timeout while booting.
+===========================================
+Query times:  62
+===========================================
+Line-324226/429988: No match. boot (command 2142) Error: node went to SRM while trying to boot
+queried_new_template:  boot (command <*>) Error: node went to SRM while trying to boot
+===========================================
+Query times:  63
+===========================================
+Line-324286/429988: No match. haltcluster (command 2129) Error: timeout waiting for SRM prompts
+queried_new_template:  haltcluster (command <*>) Error: timeout waiting for SRM prompts
+===========================================
+Query times:  64
+===========================================
+Line-324572/429988: No match. Command Cancelled - cluster would lose quorum
+queried_new_template:  Command Cancelled - cluster would lose quorum
+===========================================
+Query times:  65
+===========================================
+Line-326440/429988: No match. clusterAddMember (command 2162) Error: Cannot run clusterAddMember\ because node-235 connection state is REFUSED and needs to be SRM
+queried_new_template:  clusterAddMember (command <*>) Error: Cannot run clusterAddMember\ because node-<*> connection state is <*> and needs to be <*>
+===========================================
+Query times:  66
+===========================================
+Line-334812/429988: No match. boot (command 2266) Error: node went to SRM while booting
+queried_new_template:  boot (command <*>) Error: node went to SRM while booting
+===========================================
+Query times:  67
+Finished processing line:  343988
+===========================================
+Line-370111/429988: No match. haltcluster (command 2811) Error: haltcluster: bad spawn id
+queried_new_template:  haltcluster (command <*>) Error: haltcluster: bad spawn id
+===========================================
+Query times:  68
+===========================================
+Line-377387/429988: No match. member_delete (command 2921) Error: node is up according to cluster_get_info
+queried_new_template:  member_delete (command <*>) Error: node is up according to cluster_get_info
+===========================================
+Query times:  69
+===========================================
+Line-390264/429988: No match. link errors remain current
+queried_new_template:  link errors remain current
+===========================================
+Query times:  70
+===========================================
+Line-390377/429988: No match. boot (command 3608) Error: System could not find kernel
+queried_new_template:  boot (command <*>) Error: System could not find kernel
+===========================================
+Query times:  71
+===========================================
+Line-391065/429988: No match. wait (command 3845) Error: Unknown We failed to determine the state of this node
+queried_new_template:  wait (command <*>) Error: Unknown We failed to determine the state of this node
+===========================================
+Query times:  72
+===========================================
+Line-391066/429988: No match. boot (command 3833) Error: CMF-Port This node\047s port is not connected
+queried_new_template:  boot (command <*>) Error: CMF-Port This node\047s port is not connected
+===========================================
+Query times:  73
+===========================================
+Line-395547/429988: No match. wait (command 3964) Error: Console-Busy Port already in use
+queried_new_template:  wait (command <*>) Error: Console-Busy Port already in use
+===========================================
+Query times:  74
+===========================================
+Line-403998/429988: No match. NIFF: node node-127 has detected an available network connection on network 10.128.0.0 via interface ee0
+queried_new_template:  NIFF: node <*> has detected an available network connection on network <*> via interface <*>
+===========================================
+Query times:  75
+===========================================
+Line-427119/429988: No match. Component State Change: Component \042alt0\042 is in the available state (HWID=1328)
+queried_new_template:  Component State Change: Component <*> is in the available state (HWID=<*>)
+===========================================
+Query times:  76
+Finished processing line:  429985
+Total query:  76
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:00:47.549084]
+
+=== Evaluation on HPC ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_deepseek-chat/HPC_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/74 [00:00<?, ?it/s] 18%|█▊        | 13/74 [00:00<00:00, 126.39it/s] 38%|███▊      | 28/74 [00:00<00:00, 135.91it/s] 58%|█████▊    | 43/74 [00:00<00:00, 138.03it/s] 78%|███████▊  | 58/74 [00:00<00:00, 141.30it/s] 99%|█████████▊| 73/74 [00:00<00:00, 139.83it/s]100%|██████████| 74/74 [00:00<00:00, 138.16it/s]
+Grouping_Accuracy (GA): 0.8708, FGA: 0.9600,
+Grouping Accuracy calculation done. [Time taken: 0.624]
+Parsing_Accuracy (PA): 0.9958
+Parsing Accuracy calculation done. [Time taken: 0.020]
+  0%|          | 0/76 [00:00<?, ?it/s]100%|██████████| 76/76 [00:00<00:00, 4351.29it/s]
+PTA: 0.9079, RTA: 0.9324 FTA: 0.9200
+Identify : 76, Groundtruth : 74
+Template-level accuracy calculation done. [Time taken: 0.076]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 10075,
+      "completion_tokens": 807
+    }
+  },
+  "Hadoop": {
+    "queries": 238,
+    "post_process_calls": 238,
+    "add_calls": 238,
+    "add_insert=True": 238,
+    "add_with_relevant": 230,
+    "llm": {
+      "calls": 271,
+      "prompt_tokens": 85498,
+      "completion_tokens": 5556,
+      "retries": 1
+    }
+  },
+  "Linux": {
+    "queries": 365,
+    "post_process_calls": 378,
+    "add_calls": 365,
+    "add_insert=True": 365,
+    "add_with_relevant": 363,
+    "llm": {
+      "calls": 358,
+      "prompt_tokens": 78893,
+      "completion_tokens": 7057
+    }
+  },
+  "BGL": {
+    "queries": 328,
+    "post_process_calls": 328,
+    "add_calls": 328,
+    "add_insert=True": 328,
+    "add_with_relevant": 324,
+    "llm": {
+      "calls": 320,
+      "prompt_tokens": 75950,
+      "completion_tokens": 6721
+    }
+  },
+  "Mac": {
+    "queries": 648,
+    "post_process_calls": 649,
+    "add_calls": 648,
+    "add_insert=True": 648,
+    "add_with_relevant": 642,
+    "llm": {
+      "calls": 636,
+      "prompt_tokens": 185239,
+      "completion_tokens": 19624
+    }
+  },
+  "Proxifier": {
+    "queries": 11,
+    "post_process_calls": 11,
+    "add_calls": 11,
+    "add_insert=True": 11,
+    "add_with_relevant": 10,
+    "llm": {
+      "calls": 11,
+      "prompt_tokens": 3634,
+      "completion_tokens": 275
+    }
+  },
+  "Apache": {
+    "queries": 29,
+    "post_process_calls": 29,
+    "add_calls": 29,
+    "add_insert=True": 29,
+    "add_with_relevant": 16,
+    "llm": {
+      "calls": 29,
+      "prompt_tokens": 6949,
+      "completion_tokens": 536
+    }
+  },
+  "OpenStack": {
+    "queries": 48,
+    "post_process_calls": 48,
+    "add_calls": 48,
+    "add_insert=True": 48,
+    "add_with_relevant": 47,
+    "llm": {
+      "calls": 48,
+      "prompt_tokens": 17158,
+      "completion_tokens": 1005
+    }
+  },
+  "HPC": {
+    "queries": 76,
+    "post_process_calls": 76,
+    "add_calls": 76,
+    "add_insert=True": 76,
+    "add_with_relevant": 75,
+    "llm": {
+      "calls": 65,
+      "prompt_tokens": 13884,
+      "completion_tokens": 1145
+    }
+  }
+}
+  Dataset  parse_time  identified_templates  ground_templates    GA    PA   FGA   PTA   RTA   FTA
+  OpenSSH        -1.0                    35                38 0.748 0.999 0.877 0.914 0.842 0.877
+   Hadoop        -1.0                   238               236 0.921 0.834 0.954 0.828 0.835 0.831
+    Linux        -1.0                   365               338 0.968 0.877 0.902 0.732 0.790 0.760
+      BGL        -1.0                   328               320 0.921 0.969 0.923 0.762 0.781 0.772
+      Mac        -1.0                   648               626 0.896 0.712 0.915 0.668 0.692 0.680
+Proxifier        -1.0                    11                11 1.000 1.000 1.000 1.000 1.000 1.000
+   Apache        -1.0                    29                29 1.000 0.998 1.000 0.862 0.862 0.862
+OpenStack        -1.0                    48                48 1.000 1.000 1.000 0.958 0.958 0.958
+      HPC        -1.0                    76                74 0.871 0.996 0.960 0.908 0.932 0.920

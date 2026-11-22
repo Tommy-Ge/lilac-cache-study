@@ -1,0 +1,407 @@
+<title>LILAC 实验图解</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;900&display=swap">
+<style>
+/* Layout: one reading column with a contents rail on wide screens; log lines are the visual motif, parameters marked like a highlighter. */
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --ink: #1a2230;
+  --muted: #5b6577;
+  --line: #dde1e8;
+  --accent: #2c56c9;
+  --param: #b86e00;
+  --param-bg: #fff1d6;
+  --code-bg: #eef1f6;
+  --bar: #b9c3d6;
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12161d; --surface: #1a2029; --ink: #e4e8ef; --muted: #9aa4b5; --line: #2c3441;
+    --accent: #7fa2ff; --param: #ffbe55; --param-bg: #3a2c12; --code-bg: #1f2631; --bar: #4a5568;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12161d; --surface: #1a2029; --ink: #e4e8ef; --muted: #9aa4b5; --line: #2c3441;
+  --accent: #7fa2ff; --param: #ffbe55; --param-bg: #3a2c12; --code-bg: #1f2631; --bar: #4a5568;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16.5px;
+  line-height: 1.85;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 64px;
+}
+.shell { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 56px; }
+@media (max-width: 880px) { .shell { grid-template-columns: minmax(0, 1fr); gap: 0; } nav.toc { display: none; } }
+
+header.masthead { max-width: 1080px; margin: 0 auto; padding-block: 56px 36px; border-bottom: 1px solid var(--line); margin-bottom: 40px; }
+.eyebrow { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .06em; color: var(--muted); margin: 0 0 14px; }
+h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(34px, 6vw, 54px); line-height: 1.2; margin: 0 0 18px; text-wrap: balance; }
+.formula { font-family: var(--font-mono); font-size: clamp(14px, 2.2vw, 17px); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 18px; display: inline-block; max-width: 100%; overflow-x: auto; }
+.lede { max-width: 42em; color: var(--muted); margin: 18px 0 0; }
+.source { margin-top: 20px; font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.source a { color: var(--accent); }
+
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 24px); align-self: start; font-size: 14px; }
+nav.toc p { font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; color: var(--muted); margin: 0 0 8px; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+nav.toc a { display: grid; grid-template-columns: 1.6em 1fr; color: var(--muted); text-decoration: none; padding: 3px 0; line-height: 1.5; }
+nav.toc a:hover, nav.toc a:focus-visible { color: var(--accent); }
+nav.toc span { font-family: var(--font-mono); }
+
+main { min-width: 0; max-width: 46em; }
+section { margin-bottom: 64px; scroll-margin-top: 24px; }
+h2 { font-family: var(--font-display); font-weight: 600; font-size: 27px; line-height: 1.4; margin: 0 0 18px; text-wrap: balance; display: flex; gap: 14px; align-items: baseline; }
+h2 .no { font-family: var(--font-mono); font-size: 15px; color: var(--accent); font-weight: 600; flex: none; }
+h3 { font-size: 19px; font-weight: 700; margin: 36px 0 10px; text-wrap: balance; }
+p { margin: 0 0 14px; }
+strong { font-weight: 700; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+code, .mono { font-family: var(--font-mono); font-size: .88em; }
+p code, li code, td code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+.p { color: var(--param); background: var(--param-bg); border-radius: 3px; padding: 0 2px; }
+
+.log { background: var(--code-bg); border-radius: 8px; padding: 14px 18px; margin: 0 0 16px; overflow-x: auto; font-family: var(--font-mono); font-size: 14px; line-height: 1.75; white-space: pre; }
+.log .note { color: var(--muted); }
+.log b { color: var(--accent); font-weight: 600; }
+
+.table-wrap { overflow-x: auto; margin: 4px 0 18px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.6; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 700; color: var(--muted); font-size: 13.5px; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--font-mono); font-size: 14px; white-space: nowrap; }
+tr.hl td { background: var(--param-bg); }
+.stars { font-family: var(--font-mono); color: var(--param); white-space: nowrap; }
+
+.flow { display: grid; gap: 10px; margin: 6px 0 20px; }
+.flow .step { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+.flow .step span { font-family: var(--font-mono); color: var(--accent); font-weight: 600; }
+.flow .step p { margin: 0; }
+.flow .branch { font-size: 14.5px; color: var(--muted); padding-left: calc(2.2em + 28px); }
+
+.callout { border-left: 3px solid var(--accent); background: var(--surface); padding: 12px 16px; margin: 0 0 18px; border-radius: 0 8px 8px 0; font-size: 15px; }
+.callout.warn { border-left-color: var(--param); }
+
+.frac { display: inline-flex; flex-direction: column; text-align: center; vertical-align: middle; margin: 0 4px; line-height: 1.5; }
+.frac span:first-child { border-bottom: 1px solid var(--ink); padding: 0 6px; }
+.eq { margin: 8px 0 18px; font-size: 16px; overflow-x: auto; }
+
+.bars { display: grid; gap: 10px; margin: 8px 0 20px; }
+.bar-row { display: grid; grid-template-columns: 5.6em minmax(0, 1fr) 5.4em; gap: 12px; align-items: center; font-size: 14px; }
+.bar-row .name { font-family: var(--font-mono); }
+.bar-row .val { font-family: var(--font-mono); text-align: right; font-variant-numeric: tabular-nums; }
+.track { height: 16px; display: flex; }
+.track i { display: block; height: 100%; background: var(--bar); }
+.track i.cache { background: var(--accent); }
+.track i.llm { background: var(--param); }
+.bar-row.me .name, .bar-row.me .val { font-weight: 600; color: var(--accent); }
+.legend { font-size: 13.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: -6px; margin-bottom: 18px; }
+.legend i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px; }
+
+.big { font-family: var(--font-display); font-weight: 900; font-size: clamp(26px, 4.4vw, 34px); line-height: 1.35; margin: 4px 0 6px; }
+.big em { font-style: normal; color: var(--accent); }
+
+ul { padding-left: 1.3em; margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+footer { max-width: 1080px; margin: 0 auto; border-top: 1px solid var(--line); padding-top: 20px; font-size: 13.5px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+html { scroll-behavior: smooth; }
+</style>
+
+<header class="masthead">
+  <p class="eyebrow">LOG PARSING · FSE 2024 · 讲解</p>
+  <h1>LILAC 实验图解</h1>
+  <div class="formula" aria-label="日志例子">Received block: <span class="p">blk_358</span> of size <span class="p">6710</span> from <span class="p">/127.0.0.1</span></div>
+  <p class="lede">用一个“问答服务台”的比喻，把 LILAC 这篇日志解析论文的方法和四组实验讲清楚。这是一份讲解，不是论文译文；数字都取自原文，细节和完整推导请看原论文。</p>
+  <div class="source">
+    <span>原文：<em>LILAC: Log Parsing using LLMs with Adaptive Parsing Cache</em>，Zhihan Jiang 等，Proc. ACM Softw. Eng. 1, FSE, Article 7（2024）</span>
+    <a href="https://doi.org/10.1145/3643733">ACM 原文</a>
+    <a href="https://arxiv.org/abs/2310.01796">arXiv 版本</a>
+    <a href="https://github.com/logpai/LILAC">官方代码</a>
+  </div>
+</header>
+
+<div class="shell">
+<nav class="toc" aria-label="目录">
+  <p>目录</p>
+  <ol>
+    <li><a href="#basics"><span>0</span>日志解析在干什么</a></li>
+    <li><a href="#desk"><span>1</span>整体结构：问答服务台</a></li>
+    <li><a href="#sampling"><span>2</span>候选采样</a></li>
+    <li><a href="#selection"><span>3</span>示例选择</a></li>
+    <li><a href="#prompt"><span>4</span>拼提示词</a></li>
+    <li><a href="#matching"><span>5</span>缓存匹配</a></li>
+    <li><a href="#update"><span>6</span>缓存更新</a></li>
+    <li><a href="#experiments"><span>7</span>四场测试</a></li>
+    <li><a href="#summary"><span>8</span>一句话总结</a></li>
+    <li><a href="#notes"><span>9</span>阅读时留意</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<section id="basics">
+  <h2><span class="no">0</span>先弄明白：日志解析到底在干什么？</h2>
+  <p>可以把日志想成一大堆<strong>填好的表格</strong>：</p>
+  <div class="log">Received block: <span class="p">blk_358</span> of size <span class="p">6710</span> from <span class="p">/127.0.0.1</span>
+Received block: <span class="p">blk_729</span> of size <span class="p">8199</span> from <span class="p">/127.0.0.2</span>
+Received block: <span class="p">blk_102</span> of size  <span class="p">512</span> from <span class="p">/10.0.0.9</span></div>
+  <p>人一眼就能看出它们出自同一张<strong>空白表格</strong>：</p>
+  <div class="log">Received block: <span class="p">&lt;*&gt;</span> of size <span class="p">&lt;*&gt;</span> from <span class="p">&lt;*&gt;</span></div>
+  <ul>
+    <li><strong>模板</strong>：空白表格，也就是日志语句里写死的常量部分。</li>
+    <li><strong>参数</strong>：填进格子里的内容，例如 <code>blk_358</code>、<code>6710</code>、<code>/127.0.0.1</code>。</li>
+  </ul>
+  <p><strong>日志解析就是把几百万张填好的表格还原成空白表格，并按表格种类归档。</strong>后面的异常检测、故障定位都要用到这一步的结果。</p>
+</section>
+
+<section id="desk">
+  <h2><span class="no">1</span>LILAC 的整体结构：一个问答服务台</h2>
+  <p>假设你开了一个问答服务台，每天收到几百万个“这是哪张表格？”的问题：</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>角色</th><th>在 LILAC 中对应</th><th>特点</th></tr></thead>
+    <tbody>
+      <tr><td>资深专家</td><td><strong>大语言模型（LLM）</strong></td><td>学识丰富，但按次收费、要排队等待，同一个问题问两次，答案还可能不一样</td></tr>
+      <tr><td>前台的答案手册</td><td><strong>自适应解析缓存</strong></td><td>按树状目录整理的已知答案，翻起来很快</td></tr>
+      <tr><td>递资料的助理</td><td><strong>ICL 增强解析器</strong></td><td>去问专家之前，先找几道最像的例题一起递过去</td></tr>
+    </tbody>
+  </table></div>
+  <p>一个问题到来时的流程：</p>
+  <div class="flow">
+    <div class="step"><span>①</span><p>前台翻手册（<strong>缓存匹配</strong>）。找到了就直接给答案，不打扰专家，几乎零成本。</p></div>
+    <p class="branch">没找到时，顺手记下手册里“长得有点像”的几页。</p>
+    <div class="step"><span>②</span><p>助理挑 3 道最像的例题，加上这道题，拼成提示去问专家。</p></div>
+    <div class="step"><span>③</span><p>专家给出模板。</p></div>
+    <div class="step"><span>④</span><p>前台把新答案和“有点像的那几页”对照（<strong>缓存更新</strong>）：相似度不超过阈值，就在手册里新增一页（插入）；超过阈值，就认为旧页写得不准，把它改正（精炼）。</p></div>
+  </div>
+  <p class="callout warn">这是论文的设计。在官方代码的正式解析路径上，第 ④ 步只会插入，不会精炼，原因见第 6 节末尾。</p>
+  <p><strong>这套设计能成立的关键事实</strong>：Loghub-2.0 有 5000 多万条日志，但表格种类（模板）不到 3500 种。绝大多数问题手册里已经有答案，真正需要问专家的只有极少数新问题。</p>
+</section>
+
+<section id="sampling">
+  <h2><span class="no">2</span>实验步骤一：候选采样，相当于选学生代表</h2>
+  <p><strong>任务</strong>：从历史日志（每个数据集的前 20%）中挑出 <strong>32 条</strong>，请人工标注标准答案，作为以后的例题库。名额很少，必须挑得又全又准。</p>
+  <p><strong>为什么不直接随机抽？</strong>日志的频率极不均衡，某几种“心跳日志”可能占了绝大多数。随机抽 32 条，可能大半都是同一种，冷门模板一个代表都没有，就像选学生代表时全选成了同一个宿舍的人。</p>
+  <p>LILAC 的做法分三步：</p>
+  <h3>第 1 步：按高频词分大组（粗聚类）</h3>
+  <p>统计全体日志里每个词出现的次数，每条日志取它包含的出现次数最多的 K 个词，这 K 个词相同的日志分到同一个大组。可以理解成先按“最常说的口头禅”分组。</p>
+  <h3>第 2 步：按标点符号指纹分小组（细聚类）</h3>
+  <p>同一个大组里可能还混着不同的模板。LILAC 观察到：<strong>同一模板的日志，标点符号的组合几乎一样</strong>。</p>
+  <div class="log">Received block: blk_358 of size 6710 from /127.0.0.1
+<span class="note">特殊格式（标点指纹）=</span> <b>{ ':'  '_'  '.'  '/' }</b></div>
+  <p>所以大组再按这个“指纹”细分成小组。</p>
+  <h3>第 3 步：分配名额</h3>
+  <ul>
+    <li>32 个名额先<strong>平均</strong>分给各个大组；</li>
+    <li>大组内平均分给各个小组，<strong>除不尽的余数优先给人多的小组</strong>。</li>
+  </ul>
+  <p>举个例子：某大组分到 5 个名额，里面有 3 个小组（按人数从多到少排序）：</p>
+  <div class="log">5 ÷ 3 = 1 余 2
+→ 前 2 个小组（人多的）：各 1 + 1 = 2 个名额
+→ 第 3 个小组：1 个名额
+合计 2 + 2 + 1 = 5</div>
+  <p>最后在各小组内随机抽人。这样既保证了<strong>覆盖面广</strong>（多样性），又照顾到了<strong>人多的群体</strong>（代表性）。</p>
+  <p><strong>速度对比</strong>：同样采 32 个候选，LILAC 用 19.3 秒，LogPPT 用 1303.9 秒，快了约 67 倍。LILAC 主要靠分组计数，不用像 LogPPT 那样反复迭代计算。</p>
+</section>
+
+<section id="selection">
+  <h2><span class="no">3</span>实验步骤二：示例选择，相当于考前找最像的例题</h2>
+  <p>来了一道新题（一条新日志），从 32 道例题里挑 <strong>3 道最像的</strong>。</p>
+  <p><strong>怎么衡量像不像？用 Jaccard 相似度</strong>，可以理解为两个人兴趣爱好清单的重合程度：</p>
+  <p class="eq">相似度 = <span class="frac"><span>共同的爱好数</span><span>两人爱好的总数（去重）</span></span></p>
+  <p>日志的“爱好清单”就是它的<strong>词和标点符号</strong>。一个简化的例子：</p>
+  <div class="log">新日志 A：{Received, block, of, size, from, :, _, ., /}
+例题 B ：{Received, block, of, size, from, :, _, ., /}   → <b>9/9  = 1.00</b>  非常像
+例题 C ：{Deleting, block, file, :, _, /}                → <b>4/11 ≈ 0.36</b>  不太像
+<span class="note">（数字和具体 ID 这类参数词通常各不相同，这里为了演示省略了）</span></div>
+  <p><strong>排列顺序有讲究：最像的放在最后。</strong>LLM 和人一样，对最近看到的内容印象最深，就像考前最后翻的那页笔记记得最牢。所以例题按相似度升序排列，最像的一道紧挨着要解的题。</p>
+</section>
+
+<section id="prompt">
+  <h2><span class="no">4</span>实验步骤三：拼提示词，向专家提问</h2>
+  <p>提示词的结构很固定：</p>
+  <div class="log"><b>【指令】</b>你是日志解析专家，把日志里的变量替换成 {variables}，输出模板。
+<b>【例题】</b>日志：Finished spill process <span class="p">7</span>
+        模板：Finished spill process {variables}
+        日志：Task cleanup failed for <span class="p">3</span> attempt
+        模板：Task cleanup failed for {variables} attempt
+        ……（最像的那道放在最后）
+<b>【题目】</b>请解析：Progress of TaskAttempt <span class="p">attempt_1445...</span> is : <span class="p">0.3811716</span> done</div>
+  <p>专家回答 <code>Progress of TaskAttempt {variables} is : {variables} done</code>，后处理再把 <code>{variables}</code> 换成 <code>&lt;*&gt;</code>。</p>
+  <p>实验中把 temperature 设为 <strong>0</strong>，相当于要求专家每次都给出最稳妥的回答，不要即兴发挥，这样实验才能复现。</p>
+</section>
+
+<section id="matching">
+  <h2><span class="no">5</span>实验步骤四：缓存匹配，沿着目录树往下走</h2>
+  <p>手册是一棵<strong>目录树</strong>，每个节点是一个词。<code>&lt;*&gt;</code> 是<strong>通配符</strong>，一个 <code>&lt;*&gt;</code> 可以匹配一个或多个词。论文说设了上限，防止一个 <code>&lt;*&gt;</code> 把整句话都吞掉。</p>
+  <div class="log">              root
+            /      \
+       Started      User
+        /    \        \
+   process  reading   admin
+      |        |        |
+     &lt;*&gt;      &lt;*&gt;   successfully
+      |        |        |
+  listening  files    login
+      |        |        |
+     &lt;*&gt;      <b>T2</b>        in
+      |                 |
+      <b>T1</b>                <b>T3</b></div>
+  <p>查找过程就像沿着路线一站一站往下走：</p>
+  <ul>
+    <li><strong>Case 1（命中）</strong>：<code>Started process 1616 listening 127.0.0.1</code>。root → Started → process → <code>&lt;*&gt;</code>（吃掉 1616）→ listening → <code>&lt;*&gt;</code>（吃掉 127.0.0.1）→ 到达 T1。到了叶节点就是命中，直接给答案，不问专家。</li>
+    <li><strong>Case 2（没走通）</strong>：<code>Started reading broadcast variable 1</code>。root → Started → reading → 后面接不上了。这个停下来的位置叫<strong>停止节点</strong>，它下面的模板（T2）就成了“嫌疑名单”，也就是相关模板。</li>
+  </ul>
+  <p>为什么会没走通？有两种可能：</p>
+  <ul>
+    <li>这确实是第一次遇到的新模板；</li>
+    <li>以前专家答错了，手册里那页写得不准，所以对不上。</li>
+  </ul>
+  <p>相关模板就是为了区分这两种情况而带回去的。</p>
+</section>
+
+<section id="update">
+  <h2><span class="no">6</span>实验步骤五：缓存更新，合并同类项</h2>
+  <p>专家给出新模板 Ta 之后，拿它和相关模板比较。相似度用<strong>最长公共子序列（LCS）</strong>衡量：两个模板逐词对齐，看能按顺序配上几个词。</p>
+  <p class="eq">Sim = <span class="frac"><span>2 × 公共子序列长度</span><span>两个模板的总词数</span></span></p>
+  <h3>Case 2：插入新页</h3>
+  <div class="log">Ta = Started reading broadcast variable &lt;*&gt;   <span class="note">（5 个词）</span>
+T2 = Started reading &lt;*&gt; files                <span class="note">（4 个词）</span>
+公共子序列：Started, reading, &lt;*&gt;  → 3 个
+Sim = 2×3 / (5+4) ≈ <b>0.67</b>  &lt; 0.8</div>
+  <p>差别较大，判定为新模板，手册<strong>新增一页</strong> T4。</p>
+  <h3>Case 3：改正旧页</h3>
+  <div class="log">Ta = User <span class="p">&lt;*&gt;</span>   successfully login in   <span class="note">（专家对 user1 这条日志的回答）</span>
+T3 = User <span class="p">admin</span> successfully login in   <span class="note">（以前把 admin 误当成常量）</span>
+公共子序列：User, successfully, login, in → 4 个
+Sim = 2×4 / (5+5) = <b>0.8</b>  → 论文图 4 判定为超过阈值</div>
+  <p>两者只差一个格子，那这个格子显然是该填空的位置。于是把 T3 中的 <code>admin</code> 节点<strong>改成 <code>&lt;*&gt;</code></strong>，得到 <code>User &lt;*&gt; successfully login in</code>。</p>
+  <p>这就像老师批改作业：两个学生对同一道题写了几乎一样的答案，只有一处不同，那一处多半就是变量。<strong>LLM 一次只看一条日志看不出来的规律，缓存把多次回答放在一起就能发现。</strong>这是 LILAC 解决“前后不一致”的关键。</p>
+  <p class="callout warn"><strong>与官方代码的差异</strong>：这里讲的是论文的设计。官方代码（commit 163d199）用的是严格的 <code>&gt; 0.8</code>，还要求两个模板按空格切分后词数相同，所以 Case 3（恰好 0.8）不会合并，Case 2 也不会参与比较。而且在正式解析路径上，这段合并逻辑根本不会被执行：<code>LILAC.py</code> 把“LLM 回答是否正常”的标志当作 <code>insert</code> 参数传给缓存，正常回答一律直接插入。</p>
+</section>
+
+<section id="experiments">
+  <h2><span class="no">7</span>实验设计：四场测试</h2>
+  <h3>测试条件</h3>
+  <ul>
+    <li><strong>数据</strong>：Loghub-2.0，14 个系统，平均每个约 360 万条日志，共约 3500 个模板。</li>
+    <li><strong>语法派对手 AEL、Drain</strong>：靠人工规则，速度快，但遇到不符合规则的日志就容易出错。</li>
+    <li><strong>语义派对手 UniParser、LogPPT</strong>：训练过的深度模型，但只见过少量标注数据，换一种日志就容易出错。</li>
+    <li><strong>公平性</strong>：大家都用官方代码和默认参数；有随机性的实验跑 5 次取中位数。</li>
+  </ul>
+
+  <h3>四项评分标准</h3>
+  <p>可以把解析想象成把一大堆照片按人物分进不同的相册，并给每本相册贴上名字标签：</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>指标</th><th>按什么算</th><th>比喻</th><th>严格程度</th></tr></thead>
+    <tbody>
+      <tr><td><strong>GA</strong></td><td>每张照片</td><td>有多少张照片进了正确的相册（相册里的成员必须和标准答案完全一致）</td><td class="stars">★★</td></tr>
+      <tr><td><strong>FGA</strong></td><td>每本相册</td><td>有多少本相册分得完全正确（精确率和召回率的调和平均）</td><td class="stars">★★★</td></tr>
+      <tr><td><strong>PA</strong></td><td>每张照片</td><td>照片进对了相册，并且标签上每个字都写对</td><td class="stars">★★★</td></tr>
+      <tr><td><strong>FTA</strong></td><td>每本相册</td><td>相册分对，并且标签每个字都对</td><td class="stars">★★★★</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>为什么 Drain 的 GA 有 84%，FGA 却只有 55%？</strong>因为大部分照片都属于少数几本“大相册”（高频日志）。大相册分对了，按照片算的 GA 就很高；但大量冷门的小相册被拆散或混在一起，按相册算的 FGA 就很低。<strong>按相册算才能看出解析器能否处理长尾的冷门模板。</strong></p>
+  <p class="callout">论文里说的“高出 66.8%”是<strong>相对提升</strong>，例如 FGA 92.4 ÷ 55.4 ≈ 1.668。</p>
+
+  <h3>测试一（RQ1）：准确率</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>方法</th><th class="num">GA</th><th class="num">FGA</th><th class="num">PA</th><th class="num">FTA</th></tr></thead>
+    <tbody>
+      <tr><td>AEL</td><td class="num">85.6</td><td class="num">55.5</td><td class="num">44.2</td><td class="num">25.2</td></tr>
+      <tr><td>Drain</td><td class="num">84.3</td><td class="num">55.4</td><td class="num">46.8</td><td class="num">28.2</td></tr>
+      <tr><td>UniParser</td><td class="num">71.6</td><td class="num">57.8</td><td class="num">73.0</td><td class="num">31.7</td></tr>
+      <tr><td>LogPPT</td><td class="num">61.2</td><td class="num">57.4</td><td class="num">73.6</td><td class="num">47.8</td></tr>
+      <tr class="hl"><td><strong>LILAC</strong></td><td class="num"><strong>92.7</strong></td><td class="num"><strong>92.4</strong></td><td class="num"><strong>84.2</strong></td><td class="num"><strong>81.0</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p>14 个数据集的平均值（%）。在最严格的 FTA 上，LILAC 在 14 个数据集上<strong>全部排名第一</strong>。</p>
+  <p><strong>稳定性</strong>：论文用箱线图（图 5）看各方法在 14 个系统上的成绩分布，箱子越窄说明发挥越稳定。LILAC 的箱子最窄，四项指标的标准差约 7%～15%；LogPPT 都在 26% 以上，在不同系统上成绩波动很大。</p>
+
+  <h3>测试二（RQ2）：消融实验</h3>
+  <p>消融实验的思路是每次去掉一个组件，看效果下降多少，下降越多说明该组件越重要。</p>
+  <p><strong>A. 例题相关的组件</strong>（完整 LILAC 的 FTA 为 81.0）：</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>去掉或替换的部分</th><th class="num">FTA</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>完全不给例题（w/o ICL）</td><td class="num">58.4 ↓27.9%</td><td>专家水平再高，不看例题直接答也差很多</td></tr>
+      <tr><td>例题随机挑</td><td class="num">66.7 ↓17.7%</td><td>例题不对题，参考价值很低</td></tr>
+      <tr><td>候选随机采</td><td class="num">68.3 ↓15.7%</td><td>例题库代表性差</td></tr>
+      <tr><td>候选改用 LogPPT 的采样</td><td class="num">74.9 ↓7.5%</td><td>好一些，但仍不如 LILAC 的分组采样</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>B. 例题数量的影响</strong>（图 6，候选 8～128 个，例题 1～8 个）：</p>
+  <ul>
+    <li><strong>例题库越大越好</strong>：例题数为 3 时，候选 8 / 32 / 128 个对应的 FTA 约为 75% / 81% / 85%；</li>
+    <li><strong>只给 1 个例题最差</strong>：只看一个例子容易以偏概全（归纳偏差）；</li>
+    <li><strong>3 个以上基本稳定</strong>：再多收益有限；</li>
+    <li>综合标注成本和效果，默认选 <strong>32 个候选 + 3 个例题</strong>，只需人工标注 32 条日志。</li>
+  </ul>
+  <p><strong>C. 解析缓存的作用</strong>：直接让 LLM 不用缓存、逐条处理 360 万条日志，费用和时间都承受不了。所以作者换了个办法：<strong>把同一套缓存装到便宜的小模型 LogPPT（RoBERTa）上</strong>，看缓存能带来多少提升。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th></th><th class="num">GA</th><th class="num">FGA</th><th class="num">PA</th><th class="num">FTA</th></tr></thead>
+    <tbody>
+      <tr><td>LogPPT 原版</td><td class="num">61.2</td><td class="num">57.4</td><td class="num">73.6</td><td class="num">47.8</td></tr>
+      <tr class="hl"><td>加上解析缓存</td><td class="num">90.8</td><td class="num">89.0</td><td class="num">78.0</td><td class="num">67.4</td></tr>
+    </tbody>
+  </table></div>
+  <p>分组类指标大幅提升，说明缓存确实修正了模型前后不一致的问题。</p>
+
+  <h3>测试三（RQ3）：换用不同的 LLM</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>LLM</th><th class="num">规模</th><th class="num">FTA</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>ChatGPT</td><td class="num">175B</td><td class="num">81.0</td><td>默认模型</td></tr>
+      <tr><td>Davinci</td><td class="num">175B</td><td class="num">81.5</td><td>更擅长文本生成，略好</td></tr>
+      <tr><td>Curie</td><td class="num">13B</td><td class="num">71.2</td><td>最弱，但仍远高于基线中最好的 47.8</td></tr>
+    </tbody>
+  </table></div>
+  <p>LLM 越强，LILAC 的效果越好；即使换成小模型，LILAC 依然领先。它的优势主要来自<strong>框架设计</strong>，而不只是依赖某个特定的大模型。</p>
+
+  <h3>测试四（RQ4）：速度</h3>
+  <p><strong>采样速度</strong>：LogPPT 的耗时随候选数线性增长，128 个候选要 5397 秒；LILAC 始终约 19 秒，最高快 278 倍。</p>
+  <p><strong>解析速度</strong>（处理平均 360 万条日志，秒）：</p>
+  <div class="bars" role="img" aria-label="平均解析时间：LogPPT 4097.6 秒，UniParser 2293.8 秒，AEL 1793.6 秒，LILAC 569.6 秒，Drain 425.4 秒">
+    <div class="bar-row"><span class="name">LogPPT</span><div class="track"><i style="width:100%"></i></div><span class="val">4097.6</span></div>
+    <div class="bar-row"><span class="name">UniParser</span><div class="track"><i style="width:55.98%"></i></div><span class="val">2293.8</span></div>
+    <div class="bar-row"><span class="name">AEL</span><div class="track"><i style="width:43.77%"></i></div><span class="val">1793.6</span></div>
+    <div class="bar-row me"><span class="name">LILAC</span><div class="track"><i class="cache" style="width:9.19%"></i><i class="llm" style="width:4.71%"></i></div><span class="val">569.6</span></div>
+    <div class="bar-row"><span class="name">Drain</span><div class="track"><i style="width:10.38%"></i></div><span class="val">425.4</span></div>
+  </div>
+  <p class="legend"><span><i style="background:var(--accent)"></i>LILAC 翻手册（缓存操作）376.5 秒</span><span><i style="background:var(--param)"></i>LILAC 问专家（LLM 查询）193.1 秒</span></p>
+  <p class="big">360 万个问题，只问了专家约 <em>280</em> 次</p>
+  <p>真实模板数是 249 个，其余全部靠翻手册解决；逐条提问的 LLM 方法则要问 360 万次。多出来的约 30 次，是专家偶尔答错、导致手册对不上而产生的额外查询。</p>
+</section>
+
+<section id="summary">
+  <h2><span class="no">8</span>一句话总结</h2>
+  <p class="callout"><strong>LILAC = 一位昂贵但博学的专家（LLM）+ 一套精心挑选的例题（ICL 采样与选择）+ 一本会自我修正的答案手册（自适应解析缓存）。</strong><br>例题让专家答得准，手册让专家很少需要出场，手册的自我修正又抵消了专家前后不一致的问题。最终准确率大幅领先，速度接近最快的传统工具。</p>
+</section>
+
+<section id="notes">
+  <h2><span class="no">9</span>阅读时值得留意的地方</h2>
+  <ul>
+    <li><strong>数据泄露</strong>：LLM 会不会在训练中见过这些数据集的答案？作者的论据是：不给例题时效果明显变差，说明不是背出来的；而且所用模型在标注数据公开前就已停止更新。</li>
+    <li><strong>隐私</strong>：企业日志里有敏感信息，不一定适合交给外部 LLM，可以换成本地部署的模型。</li>
+    <li><strong>人工成本</strong>：每个系统需要人工标注约 32 条日志作为例题，成本不高，但也不是零。</li>
+    <li><strong>原文中的小出入</strong>：5.2.1 节正文里，“随机挑例题”和“随机采候选”对应的 FTA 降幅与表 2 对调了；“改用 LogPPT 采样”正文写 FTA 降 14.2%，表 2 中是 7.5%。上面的表格以表 2 为准。</li>
+  </ul>
+</section>
+
+</main>
+</div>
+
+<footer>本页是对原论文的讲解，表格中的数字摘自原文，方法与实验细节以原论文为准：<a href="https://doi.org/10.1145/3643733" style="color:var(--accent)">doi.org/10.1145/3643733</a></footer>

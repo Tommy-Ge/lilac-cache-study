@@ -1,0 +1,226 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/Proxifier/Proxifier_full.log
+===========================================
+Line-0/21320: No match. proxy.cse.cuhk.edu.hk:5070 close, 0 bytes sent, 0 bytes received, lifetime <1 sec
+queried_new_template:  <*> close, <*> bytes sent, <*> bytes received, lifetime <*>
+===========================================
+Query times:  1
+===========================================
+Line-12/21320: No match. proxy.cse.cuhk.edu.hk:5070 close, 1228 bytes (1.19 KB) sent, 0 bytes received, lifetime <1 sec
+queried_new_template:  <*> close, <*> bytes (<*>) sent, <*> bytes received, lifetime <*>
+===========================================
+Query times:  2
+===========================================
+Line-13/21320: No match. proxy.cse.cuhk.edu.hk:5070 open through proxy proxy.cse.cuhk.edu.hk:5070 HTTPS
+queried_new_template:  <*> open through proxy <*> HTTPS
+===========================================
+Query times:  3
+===========================================
+Line-48/21320: No match. proxy.cse.cuhk.edu.hk:5070 close, 1036 bytes (1.01 KB) sent, 34151 bytes (33.3 KB) received, lifetime <1 sec
+queried_new_template:  <*> close, <*> bytes (<*>) sent, <*> bytes (<*>) received, lifetime <*>
+===========================================
+Query times:  4
+===========================================
+Line-69/21320: No match. proxy.cse.cuhk.edu.hk:5070 close, 451 bytes sent, 18846 bytes (18.4 KB) received, lifetime <1 sec
+queried_new_template:  <*> close, <*> bytes sent, <*> bytes (<*>) received, lifetime <*>
+===========================================
+Query times:  5
+===========================================
+Line-2296/21320: No match. 183.62.156.108:22 open through proxy socks.cse.cuhk.edu.hk:1080 SOCKS5
+LLM call failed (RateLimitError), retry 1
+LLM call failed (RateLimitError), retry 2
+LLM call failed (RateLimitError), retry 3
+LLM call failed (RateLimitError), retry 4
+queried_new_template:  <*> open through proxy <*> SOCKS5
+===========================================
+Query times:  6
+===========================================
+Line-2582/21320: No match. tcpconn6.tencent.com:443 error : A connection request was canceled before the completion.
+queried_new_template:  <*> error : A connection request was canceled before the completion.
+===========================================
+Query times:  7
+===========================================
+Line-2586/21320: No match. tcpconn4.tencent.com:80 error : Could not connect through proxy proxy.cse.cuhk.edu.hk:5070 - Proxy closed the connection unexpectedly.
+queried_new_template:  <*> error : Could not connect through proxy <*> - Proxy closed the connection unexpectedly.
+===========================================
+Query times:  8
+===========================================
+Line-4103/21320: No match. long.weixin.qq.com:8080 error : Could not connect through proxy proxy.cse.cuhk.edu.hk:5070 - Proxy server cannot establish a connection with the target, status code 403
+queried_new_template:  <*> error : Could not connect through proxy <*> - Proxy server cannot establish a connection with the target, status code <*>
+===========================================
+Query times:  9
+Finished processing line:  4264
+Finished processing line:  8528
+Finished processing line:  12792
+===========================================
+Line-15022/21320: No match. 183.192.199.149:8080 error : Could not connect to proxy proxy.cse.cuhk.edu.hk:5070 - Could not resolve proxy.cse.cuhk.edu.hk error 11001
+queried_new_template:  <*> error : Could not connect to proxy <*> - Could not resolve <*> error <*>
+===========================================
+Query times:  10
+Finished processing line:  17056
+===========================================
+Line-18136/21320: No match. bolt.dropbox.com:443 error : Could not connect to proxy proxy.cse.cuhk.edu.hk:5070 - connection attempt failed with error 10061
+queried_new_template:  <*> error : Could not connect to proxy <*> - connection attempt failed with error <*>
+===========================================
+Query times:  11
+Finished processing line:  21320
+Total query:  11
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:00:35.465729]
+
+=== Evaluation on Proxifier ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_kimi-k3/Proxifier_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/11 [00:00<?, ?it/s]100%|██████████| 11/11 [00:00<00:00, 1794.11it/s]
+Grouping_Accuracy (GA): 1.0000, FGA: 1.0000,
+Grouping Accuracy calculation done. [Time taken: 0.019]
+Parsing_Accuracy (PA): 1.0000
+Parsing Accuracy calculation done. [Time taken: 0.001]
+  0%|          | 0/11 [00:00<?, ?it/s]100%|██████████| 11/11 [00:00<00:00, 12717.02it/s]
+PTA: 1.0000, RTA: 1.0000 FTA: 1.0000
+Identify : 11, Groundtruth : 11
+Template-level accuracy calculation done. [Time taken: 0.004]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 13909,
+      "completion_tokens": 983
+    }
+  },
+  "Hadoop": {
+    "queries": 240,
+    "post_process_calls": 240,
+    "add_calls": 240,
+    "add_insert=True": 240,
+    "add_with_relevant": 212,
+    "llm": {
+      "calls": 238,
+      "prompt_tokens": 101734,
+      "completion_tokens": 6323,
+      "retries": 1
+    }
+  },
+  "BGL": {
+    "queries": 333,
+    "post_process_calls": 334,
+    "add_calls": 333,
+    "add_insert=True": 333,
+    "add_with_relevant": 329,
+    "llm": {
+      "calls": 325,
+      "prompt_tokens": 114893,
+      "completion_tokens": 9171,
+      "retries": 2
+    }
+  },
+  "Linux": {
+    "queries": 360,
+    "post_process_calls": 360,
+    "add_calls": 360,
+    "add_insert=True": 360,
+    "add_with_relevant": 358,
+    "llm": {
+      "calls": 353,
+      "prompt_tokens": 116152,
+      "completion_tokens": 8291
+    }
+  },
+  "Mac": {
+    "queries": 681,
+    "post_process_calls": 683,
+    "add_calls": 681,
+    "add_insert=True": 681,
+    "add_with_relevant": 675,
+    "llm": {
+      "cache_hits": 117,
+      "calls": 552,
+      "prompt_tokens": 227346,
+      "completion_tokens": 20347,
+      "retries": 19
+    }
+  },
+  "Apache": {
+    "queries": 29,
+    "post_process_calls": 29,
+    "add_calls": 29,
+    "add_insert=True": 29,
+    "add_with_relevant": 16,
+    "llm": {
+      "calls": 29,
+      "prompt_tokens": 10107,
+      "completion_tokens": 705,
+      "retries": 5
+    }
+  },
+  "HPC": {
+    "queries": 75,
+    "post_process_calls": 75,
+    "add_calls": 75,
+    "add_insert=True": 75,
+    "add_with_relevant": 74,
+    "llm": {
+      "calls": 64,
+      "prompt_tokens": 21072,
+      "completion_tokens": 1520,
+      "retries": 14
+    }
+  },
+  "HealthApp": {
+    "queries": 160,
+    "post_process_calls": 160,
+    "add_calls": 160,
+    "add_insert=True": 160,
+    "add_with_relevant": 102,
+    "llm": {
+      "retries": 32,
+      "calls": 122,
+      "prompt_tokens": 42196,
+      "completion_tokens": 2972
+    }
+  },
+  "OpenStack": {
+    "queries": 48,
+    "post_process_calls": 48,
+    "add_calls": 48,
+    "add_insert=True": 48,
+    "add_with_relevant": 47,
+    "llm": {
+      "calls": 48,
+      "prompt_tokens": 22380,
+      "completion_tokens": 1284,
+      "retries": 9
+    }
+  },
+  "Proxifier": {
+    "queries": 11,
+    "post_process_calls": 11,
+    "add_calls": 11,
+    "add_insert=True": 11,
+    "add_with_relevant": 10,
+    "llm": {
+      "calls": 11,
+      "prompt_tokens": 4761,
+      "completion_tokens": 338,
+      "retries": 4
+    }
+  }
+}
+  Dataset  parse_time  identified_templates  ground_templates    GA    PA   FGA   PTA   RTA   FTA
+  OpenSSH        -1.0                    35                38 0.748 1.000 0.877 0.943 0.868 0.904
+   Hadoop        -1.0                   240               236 0.915 0.897 0.954 0.842 0.856 0.849
+      BGL        -1.0                   333               320 0.920 0.978 0.922 0.802 0.834 0.818
+    Linux        -1.0                   360               338 0.410 0.181 0.914 0.756 0.805 0.779
+      Mac        -1.0                   681               626 0.881 0.699 0.883 0.620 0.674 0.646
+   Apache        -1.0                    29                29 1.000 0.999 1.000 0.897 0.897 0.897
+      HPC        -1.0                    75                74 0.873 0.998 0.980 0.920 0.932 0.926
+HealthApp        -1.0                   160               156 1.000 0.619 0.981 0.838 0.859 0.848
+OpenStack        -1.0                    48                48 1.000 1.000 1.000 0.958 0.958 0.958
+Proxifier        -1.0                    11                11 1.000 1.000 1.000 1.000 1.000 1.000

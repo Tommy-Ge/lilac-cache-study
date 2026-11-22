@@ -1,0 +1,216 @@
+https://api.deepseek.com/v1
+Parsing file: ../../full_dataset/OpenSSH/OpenSSH_full.log
+===========================================
+Line-0/638947: No match. reverse mapping checking getaddrinfo for ns.marryaldkfaczcz.com [173.234.31.186] failed - POSSIBLE BREAK-IN ATTEMPT!
+queried_new_template:  reverse mapping checking getaddrinfo for <*> [<*>] failed - POSSIBLE BREAK-IN ATTEMPT!
+===========================================
+Query times:  1
+===========================================
+Line-1/638947: No match. Invalid user webmaster from 173.234.31.186
+queried_new_template:  Invalid user <*> from <*>
+===========================================
+Query times:  2
+===========================================
+Line-2/638947: No match. input_userauth_request: invalid user webmaster [preauth]
+queried_new_template:  input_userauth_request: invalid user <*> [preauth]
+===========================================
+Query times:  3
+===========================================
+Line-3/638947: No match. pam_unix(sshd:auth): check pass; user unknown
+queried_new_template:  pam_unix(sshd:auth): check pass; user unknown
+===========================================
+Query times:  4
+===========================================
+Line-4/638947: No match. Failed password for invalid user webmaster from 173.234.31.186 port 38926 ssh2
+queried_new_template:  Failed password for invalid user <*> from <*> port <*> ssh2
+===========================================
+Query times:  5
+===========================================
+Line-5/638947: No match. Connection closed by 173.234.31.186 [preauth]
+queried_new_template:  Connection closed by <*> [preauth]
+===========================================
+Query times:  6
+===========================================
+Line-11/638947: No match. Received disconnect from 52.80.34.196: 11: Bye Bye [preauth]
+queried_new_template:  Received disconnect from <*>: <*>: Bye Bye [preauth]
+===========================================
+Query times:  7
+===========================================
+Line-23/638947: No match. pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=5.36.59.76.dynamic-dsl-ip.omantel.net.om user=root
+queried_new_template:  pam_unix(sshd:auth): authentication failure; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>
+===========================================
+Query times:  8
+===========================================
+Line-24/638947: No match. Failed password for root from 5.36.59.76 port 42393 ssh2
+queried_new_template:  Failed password for <*> from <*> port <*> ssh2
+===========================================
+Query times:  9
+===========================================
+Line-25/638947: No match. message repeated 5 times: [ Failed password for root from 5.36.59.76 port 42393 ssh2]
+queried_new_template:  message repeated <*> times: [ Failed password for <*> from <*> port <*> ssh2]
+===========================================
+Query times:  10
+===========================================
+Line-26/638947: No match. Disconnecting: Too many authentication failures for root [preauth]
+queried_new_template:  Disconnecting: Too many authentication failures for <*> [preauth]
+===========================================
+Query times:  11
+===========================================
+Line-27/638947: No match. PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=5.36.59.76.dynamic-dsl-ip.omantel.net.om user=root
+queried_new_template:  PAM <*> more authentication failures; logname=<*> uid=<*> euid=<*> tty=<*> ruser=<*> rhost=<*> user=<*>
+===========================================
+Query times:  12
+===========================================
+Line-28/638947: No match. PAM service(sshd) ignoring max retries; 6 > 3
+queried_new_template:  PAM service(sshd) ignoring max retries; <*> > <*>
+===========================================
+Query times:  13
+===========================================
+Line-132/638947: No match. Did not receive identification string from 123.235.32.19
+queried_new_template:  Did not receive identification string from <*>
+===========================================
+Query times:  14
+===========================================
+Line-149/638947: No match. error: Received disconnect from 195.154.37.122: 3: com.jcraft.jsch.JSchException: Auth fail [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: <*>: Auth fail [preauth]
+===========================================
+Query times:  15
+===========================================
+Line-165/638947: No match. Received disconnect from 103.207.39.165: 11: Closed due to user request. [preauth]
+queried_new_template:  Received disconnect from <*>: <*>: Closed due to user request. [preauth]
+===========================================
+Query times:  16
+===========================================
+Line-311/638947: No match. error: Received disconnect from 103.99.0.122: 14: No more user authentication methods available. [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: No more user authentication methods available. [preauth]
+===========================================
+Query times:  17
+===========================================
+Line-862/638947: No match. Accepted password for fztu from 119.137.62.142 port 49116 ssh2
+queried_new_template:  Accepted password for <*> from <*> port <*> ssh2
+===========================================
+Query times:  18
+===========================================
+Line-863/638947: No match. pam_unix(sshd:session): session opened for user fztu by (uid=0)
+queried_new_template:  pam_unix(sshd:session): session opened for user <*> by (uid=<*>)
+===========================================
+Query times:  19
+===========================================
+Line-869/638947: No match. Received disconnect from 119.137.62.142: 11: disconnected by user
+queried_new_template:  Received disconnect from <*>: <*>: disconnected by user
+===========================================
+Query times:  20
+===========================================
+Line-870/638947: No match. pam_unix(sshd:session): session closed for user fztu
+queried_new_template:  pam_unix(sshd:session): session closed for user <*>
+===========================================
+Query times:  21
+===========================================
+Line-1755/638947: No match. fatal: Write failed: Connection reset by peer [preauth]
+queried_new_template:  fatal: Write failed: Connection reset by peer [preauth]
+===========================================
+Query times:  22
+===========================================
+Line-3214/638947: No match. fatal: Read from socket failed: Connection reset by peer [preauth]
+queried_new_template:  fatal: Read from socket failed: Connection reset by peer [preauth]
+===========================================
+Query times:  23
+===========================================
+Line-38862/638947: No match. Bad packet length 1819045217. [preauth]
+queried_new_template:  Bad packet length <*>. [preauth]
+===========================================
+Query times:  24
+===========================================
+Line-38863/638947: No match. Disconnecting: Packet corrupt [preauth]
+queried_new_template:  Disconnecting: Packet corrupt [preauth]
+===========================================
+Query times:  25
+===========================================
+Line-41299/638947: No match. Address 82.209.247.10 maps to mail.trionis.ru, but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!
+queried_new_template:  Address <*> maps to <*> but this does not map back to the address - POSSIBLE BREAK-IN ATTEMPT!
+===========================================
+Query times:  26
+===========================================
+Line-41302/638947: No match. Received disconnect from 82.209.247.10: 11: [preauth]
+queried_new_template:  Received disconnect from <*>: <*>: [preauth]
+===========================================
+Query times:  27
+===========================================
+Line-51382/638947: No match. fatal: no hostkey alg [preauth]
+queried_new_template:  fatal: no hostkey alg [preauth]
+===========================================
+Query times:  28
+===========================================
+Line-65081/638947: No match. Bad protocol version identification 'SSH-2.0_CoreLab-1.0' from 193.201.224.232 port 8864
+queried_new_template:  Bad protocol version identification <*> from <*> port <*>
+===========================================
+Query times:  29
+===========================================
+Line-119623/638947: No match. error: Received disconnect from 195.154.45.62: 3: com.jcraft.jsch.JSchException: timeout in waiting for rekeying process. [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: <*>: timeout in waiting for rekeying process. [preauth]
+===========================================
+Query times:  30
+Finished processing line:  127789
+===========================================
+Line-145052/638947: No match. error: connect_to 10.10.34.41 port 22: failed.
+queried_new_template:  error: connect_to <*> port <*>: failed.
+===========================================
+Query times:  31
+===========================================
+Line-163565/638947: No match. Corrupted MAC on input. [preauth]
+queried_new_template:  Corrupted MAC on input. [preauth]
+===========================================
+Query times:  32
+===========================================
+Line-195125/638947: No match. error: Received disconnect from 212.83.176.1: 3: org.vngx.jsch.userauth.AuthCancelException: User authentication canceled by user [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: <*>: User authentication canceled by user [preauth]
+===========================================
+Query times:  33
+===========================================
+Line-236362/638947: No match. error: Received disconnect from 10.10.5.111: 13: Authentication cancelled by user. [preauth]
+queried_new_template:  error: Received disconnect from <*>: <*>: Authentication cancelled by user. [preauth]
+===========================================
+Query times:  34
+Finished processing line:  255578
+Finished processing line:  383367
+Finished processing line:  511156
+===========================================
+Line-523139/638947: No match. Received disconnect from 111.222.107.90: 11: Disconnect requested by Windows SSH Client.
+queried_new_template:  Received disconnect from <*>: <*>: Disconnect requested by Windows SSH Client.
+===========================================
+Query times:  35
+Finished processing line:  638945
+Total query:  35
+start writing log structured csv.
+end writing log structured csv.
+Parsing done. [Time taken: 0:12:18.165669]
+
+=== Evaluation on OpenSSH ===
+parsing time:  -1
+../../result/result_LILAC_full_32_3_kimi-k3/OpenSSH_full.log_structured.csv
+Start compute grouping accuracy
+  0%|          | 0/38 [00:00<?, ?it/s] 24%|██▎       | 9/38 [00:00<00:00, 82.79it/s] 50%|█████     | 19/38 [00:00<00:00, 91.86it/s] 76%|███████▋  | 29/38 [00:00<00:00, 94.88it/s]100%|██████████| 38/38 [00:00<00:00, 91.95it/s]
+Grouping_Accuracy (GA): 0.7481, FGA: 0.8767,
+Grouping Accuracy calculation done. [Time taken: 0.549]
+Parsing_Accuracy (PA): 0.9996
+Parsing Accuracy calculation done. [Time taken: 0.026]
+  0%|          | 0/35 [00:00<?, ?it/s]100%|██████████| 35/35 [00:00<00:00, 1530.53it/s]
+PTA: 0.9429, RTA: 0.8684 FTA: 0.9041
+Identify : 35, Groundtruth : 38
+Template-level accuracy calculation done. [Time taken: 0.110]
+{
+  "OpenSSH": {
+    "queries": 35,
+    "post_process_calls": 35,
+    "add_calls": 35,
+    "add_insert=True": 35,
+    "add_with_relevant": 18,
+    "llm": {
+      "calls": 35,
+      "prompt_tokens": 13909,
+      "completion_tokens": 983
+    }
+  }
+}
+Dataset  parse_time  identified_templates  ground_templates    GA  PA   FGA   PTA   RTA   FTA
+OpenSSH        -1.0                    35                38 0.748 1.0 0.877 0.943 0.868 0.904

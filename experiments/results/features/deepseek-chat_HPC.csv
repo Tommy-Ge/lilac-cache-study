@@ -1,0 +1,77 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+<*> failed to configure resourcemgmt subsystem err = <*>,50,0,1.0,False,0,0,1,50
+ClusterFileSystem: ServerFileSystem domain <*> is no longer served by node <*>,8152,0,1.0,False,1167,7,8,6985
+ClusterFileSystem: There is no server for ServerFileSystem domain <*>,5126,0,1.0,False,101,2,3,5025
+Command Cancelled - cluster would lose quorum,1,0,1.0,False,0,0,1,1
+Command Failed on: <*>,194,0,1.0,False,69,12,13,125
+Command has been aborted,257,0,1.0,False,0,0,1,257
+Command has completed successfully,1741,0,1.0,False,0,0,1,1741
+Component State Change: Component <*> is in the available state (HWID=<*>),2869,0,1.0,False,357,1,2,2512
+Failed subcommands <*>,88,0,1.0,False,0,0,1,88
+Fan speeds ( <*> ),21772,0,1.0,False,0,0,1,21772
+Link error,4002,0,1.0,False,0,0,1,4002
+Link error on broadcast tree <*>,1167,0,0.8,False,0,0,1,1167
+Link in reset,2344,0,1.0,False,0,0,1,2344
+Link ok,2257,0,1.0,True,0,0,1,2257
+Linkerror event interval expired,84894,0,1.0,False,0,0,1,84894
+NIFF: node <*> detected a failed network connection on network <*> via interface <*>,1127,0,1.0,False,0,0,1,1127
+NIFF: node <*> has detected an available network connection on network <*> via interface <*>,23121,0,1.0,False,0,0,1,23121
+PSU status ( <*> ),47,0,0.6,False,0,0,2,26
+ServerFileSystem domain <*> is full,38,0,1.0,False,0,0,3,19
+ServerFileSystem: An ServerFileSystem domain panic has occurred on <*>,70,0,1.0,False,0,0,1,70
+ServerFileSystem: ServerFileSystem domain <*> is full,2561,0,1.0,False,74,2,3,2487
+Targeting domains:<*> and nodes:<*>,2108,0,1.0,False,0,0,2,1292
+Temperature (<*>) exceeds warning threshold,941,0,1.0,False,0,0,1,941
+active,1263,0,1.0,True,0,0,1,1263
+ambient=<*>,54739,0,1.0,False,0,0,1,54739
+ambient=<*> threshold exceeded,28,28,1.0,False,0,0,1,28
+blocked,2286,0,1.0,True,0,0,1,2286
+boot (command <*>),13414,0,1.0,False,0,0,1,13414
+boot (command <*>) Error: CMF-Port This node\047s port is not connected,1,0,1.0,False,0,0,1,1
+boot (command <*>) Error: Console-Busy Port already in use,11,0,1.0,False,0,0,1,11
+boot (command <*>) Error: HALT asserted\ cannot continue,167,0,1.0,False,0,0,1,167
+boot (command <*>) Error: System could not find kernel,3,0,1.0,False,0,0,1,3
+boot (command <*>) Error: Unknown We failed to determine the state of this node,94,0,1.0,False,0,0,1,94
+boot (command <*>) Error: node went to SRM while booting,7,0,1.0,False,0,0,1,7
+boot (command <*>) Error: node went to SRM while trying to boot,25,0,1.0,False,0,0,1,25
+boot (command <*>) Error: timeout waiting for Loading LMF licenses,23,0,1.0,False,0,0,1,23
+boot (command <*>) Error: timeout while booting.,3,0,1.0,False,0,0,1,3
+bootGenvmunix (command <*>),262,0,1.0,True,0,0,1,262
+bootGenvmunix (command <*>) Error: Timeout waiting for system to come up: <ABORT code completed>,3,0,1.0,False,0,0,1,3
+bootGenvmunix (command <*>) Error: node returned to srm while booting: <ABORT code completed>,1,0,1.0,False,0,0,1,1
+closing,70,0,1.0,True,0,0,1,70
+clusterAddMember (command <*>),264,0,1.0,True,0,0,1,264
+clusterAddMember (command <*>) Error: Cannot run clusterAddMember\ because node-<*> connection state is <*> and needs to be <*>,3,0,0.4,False,0,0,1,3
+clusterAddMember (command <*>) Error: cluster_add_member failed unexpectedly\ check /cluster/admin/cluster_add_member.log: <ABORT code errored: kill: <*>: no such process>,1,0,1.0,False,0,0,1,1
+configured out,19839,0,1.0,False,0,0,1,19839
+critical,4629,0,1.0,True,0,0,1,4629
+fan failure\ ambient=<*>,2,0,1.0,True,0,0,1,2
+halt (command <*>),714,0,1.0,True,98,1,2,616
+halt (command <*>) Error: timeout waiting for SRM prompt,9,0,1.0,False,0,0,1,9
+haltcluster (command <*>),44,0,1.0,True,0,0,1,44
+haltcluster (command <*>) Error: haltcluster: bad spawn id,6,0,1.0,False,0,0,1,6
+haltcluster (command <*>) Error: timeout waiting for SRM prompts,8,0,1.0,False,0,0,1,8
+inconsistent nodesets <*>,316,316,0.8,False,0,0,3,199
+inconsistent nodesets node-<*> <*> <ok> node-<*> <*> <ok> node-<*> <*> <ok> node-<*> <*> <ok> node-<*> <*> <ok>,481,0,1.0,False,0,0,1,481
+link errors remain current,13645,0,1.0,False,0,0,1,13645
+member_delete (command <*>),15,0,1.0,True,0,0,1,15
+member_delete (command <*>) Error: <*> is NOT a member of cluster <*>,2,0,1.0,False,0,0,1,2
+member_delete (command <*>) Error: node is up according to cluster_get_info,1,0,1.0,False,0,0,1,1
+no recent update,61,0,1.0,False,0,0,1,61
+normal,45818,0,1.0,True,0,0,1,45818
+not responding,12367,0,1.0,False,0,0,1,12367
+power/control ok,81,0,1.0,True,0,0,1,81
+power/control problem,355,0,1.0,False,0,0,1,355
+psu failure\ ambient=<*>,517,0,1.0,False,0,0,1,517
+responding,181,0,1.0,True,0,0,1,181
+risBoot (command <*>),268,0,1.0,True,0,0,1,268
+risBoot (command <*>) Error: Timed out while waiting for SRM prompt: <ABORT code completed>,5,0,1.0,False,0,0,1,5
+risBoot (command <*>) Error: failed to RIS boot: <ABORT code completed>,3,0,1.0,False,0,0,1,3
+running,30064,0,1.0,True,0,0,1,30064
+starting,148,0,1.0,True,0,0,1,148
+unknown,55,0,1.0,True,0,0,1,55
+update received,34,0,1.0,False,0,0,1,34
+wait (command <*>),12982,0,1.0,True,0,0,1,12982
+wait (command <*>) Error: Console-Busy Port already in use,1,0,1.0,True,0,0,1,1
+wait (command <*>) Error: Unknown We failed to determine the state of this node,1,0,1.0,True,0,0,1,1
+warning,49741,0,1.0,True,0,0,1,49741

@@ -1,0 +1,161 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+<*> block report,185,0,0.4,False,0,0,1,185
+Alarm uploadStaticsToDB totalSteps=<*>,307,0,1.0,False,0,0,1,307
+FAILED_ERROR_DATA,10,0,1.0,True,0,0,1,10
+InsertCallBack() onSuccess type = <*> data=<*>,437,0,1.0,False,0,0,1,437
+InsertEvent success begin:<*> end:<*>,436,0,1.0,False,0,0,1,436
+MyGetDetailDataCallback onResult bundle == <*>,5,0,0.6,False,0,0,1,5
+MyServiceConn connect <*>,5,0,1.0,False,0,0,1,5
+REPORT : <*> <*> <*> <*>,23539,0,0.6,False,0,0,1,23539
+SystemClock.elapsedRealtime(): <*>,5,0,1.0,True,0,0,1,5
+"aggregateHiHealthData aggregateOption is HiAggregateOption{startTime=<*>, endTime=<*>, type=[<*>, <*>], alignType=<*>, aggregateType=<*>, groupUnitType=<*>}",21,0,0.6,False,0,0,1,21
+aggregateHiHealthData() checkAppType <*> appID = <*> id = <*> time= <*>,21,0,1.0,False,0,0,1,21
+"aggregateHiHealthData() time = <*>, totalTime = <*>",21,0,1.0,False,0,0,1,21
+aggregateHiHealthDataEx() checkAppType <*> appID = <*>,21,0,1.0,True,0,0,1,21
+"bulkSaveDetailHiHealthData() size = <*>,totalTime = <*>",744,0,1.0,False,0,0,1,744
+calculateAltitudeWithCache totalAltitude=<*>,27426,0,1.0,False,0,0,1,27426
+calculateCaloriesWithCache totalCalories=<*>,27426,0,1.0,False,0,0,1,27426
+"checkCurrentDay a new day comes , reset basicSyncCondition, currentDay is <*> oldDay is <*>",11,0,1.0,False,0,0,1,11
+"checkFirstSyncByType no such data in db ,type is <*> deviceCode is <*>",705,0,1.0,False,0,0,1,705
+checkInsertStatus stepStatSum or calorieStatSum is enough,705,0,1.0,False,0,0,1,705
+checkInsertStatus stepSum or calorieSum is enough,685,0,1.0,False,0,0,1,685
+checkLocalDataValue <*>,18,0,1.0,True,0,0,1,18
+checkSportDataNum setp and calories is too less,39,0,1.0,False,0,0,1,39
+clear(),11,0,1.0,True,0,0,1,11
+closeNotification...,15,0,1.0,True,0,0,1,15
+compareMidWareCacheAndLocalCache enter...,5,0,1.0,True,0,0,1,5
+context=com.huawei.health.manager.DaemonService@191aeab,1,0,1.0,True,0,0,1,1
+context=com.huawei.health.manager.DaemonService@3168a42,1,1,1.0,True,0,0,1,1
+context=com.huawei.health.manager.DaemonService@464b2d9,1,1,1.0,True,0,0,1,1
+context=com.huawei.health.manager.DaemonService@c6229ff,1,1,1.0,True,0,0,1,1
+context=com.huawei.health.manager.DaemonService@e1926d8,1,1,1.0,True,0,0,1,1
+createHealthNotification(),4,0,1.0,True,0,0,1,4
+deleteHealthNotification(),15,0,1.0,True,0,0,1,15
+"fetchDataSourceByType type = <*>,timeInterval = HiTimeInterval{startTime=<*>, endTime=<*>, timeZone=<*>}",7,0,1.0,False,0,0,1,7
+fetchPhoneDataClient,1,0,1.0,True,0,0,1,1
+flush sensor data,1617,0,1.0,False,0,0,1,1617
+flushTempCacheToDB by <*>,437,0,1.0,False,0,0,2,244
+getARDebugConfig,5,0,1.0,True,0,0,1,5
+"getAppContext() isAppValid health or wear, packageName = <*>",744,0,1.0,False,0,0,1,744
+getBinderPackageName packageName = <*>,3156,0,1.0,False,0,0,1,3156
+getCfgFile enter...,9,0,1.0,False,0,0,1,9
+getDeviceShutDownBoolean shutDown=<*>,5,0,1.0,False,0,0,1,5
+getDeviceShutDownTime shutDownTime=<*>,5,0,1.0,False,0,0,1,5
+getDiffTotalAltitude= <*>,5,0,0.2,True,0,0,1,5
+getDiffTotalCalories,5,0,1.0,True,0,0,1,5
+getDiffTotalCalories= <*>,5,0,0.4,True,0,0,1,5
+getDiffTotalSteps= <*>##<*>,32,0,0.6,False,0,0,1,32
+getFirstStartDaemonFromUI: <*>,5,0,1.0,True,0,0,1,5
+getGoalNotificationShowStatus,5,0,1.0,True,0,0,1,5
+getGoalNotificationShowStatus= <*>,5,0,1.0,True,0,0,1,5
+"getHealthClientListByTime() dataClientIDs is null timeInterval = HiTimeInterval{startTime=<*>, endTime=<*>, timeZone=<*>}",7,0,1.0,False,0,0,1,7
+getIntercepterDistance from Prefence success and intercepterDistanceStr= <*>##<*>,5,0,0.0,False,0,0,1,5
+getLastSyncDBTime= <*>,5,0,1.0,True,0,0,1,5
+getMidWareCache mRemote=<*>,5,0,1.0,False,0,0,1,5
+getMidWareCache result=<*>,5,0,1.0,True,0,0,1,5
+getMidWareStepCountService: isSystemApp = <*>,15,0,1.0,False,0,0,1,15
+"getMidWareStepCountService: pkgName = <*>, service = <*>",15,0,1.0,False,0,0,1,15
+getServiceRestartRecord= <*>,5,0,1.0,True,0,0,1,5
+getStepCounterStatus,16,0,1.0,True,0,0,1,16
+getStepCounterStatus= <*>,16,0,1.0,True,0,0,1,16
+getStepsNotificationShowStatus,5,0,1.0,True,0,0,1,5
+getStepsNotificationShowStatus= <*>,5,0,1.0,True,0,0,1,5
+getStepsTarget,5,0,1.0,True,0,0,1,5
+getStepsTarget= <*>,5,0,1.0,True,0,0,1,5
+getStringHuid() who is <*>,68,0,1.0,False,0,0,1,68
+getTodayBasicStandardSteps= <*>##<*>##<*>,32,0,0.4,False,0,0,1,32
+getTodayNoSyncTotalValue datas is null or empty,11,0,1.0,False,0,0,1,11
+getTodaySportData mStepsRecordManager=<*>,206,0,0.8,False,0,0,1,206
+getTodayTotalDetailSteps = <*>##<*>##<*>##<*>##<*>##<*>,27447,0,0.4,False,0,0,1,27447
+getUserPreference key = <*>,9,0,1.0,False,0,0,2,7
+getVersion,5,0,1.0,True,0,0,1,5
+getVersion= <*>,5,0,1.0,True,0,0,1,5
+getWriteDBLastDataMinute,5,0,1.0,True,0,0,1,5
+getWriteDBLastDataMinute= <*>,5,0,1.0,True,0,0,1,5
+ifCanSync not! no cloud version,792,0,1.0,False,0,0,1,792
+"initBinder() app = <*>, packageName = <*>",10,0,1.0,False,0,0,1,10
+initCacheFromFile enter...,5,0,1.0,True,0,0,1,5
+initDataManager enter...,5,0,1.0,True,0,0,1,5
+initDataPrivacy the dataPrivacy is <*>,792,0,1.0,False,0,0,1,792
+"initDataPrivacy the dataPrivacy switch is open, start push health data!",792,0,1.0,False,0,0,1,792
+initDiffAltitude from File mAltitudeDiff=<*>,1,0,1.0,False,0,0,1,1
+initDiffCaloriesfromFile mCaloriesDiff=<*>,1,0,1.0,False,0,0,1,1
+initEnviroument,11,0,1.0,True,0,0,1,11
+initExtendStepCounter <*>,5,0,1.0,True,0,0,1,5
+initStepCounter : deviceType <*>,5,0,1.0,False,0,0,1,5
+initSyncModel current SyncModel is <*>,5,0,1.0,False,0,0,1,5
+initTrackDistancefromFile from File mTrackDistance=<*>,1,0,1.0,False,0,0,1,1
+initUserPrivacy the userPrivacy is <*>,792,0,1.0,False,0,0,1,792
+"initUserPrivacy the userPrivacy switch is open, start push user data!",792,0,1.0,False,0,0,1,792
+insert conflict event timeBegin <*> timeEnd <*>,1,0,1.0,False,0,0,1,1
+"insertHiHealthData() bulkSaveDetailHiHealthData fail errorCode = <*>,errorMessage = <*>",212,0,1.0,False,0,0,1,212
+insertHiHealthData() checkAppType <*> appID = <*>,744,0,1.0,False,0,0,1,744
+insertHiHealthData() end totalTime = <*>,744,0,1.0,False,0,0,1,744
+"insertHiHealthData() size = <*>,app = <*>,One Data Type = <*>,packageName = <*>,writeStatType = <*>",744,0,1.0,False,0,0,1,744
+isScreenOn <*>,227,0,1.0,True,0,0,2,185
+moveOldData(),5,0,1.0,True,0,0,1,5
+needAutoSync autoSyncSwitch is open,792,0,0.6,False,0,0,1,792
+"new date =<*>, type=<*>,old=<*>",7237,0,1.0,False,173,1,2,7064
+next day:<*>,11,0,1.0,False,0,0,1,11
+onBind intent = Intent { act=<*> pkg=<*> },5,0,1.0,False,0,0,1,5
+onCreate(),5,0,1.0,True,0,0,1,5
+onReceive action: <*>,3239,0,1.0,False,0,0,3,1617
+onStandStepChanged <*>,30161,0,1.0,False,0,0,1,30161
+onStartCommand Intent { cmp=<*> },5,0,1.0,False,0,0,1,5
+onStartCommand Intent { pkg=<*> cmp=<*> (has extras) },1,0,1.0,False,0,0,1,1
+policy=/system/emui/base:/system/emui/china:/vendor/etc:/odm/etc:/product/etc:/hw_odm:/hw_oem:/data/cust:/version/region_comm/china:/cust_spec,5,0,1.0,True,0,0,1,5
+processHandleBroadcastAction action:<*>,8602,0,1.0,False,5,1,4,6975
+reStartStepCounter,11,0,1.0,True,0,0,1,11
+readHiHealthData() checkAppType <*> appID = <*> id = <*> time = <*>,27,0,1.0,False,0,0,1,27
+"readHiHealthData() end time = <*>, totalTime = <*>",27,0,1.0,False,0,0,1,27
+"readHiHealthData() readOption = HiDataReadOption{startTime=<*>, endTime=<*>, type=[<*>], count = <*>, sortOrder=<*>, readType=<*>, alignType=<*>}",27,0,0.2,False,0,0,1,27
+readXmlIfSupportEX,9,0,1.0,True,0,0,1,9
+readXmlIfSupportEX result=<*>,9,0,1.0,False,0,0,1,9
+rebuild notification,4,0,1.0,False,0,0,1,4
+registerDynamicBroadcastReceiver,20,0,1.0,True,0,0,1,20
+registerLogCallback <*>,10,0,1.0,True,5,1,2,5
+registersensorsuccess: <*>,16,0,1.0,True,0,0,1,16
+reload : <*> restar <*>,16,0,1.0,False,0,0,1,16
+"saveHealthDetailData() deviceID = <*>,clientID=<*>,id=<*>",744,0,1.0,False,0,0,1,744
+"saveHealthDetailData() saveOneDetailData fail hiHealthData = <*>,type = <*>",288,0,1.0,False,0,0,1,288
+"saveRealTimeHealthDatasStat() size = <*>,totalTime = <*>",437,0,1.0,True,0,0,1,437
+"saveStatData() type =<*>,time = <*>,statClient = <*>,who is <*>",1172,0,1.0,False,0,0,1,1172
+"screen status unknown,think screen <*>",42,0,1.0,False,0,0,1,42
+sendSyncFailedBroadcast,792,0,1.0,True,0,0,1,792
+setActionRestartSensorAlarm=<*>,5,0,1.0,True,0,0,1,5
+setBasicStandardSteps basicStandardStep=<*> restartSteps=<*>,16,0,1.0,False,0,0,1,16
+setDeviceClassType=<*>,9,0,1.0,True,0,0,1,9
+"setDeviceShutDownValue shutDownTime=<*>,isShutDown=<*>",10,0,1.0,False,0,0,1,10
+setDiffTotalSteps=<*>,11,0,1.0,True,0,0,1,11
+setFirstStartDaemonFromUI success: <*>,1,0,1.0,False,0,0,1,1
+setGoalNotifiShownRecord <*> <*>,15,0,1.0,False,0,0,2,11
+setGoalNotificationShowStatus=true,5,0,1.0,True,0,0,1,5
+setServiceRestartRecord=<*>,5,0,1.0,True,0,0,1,5
+setStepCounterStatus=true,5,0,1.0,True,0,0,1,5
+setTodayTotalDetailSteps=<*>##<*>##<*>##<*>##<*>##<*>,27431,0,1.0,False,0,0,1,27431
+setWriteDBLastDataMinute=<*>,436,0,1.0,True,0,0,1,436
+start compare with midware counter,5,0,1.0,False,0,0,1,5
+"startInsertSportSync first <*> steps sync,do all sync",705,0,1.0,False,0,0,1,705
+"startInsertSportSync start auto sync,app is <*>",705,0,1.0,False,0,0,1,705
+startListenerChange subscribeList = [<*>],744,0,1.0,False,0,0,1,744
+startNotification...,4,0,1.0,True,0,0,1,4
+startStepCounter enter...,5,0,1.0,True,0,0,1,5
+startStepCounterInter <*>,5,0,1.0,True,0,0,1,5
+startStepCounterInter mStandStepCounter = <*>,5,0,1.0,False,0,0,1,5
+"startSync hiSyncOption = HiSyncOption{syncAction=<*>, syncMethod=<*>, syncScope=<*>, syncDataType=<*>, syncModel=<*>, pushAction=<*>},app = <*> who = <*>",792,0,1.0,False,0,0,1,792
+"stepSyncOrNot appSynTimes is <*>, statsyncTimes is <*>",705,0,1.0,False,0,0,1,705
+subscribeHiHealthData() checkAppType <*> appID = <*>,3,0,1.0,True,0,0,1,3
+"support extand step counter!,return <*>",9,0,1.0,False,0,0,1,9
+"supportPrivateStandStepcounter=true,supportStandStepCounter=true",9,0,1.0,True,0,0,1,9
+supportStandStepCounter <*>,9,0,1.0,True,0,0,1,9
+switchTrackMonitor <*>,1,0,1.0,True,0,0,1,1
+target init: <*>,5,0,1.0,False,0,0,1,5
+the first init <*>,5,0,1.0,False,0,0,1,5
+theDayChanged <*>,11,0,1.0,True,0,0,1,11
+"timeStamp back,extendReportTimeStamp=<*>",651,0,1.0,False,0,0,1,651
+upDateHealthNotification()|<*>|<*>|<*>,4,0,1.0,True,0,0,1,4
+upLoadOneMinuteDataToEngine time=<*>,1920,0,1.0,False,0,0,1,1920
+uploadStaticsToDB failed message=<*>,212,0,1.0,False,0,0,1,212
+uploadStaticsToDB() onResult type = <*> obj=<*>,307,0,1.0,False,0,0,1,307
+userInfo changed detail,5,0,1.0,False,0,0,1,5
+writeDataToDB size <*>,437,0,1.0,False,0,0,1,437

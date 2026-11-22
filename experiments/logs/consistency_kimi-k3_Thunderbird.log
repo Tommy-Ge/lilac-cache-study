@@ -1,0 +1,62 @@
+https://api.deepseek.com/v1
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+==========================================================
+THH(1): mnt_projects/sysapps/src/ib/tKL(1): [MM_create_mr]:MM_mr_get_keys failed
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+THH(<*>): <*>[<*>]: XHH_hob_register_KL(<*>): [MM_create_mr]:<*>
+==========================================================
+==========================================================
+THH(1): mnt_projects/sysapps/src/ib/topspin/topspin-src-3.2.0-16/third_party/thca4_linux/kernel/mlxhh/thh/obj_host_amd64_custom1_rhel4/mod_thh/hKL(1): [MM_create_mr]:MM_mr_get_keys failed
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+THH(<*>): <*>[<*>]: XHH_hob_register_KL(<*>): [MM_create_mr]:<*>
+==========================================================
+==========================================================
+THH(1): mnt_projects/sysapps/src/ib/tKL(1): [MM_create_mr]:MM_mr_get_keys failed
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+THH(<*>): <*>[<*>]: XHH_hob_register_KL(<*>): [MM_create_mr]:<*>
+==========================================================
+==========================================================
+THH(1): mnt_projects/sysapps/src/ib/topspin/topspin-src-3.2.0-16/third_party/thca4_linux/kernel/mlxhh/thh/obj_host_amd64_custom1_rhel4/mod_thh/hKL(1): [MM_create_mr]:MM_mr_get_keys failed
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+THH(<*>): <*>[<*>]: XHH_hob_register_KL(<*>): [MM_create_mr]:<*>
+==========================================================
+==========================================================
+THH(1): mnt_projects/sysapps/src/ib/tKL(1): [MM_create_mr]:MM_mr_get_keys failed
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+THH(<*>): <*>[<*>]: XHH_hob_register_KL(<*>): [MM_create_mr]:<*>
+==========================================================
+==========================================================
+VIPKL(16/third_party/thca4_linux/kernel/mlxhh/thh/obj_host_amd64_custom1_rhel4/mod_thh/hob_comm.c[781]: XHH_hob_register_mr: Device in FATAL state
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+VIPKL(<*>): XHH_hob_register_mr: Device in FATAL state
+==========================================================
+==========================================================
+THH(1): mnt_projects/sysapps/src/ib/topspin/topspin-src-3.2.0-16/third_party/thca4_linux/kernel/mlxhh/thh/obj_host_amd64_custom1_rhel4/mod_thh/hKL(1): [MM_create_mr]:MM_mr_get_keys failed
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+THH(<*>): <*>[<*>]: XHH_hob_register_KL(<*>): [MM_create_mr]:<*>
+==========================================================
+Thunderbird: 1190 queries scored, 387 with agreement < 1
+{
+  "cache_hits": 5450,
+  "calls": 500,
+  "prompt_tokens": 230602,
+  "completion_tokens": 16956
+}

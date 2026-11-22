@@ -1,0 +1,89 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+******* GOODBYE /<*> ********,590,0,1.0,False,0,0,1,590
+Accepted socket connection from <*>,2020,0,1.0,False,0,0,1,2020
+Cannot open channel to <*> at election address <*>,2584,0,1.0,False,0,0,1,2584
+Client attempting to establish new session at <*>,1790,0,1.0,False,0,0,1,1790
+Closed socket connection for client <*> (no session established for client),159,0,0.8,False,0,0,1,159
+Closed socket connection for client <*> which had sessionid <*>,1749,0,0.8,False,0,0,1,1749
+CommitProcessor exited loop!,13,0,1.0,False,0,0,1,13
+Commiting zxid <*> from <*> not first!,15,0,1.0,False,0,0,1,15
+"Connection broken for id <*>, my id = <*>, error =",10388,0,1.0,False,0,0,1,10388
+Connection request from old client <*>; will be dropped if server is in r-o mode,1861,0,1.0,False,0,0,1,1861
+Created server with tickTime <*> minSessionTimeout <*> maxSessionTimeout <*> datadir <*> snapdir <*>,49,0,1.0,False,0,0,1,49
+Creating new log file: log.<*>,25,0,0.8,False,0,0,1,25
+Defaulting to majority quorums,36,0,1.0,False,0,0,1,36
+Established session <*> with negotiated timeout <*> for client <*>,1856,0,1.0,False,0,0,1,1856
+Exception causing close of session <*> due to <*>: <*>,167,8,1.0,False,8,1,2,159
+Exception when following the leader,11,0,1.0,False,0,0,1,11
+Exception when using channel: for id <*> my id = <*> error = <*>,4,0,1.0,False,0,0,1,4
+"Expiring session <*>, timeout of <*> exceeded",1762,0,1.0,False,0,0,1,1762
+FOLLOWING,34,0,1.0,True,0,0,1,34
+FOLLOWING - LEADER ELECTION TOOK - <*>,34,0,1.0,False,0,0,1,34
+First is <*>,15,0,1.0,False,0,0,1,15
+Follower sid: <*> : info : <*>,34,0,1.0,False,0,0,1,34
+FollowerRequestProcessor exited loop!,11,0,1.0,True,0,0,1,11
+Getting a diff from the leader <*>,28,0,1.0,False,0,0,1,28
+Getting a snapshot from leader,6,0,1.0,False,0,0,1,6
+Got user-level KeeperException when processing sessionid:<*> type:<*> cxid:<*> zxid:<*> txntype:<*> reqpath:<*> Error Path:<*> Error:<*> for <*>,19,0,0.2,False,9,3,6,4
+Got zxid <*> expected <*>,28,0,1.0,False,0,0,1,28
+Have quorum of supporters; starting up and setting last processed zxid: <*>,15,0,1.0,False,0,0,1,15
+"Have smaller server identifier, so dropping the connection: (<*>, <*>)",20,0,0.8,False,0,0,1,20
+Interrupted while waiting for message on queue,10386,0,1.0,False,0,0,1,10386
+Interrupting SendWorker,10390,0,1.0,False,0,0,1,10390
+LEADING,15,0,1.0,True,0,0,1,15
+LEADING - LEADER ELECTION TOOK - <*>,15,0,1.0,True,0,0,1,15
+LOOKING,49,0,1.0,False,0,0,1,49
+My election bind port: <*>,36,0,1.0,False,0,0,1,36
+"New election. My id = <*>, proposed zxid=<*>",49,0,0.6,False,0,0,1,49
+Notification time out: <*>,1322,0,1.0,False,0,0,1,1322
+"Notification: <*> (n.leader), <*> (n.zxid), <*> (n.round), <*> (n.state), <*> (n.sid), <*> (n.peerEPoch), <*> (my state)",505,0,1.0,False,0,0,9,293
+PrepRequestProcessor exited loop!,2,0,1.0,True,0,0,1,2
+Processed session termination for sessionid: <*>,1790,0,1.0,False,0,0,1,1790
+Purge task is not scheduled.,36,0,1.0,False,0,0,1,36
+Reading configuration from: <*>,36,0,1.0,False,0,0,1,36
+Reading snapshot <*>,60,0,1.0,False,0,0,1,60
+Received connection request <*>,10429,0,1.0,False,0,0,1,10429
+Revalidating client: <*>,55,0,1.0,False,0,0,1,55
+Send worker leaving thread,10390,0,1.0,False,0,0,1,10390
+Sending DIFF,28,0,1.0,False,0,0,1,28
+Sending SNAP,6,0,1.0,True,0,0,1,6
+Sending snapshot last zxid of peer is <*> zxid of leader is <*> zxid of db as <*>,6,0,1.0,False,0,0,1,6
+Server environment:host.name=<*>,36,0,1.0,False,0,0,2,33
+Server environment:java.class.path=<*>,36,0,0.8,False,0,0,1,36
+Server environment:java.compiler=<*>,36,0,1.0,False,0,0,1,36
+Server environment:java.home=<*>,36,0,1.0,False,0,0,1,36
+Server environment:java.io.tmpdir=<*>,36,0,1.0,False,0,0,1,36
+Server environment:java.vendor=<*>,36,0,1.0,False,0,0,1,36
+Server environment:java.version=<*>,36,0,1.0,False,0,0,1,36
+Server environment:os.arch=<*>,36,0,1.0,False,0,0,1,36
+Server environment:os.name=<*>,36,0,1.0,False,0,0,1,36
+Server environment:os.version=<*>,36,0,1.0,False,0,0,1,36
+Server environment:user.dir=<*>,36,0,1.0,False,0,0,1,36
+Server environment:user.home=<*>,36,0,1.0,False,0,0,1,36
+Server environment:user.name=<*>,36,0,1.0,False,0,0,1,36
+"Server environment:zookeeper.version=<*>, built on <*> GMT",36,0,1.0,False,0,0,1,36
+SessionTrackerImpl exited loop!,2,0,1.0,True,0,0,1,2
+Shutdown called,2,0,1.0,True,0,0,1,2
+Shutting down,58,0,1.0,False,0,0,1,58
+Snapshotting: <*> to <*>,65,0,1.0,False,0,0,1,65
+Starting quorum peer,36,0,1.0,False,0,0,1,36
+SyncRequestProcessor exited!,13,0,1.0,False,0,0,1,13
+Synchronizing with Follower sid: <*> maxCommittedLog=<*> minCommittedLog=<*> peerLastZxid=<*>,34,0,1.0,False,0,0,1,34
+TCP NoDelay set to: <*>,39,0,1.0,False,0,0,1,39
+Unexpected Exception:,27,0,1.0,False,0,0,1,27
+Unexpected exception causing shutdown while sock still open,590,0,1.0,False,0,0,1,590
+"Unexpected exception, tries=<*>, connecting to <*>",8,0,0.8,False,0,0,1,8
+acceptedEpoch not found! Creating with a reasonable default of <*>. This should only happen when you are upgrading your installation,3,0,1.0,False,0,0,1,3
+autopurge.purgeInterval set to <*>,36,0,1.0,False,0,0,1,36
+autopurge.snapRetainCount set to <*>,36,0,1.0,False,0,0,1,36
+binding to port <*>,36,0,1.0,False,0,0,1,36
+caught end of stream exception,1670,0,1.0,False,0,0,1,1670
+currentEpoch not found! Creating with a reasonable default of <*>. This should only happen when you are upgrading your installation,3,0,1.0,False,0,0,1,3
+exception while shutting down acceptor: <*>,2,0,1.0,False,0,0,1,2
+initLimit set to <*>,36,0,1.0,False,0,0,1,36
+maxSessionTimeout set to <*>,36,0,1.0,False,0,0,1,36
+minSessionTimeout set to <*>,36,0,1.0,False,0,0,1,36
+shutdown called,11,0,1.0,False,0,0,1,11
+shutdown of request processor complete,13,0,1.0,False,0,0,1,13
+shutting down,13,0,1.0,True,0,0,1,13
+tickTime set to <*>,36,0,1.0,False,0,0,1,36

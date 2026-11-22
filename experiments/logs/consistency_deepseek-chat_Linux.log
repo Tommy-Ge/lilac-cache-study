@@ -1,0 +1,266 @@
+https://api.deepseek.com/v1
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+Get a too general template. Error.
+==========================================================
+audit(1138296102.620:183525): avc: denied { read } for pid=651 exe=/bin/cat name=bNumConfigurations dev= ino=1290 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:sysfs_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev= ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.156:234587): avc: denied { relabelfrom } for pid=720 exe=/sbin/restorecon name=control dev=hda2 ino=1154199 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.194:235300): avc: denied { relabelto } for pid=724 exe=/sbin/restorecon name=device-mapper dev=hda2 ino=283649 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:device_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.156:234587): avc: denied { relabelto } for pid=720 exe=/sbin/restorecon name=control dev=hda2 ino=1154199 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:lvm_control_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.529:261678): avc: denied { relabelto } for pid=729 exe=/sbin/restorecon name=mtab dev=hda2 ino=82456 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_runtime_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.156:234587): avc: denied { relabelto } for pid=720 exe=/sbin/restorecon name=control dev=hda2 ino=1154199 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:lvm_control_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.194:235300): avc: denied { relabelto } for pid=724 exe=/sbin/restorecon name=device-mapper dev=hda2 ino=283649 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:device_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.529:261678): avc: denied { relabelto } for pid=729 exe=/sbin/restorecon name=mtab dev=hda2 ino=82456 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_runtime_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.747:266162): avc: denied { relabelto } for pid=730 exe=/sbin/restorecon name=ld.so.cache dev=hda2 ino=85502 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ld_so_cache_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296111.560:323542): avc: denied { relabelto } for pid=1198 exe=/sbin/restorecon name=vcs1 dev=hda2 ino=861585 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:tty_device_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.194:235300): avc: denied { relabelto } for pid=724 exe=/sbin/restorecon name=device-mapper dev=hda2 ino=283649 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:device_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.529:261678): avc: denied { relabelfrom } for pid=729 exe=/sbin/restorecon name=mtab dev=hda2 ino=82456 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296111.560:323542): avc: denied { relabelto } for pid=1198 exe=/sbin/restorecon name=vcs1 dev=hda2 ino=861585 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:tty_device_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.194:235300): avc: denied { relabelto } for pid=724 exe=/sbin/restorecon name=device-mapper dev=hda2 ino=283649 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:device_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.747:266162): avc: denied { relabelto } for pid=730 exe=/sbin/restorecon name=ld.so.cache dev=hda2 ino=85502 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ld_so_cache_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.156:234587): avc: denied { relabelfrom } for pid=720 exe=/sbin/restorecon name=control dev=hda2 ino=1154199 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.156:234587): avc: denied { relabelto } for pid=720 exe=/sbin/restorecon name=control dev=hda2 ino=1154199 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:lvm_control_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296105.194:235300): avc: denied { relabelto } for pid=724 exe=/sbin/restorecon name=device-mapper dev=hda2 ino=283649 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:device_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.529:261678): avc: denied { relabelfrom } for pid=729 exe=/sbin/restorecon name=mtab dev=hda2 ino=82456 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.529:261678): avc: denied { relabelto } for pid=729 exe=/sbin/restorecon name=mtab dev=hda2 ino=82456 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_runtime_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.747:266162): avc: denied { relabelto } for pid=730 exe=/sbin/restorecon name=ld.so.cache dev=hda2 ino=85502 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ld_so_cache_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296120.316:368744): avc: denied { relabelfrom } for pid=1353 exe=/sbin/restorecon name=fd0 dev=hda2 ino=283651 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=blk_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296120.316:368744): avc: denied { relabelto } for pid=1353 exe=/sbin/restorecon name=fd0 dev=hda2 ino=283651 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:removable_device_t tclass=blk_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296132.911:505629): avc: denied { relabelfrom } for pid=1788 exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=1502894 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296133.544:515571): avc: denied { relabelto } for pid=1792 exe=/sbin/restorecon name=ptal dev=hda2 ino=309507 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296132.911:505629): avc: denied { relabelto } for pid=1788 exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=1502894 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:var_run_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.529:261678): avc: denied { relabelto } for pid=729 exe=/sbin/restorecon name=mtab dev=hda2 ino=82456 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_runtime_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296120.316:368744): avc: denied { relabelfrom } for pid=1353 exe=/sbin/restorecon name=fd0 dev=hda2 ino=283651 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=blk_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.747:266162): avc: denied { relabelto } for pid=730 exe=/sbin/restorecon name=ld.so.cache dev=hda2 ino=85502 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ld_so_cache_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296120.316:368744): avc: denied { relabelto } for pid=1353 exe=/sbin/restorecon name=fd0 dev=hda2 ino=283651 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:removable_device_t tclass=blk_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296132.911:505629): avc: denied { relabelfrom } for pid=1788 exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=1502894 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296133.544:515571): avc: denied { relabelto } for pid=1792 exe=/sbin/restorecon name=ptal dev=hda2 ino=309507 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296132.911:505629): avc: denied { relabelto } for pid=1788 exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=1502894 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:var_run_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296107.747:266162): avc: denied { relabelto } for pid=730 exe=/sbin/restorecon name=ld.so.cache dev=hda2 ino=85502 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ld_so_cache_t tclass=file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296111.560:323542): avc: denied { relabelto } for pid=1198 exe=/sbin/restorecon name=vcs1 dev=hda2 ino=861585 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:tty_device_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296120.316:368744): avc: denied { relabelto } for pid=1353 exe=/sbin/restorecon name=fd0 dev=hda2 ino=283651 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:removable_device_t tclass=blk_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296132.911:505629): avc: denied { relabelto } for pid=1788 exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=1502894 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:var_run_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296133.544:515571): avc: denied { relabelto } for pid=1792 exe=/sbin/restorecon name=ptal dev=hda2 ino=309507 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296132.911:505629): avc: denied { relabelfrom } for pid=1788 exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=1502894 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296120.316:368744): avc: denied { relabelto } for pid=1353 exe=/sbin/restorecon name=fd0 dev=hda2 ino=283651 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:removable_device_t tclass=blk_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296212.406:734909): avc: denied { remove_name } for pid=511 exe=/usr/bin/rhgb name=rhgb-socket dev= ino=1026 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev= ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296132.911:505629): avc: denied { relabelto } for pid=1788 exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=1502894 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:var_run_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296120.316:368744): avc: denied { relabelto } for pid=1353 exe=/sbin/restorecon name=fd0 dev=hda2 ino=283651 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:removable_device_t tclass=blk_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296212.406:734909): avc: denied { remove_name } for pid=511 exe=/usr/bin/rhgb name=rhgb-socket dev= ino=1026 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev= ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296133.544:515571): avc: denied { relabelto } for pid=1792 exe=/sbin/restorecon name=ptal dev=hda2 ino=309507 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:etc_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138297993.375:1376285): avc: denied { relabelfrom } for pid=3128 exe=/usr/sbin/sshd name=1 dev= ino=3 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev= ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296132.911:505629): avc: denied { relabelfrom } for pid=1788 exe=/sbin/restorecon name=ptal-mlcd dev=hda2 ino=1502894 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:file_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138297993.375:1376285): avc: denied { relabelto } for pid=3128 exe=/usr/sbin/sshd name=1 dev= ino=3 scontext=system_u:system_r:kernel_t tcontext=root:object_r:devpts_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev= ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138296212.406:734909): avc: denied { remove_name } for pid=511 exe=/usr/bin/rhgb name=rhgb-socket dev= ino=1026 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:ramfs_t tclass=dir
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138297993.375:1376285): avc: denied { relabelfrom } for pid=3128 exe=/usr/sbin/sshd name=1 dev= ino=3 scontext=system_u:system_r:kernel_t tcontext=system_u:object_r:devpts_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev= ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+==========================================================
+audit(1138297993.375:1376285): avc: denied { relabelto } for pid=3128 exe=/usr/sbin/sshd name=1 dev= ino=3 scontext=system_u:system_r:kernel_t tcontext=root:object_r:devpts_t tclass=chr_file
+ChatGPT template wrong: cannot match itself! And the wrong template is : 
+audit(<*>): avc: denied { variables } for pid=<*> exe=<*> name=<*> dev=<*> ino=<*> scontext=<*> tcontext=<*> tclass=<*>
+==========================================================
+Linux: 358 queries scored, 66 with agreement < 1
+{
+  "calls": 1790,
+  "prompt_tokens": 394465,
+  "completion_tokens": 35622
+}

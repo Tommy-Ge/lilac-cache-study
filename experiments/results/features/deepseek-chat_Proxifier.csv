@@ -1,0 +1,12 @@
+template,lines,wrong,agreement,bigger_sibling,swallow_lines,swallow_patterns,patterns,majority_lines
+"<*> close, <*> bytes (<*>) sent, <*> bytes (<*>) received, lifetime <*>",3294,0,1.0,False,302,1,267,1219
+"<*> close, <*> bytes (<*>) sent, <*> bytes received, lifetime <*>",1147,0,1.0,False,290,2,104,459
+"<*> close, <*> bytes sent, <*> bytes (<*>) received, lifetime <*>",1887,0,1.0,False,273,2,247,379
+"<*> close, <*> bytes sent, <*> bytes received, lifetime <*>",3884,0,1.0,False,751,5,299,1093
+<*> error : A connection request was canceled before the completion.,305,0,1.0,False,50,13,20,233
+<*> error : Could not connect through proxy <*> - Proxy closed the connection unexpectedly.,14,0,1.0,False,3,2,4,10
+"<*> error : Could not connect through proxy <*> - Proxy server cannot establish a connection with the target, status code <*>",233,0,1.0,False,31,8,26,106
+<*> error : Could not connect to proxy <*> - Could not resolve <*> error <*>,134,0,1.0,False,111,25,26,23
+<*> error : Could not connect to proxy <*> - connection attempt failed with error <*>,195,0,1.0,False,71,4,8,71
+<*> open through proxy <*> HTTPS,10219,0,1.0,False,126,13,439,4727
+<*> open through proxy <*> SOCKS5,8,0,1.0,True,1,1,2,7
