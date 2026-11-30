@@ -1,46 +1,48 @@
-# LILAC 解析缓存复现与改进实验
+# LILAC Parsing-Cache Reproduction and Improvement Study
 
-这是对 FSE 2024 论文 **LILAC: Log Parsing using LLMs with Adaptive Parsing Cache** 的复现，以及对其解析缓存的分析和改进实验。
+**English** | [中文](README.zh-CN.md)
 
-- 论文：[ACM DOI 10.1145/3643733](https://doi.org/10.1145/3643733) · [arXiv 2310.01796](https://arxiv.org/abs/2310.01796)
-- 官方代码：[logpai/LILAC](https://github.com/logpai/LILAC)，本仓库基于 commit `163d199`
+This is a reproduction of the FSE 2024 paper **LILAC: Log Parsing using LLMs with Adaptive Parsing Cache**, together with an analysis of its parsing cache and experiments to improve it.
 
-官方仓库没有 license，所以这里不包含 LILAC 的源代码，只提供对它三个文件的补丁（`patches/`），以及我自己写的实验脚本和结果（`experiments/`）。
+- Paper: [ACM DOI 10.1145/3643733](https://doi.org/10.1145/3643733) · [arXiv 2310.01796](https://arxiv.org/abs/2310.01796)
+- Official code: [logpai/LILAC](https://github.com/logpai/LILAC); this repository is based on commit `163d199`
 
-## 目录
+The official repository has no license, so LILAC's source code is not included here. This repository only provides a patch to three of its files (`patches/`) and my own experiment scripts and results (`experiments/`).
+
+## Contents
 
 ```
-patches/lilac-cache.patch   对 LILAC.py / parsing_cache.py / gpt_query.py 的修改
-experiments/                实验脚本（oracle、真实 LLM、一致性、排序、模拟审查等）
-experiments/results/        结果表（CSV/JSON）和 LLM 回答缓存 llm_cache.jsonl
-experiments/logs/           各次运行的日志
-docs/LILAC_实验图解.html    论文实验部分的中文图解
-setup.sh                    克隆上游、打补丁、复制 experiments/
+patches/lilac-cache.patch   changes to LILAC.py / parsing_cache.py / gpt_query.py
+experiments/                experiment scripts (oracle, real LLM, consistency, ranking, simulated review, etc.)
+experiments/results/        result tables (CSV/JSON) and the LLM response cache llm_cache.jsonl
+experiments/logs/           logs of each run
+docs/LILAC_实验图解.html    illustrated walkthrough of the paper's experiments (in Chinese)
+setup.sh                    clones upstream, applies the patch, copies experiments/
 ```
 
-## 补丁内容
+## What the patch does
 
-所有新选项默认关闭，关闭时输出和原版完全一致。
+All new options are off by default; with them off, the output is identical to the original.
 
-| 选项 | 作用 |
+| Option | Effect |
 |---|---|
-| `refine_cache` | 启用论文描述但发布代码中从未执行的缓存精化（原代码把 `normal` 当作 `insert` 传入） |
-| `guard_merge` | 合并保护：只有两模板仅在 `<*>` 位置不同时才允许精化合并 |
-| `max_wildcard_tokens=N` | 限制一个 `<*>` 最多匹配 N 个 token，防止长模板被吞掉 |
-| `widen_wildcards` | 按模板放宽上限：LLM 返回已有模板时只放宽该模板，而不是新建 |
-| `nonempty_wildcards` | `<*>` 默认不能匹配空串，除非模板确实需要 |
+| `refine_cache` | Enables the cache refinement that the paper describes but the released code never executes (the original code passes `normal` where `insert` is expected) |
+| `guard_merge` | Merge guard: a refinement merge is allowed only if the two templates differ solely at `<*>` positions |
+| `max_wildcard_tokens=N` | Limits each `<*>` to at most N tokens, so long templates do not get swallowed |
+| `widen_wildcards` | Per-template widening of that limit: when the LLM returns an existing template, only that template's limit is widened instead of creating a new one |
+| `nonempty_wildcards` | By default `<*>` may not match an empty string, unless the template really needs it |
 
-另外：`find_template` 加了状态去重，修复了 `<*>` 很多时的指数级回溯；删除了 `gpt_query.py` 中打印 API key 的一行。
+In addition, `find_template` now deduplicates states, which fixes exponential backtracking when a template has many `<*>`; and a line in `gpt_query.py` that printed the API key was removed.
 
-## 运行
+## Running
 
 ```bash
 zsh setup.sh
 ```
 
-1. 把 [Loghub-2.0](https://zenodo.org/records/8275861) 的 14 个数据集解压到 `LILAC/full_dataset/`。
-2. 新建 `LILAC/openai_key.txt`：第 1 行写 base URL，第 2 行写 key（任何 OpenAI 兼容接口都可以）。该文件已被 `.gitignore` 忽略。
-3. 运行实验。各脚本开头的 docstring 写明了运行目录和参数，例如：
+1. Extract the 14 datasets of [Loghub-2.0](https://zenodo.org/records/8275861) into `LILAC/full_dataset/`.
+2. Create `LILAC/openai_key.txt` with the base URL on line 1 and the key on line 2 (any OpenAI-compatible API works). This file is ignored by `.gitignore`.
+3. Run the experiments. The docstring at the top of each script gives its working directory and arguments, for example:
 
 ```bash
 cd LILAC/benchmark/evaluation
@@ -48,23 +50,23 @@ cd LILAC/benchmark/evaluation
 ../../.venv/bin/python ../../experiments/real_run.py --model deepseek-chat OpenSSH
 ```
 
-`oracle_run.py` 用真值模板代替 LLM，因此剩下的错误全部来自缓存和后处理。
+`oracle_run.py` replaces the LLM with the ground-truth templates, so every remaining error comes from the cache and post-processing.
 
-## 主要发现
+## Main findings
 
-**Oracle（完美 LLM），14 个数据集**（`results/loghub2_oracle.csv`）
+**Oracle (perfect LLM), 14 datasets** (`results/loghub2_oracle.csv`)
 
-- 原版启用精化反而有害：Thunderbird 上 6 次合并全是误合并，GA 0.932 → 0.858。合并保护能挡住这 6 次误合并。
-- `limit 8 + widen + nonempty` 把错误行从 295,298 降到 28,782，查询次数从 3,443 增到 3,847，没有任何数据集变差。改进主要来自 Thunderbird、Hadoop 和 OpenSSH。
-- GA 很脆弱：大模板里的一行就能让整组翻转。因此主要指标改用错误行数和 PA。
+- Enabling refinement as originally written actually hurts: on Thunderbird all 6 merges are false merges, and GA drops from 0.932 to 0.858. The merge guard blocks all 6.
+- `limit 8 + widen + nonempty` reduces mis-parsed lines from 295,298 to 28,782, while the number of LLM queries rises from 3,443 to 3,847; no dataset gets worse. Most of the improvement comes from Thunderbird, Hadoop and OpenSSH.
+- GA is fragile: a single line in a large template can flip the whole group. The main metrics are therefore the number of mis-parsed lines and PA.
 
-**真实 LLM**：deepseek-chat 跑了全部 14 个数据集，kimi-k3 用于复核
+**Real LLMs**: deepseek-chat was run on all 14 datasets; kimi-k3 was used for verification
 
-- 主要误差度量是"需要移动的行数"，即 partition distance（Gusfield 2002），用匈牙利算法精确计算，脚本为 `analyze_real.py --label assign`。
-- 缓存导致的错误主要是多 token 的 `<*>` 吞掉了更长的模板，两种模型的数量几乎相同（前 13 个数据集 8,498 vs 8,565）。LLM 导致的错误主要是过度具体的常量，且因模型而异。
-- LLM 自一致性几乎发现不了缓存导致的错误（覆盖率低于 1%）。缓存侧的信号（subsumed / swallow / sibling 轮转，见 `review_ranking.py`）在 k=10 的预算下，模拟审查可减少 23%（deepseek）和 16%（Kimi）的错放行；自一致性只能减少约 2%。
-- 测试集已经不算干净，因为 v2 排序是在 v1 失败之后设计的。还需要第三个模型做干净测试。
+- The main error measure is "the number of lines that need to be moved", i.e. the partition distance (Gusfield 2002), computed exactly with the Hungarian algorithm by `analyze_real.py --label assign`.
+- Cache-induced errors are mostly multi-token `<*>` swallowing longer templates, and their count is almost identical for the two models (8,498 vs 8,565 on the first 13 datasets). LLM-induced errors are mostly over-specific constants, and they differ between models.
+- LLM self-consistency catches almost none of the cache-induced errors (under 1% coverage). With a budget of k=10, cache-side signals (subsumed / swallow / sibling rotation; see `review_ranking.py`) reduce wrongly accepted templates by 23% (deepseek) and 16% (Kimi) in a simulated review, while self-consistency reduces them by only about 2%.
+- The test set is no longer clean, because the v2 ranking was designed after v1 failed. A third model is still needed for a clean test.
 
-## 不在仓库里的内容
+## Not included in this repository
 
-API key 文件、Loghub-2.0 数据集（约 12 GB），以及 LILAC 输出的 `result/` 和 `temp/` 目录（约 65 GB）。重新运行脚本即可生成这些输出；LLM 的回答已缓存在 `llm_cache.jsonl`，重跑时会直接回放，不会再次调用接口。
+The API key file, the Loghub-2.0 datasets (about 12 GB), and LILAC's `result/` and `temp/` output directories (about 65 GB). Rerunning the scripts regenerates these outputs; LLM responses are cached in `llm_cache.jsonl` and are replayed on reruns, so the API is not called again.
